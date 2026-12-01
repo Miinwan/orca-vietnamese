@@ -6,6 +6,7 @@ import { isProtectedKey } from './protected-keys.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const enPath = path.join(root, 'sources', 'en-1.4.272.json')
+const missingPath = path.join(root, 'sources', path.basename(enPath).replace(/^en-/, 'missing-').replace(/\.json$/, '.txt'))
 const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
 const outPath = path.join(root, 'locales', 'vi.json')
 const overridesPath = path.join(root, 'tools', 'overrides.json')
@@ -180,7 +181,7 @@ const nested = {}
 for (const [key, value] of Object.entries(entries)) setPath(nested, key, value)
 fs.mkdirSync(path.dirname(outPath), { recursive: true })
 fs.writeFileSync(outPath, JSON.stringify(nested, null, 2) + '\n')
-fs.writeFileSync(path.join(root, 'sources', 'missing-1.4.256.txt'), missing.join('\n') + '\n')
+fs.writeFileSync(missingPath, missing.join('\n') + '\n')
 const pct = (a, b) => (a / b * 100).toFixed(2) + '%'
 console.log(JSON.stringify({
   ...stats,

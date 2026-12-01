@@ -18,7 +18,7 @@ Bad translations and text that overflows are the most useful reports. Open an is
    python3 tools/check-consistency.py
    ```
 
-`build-pack.mjs` prints how many strings are translated, kept, protected, missing and rejected. Missing and rejected keys go to `sources/missing-1.4.256.txt`.
+`build-pack.mjs` prints how many strings are translated, kept, protected, missing and rejected. Missing and rejected keys go to `sources/missing-<source version>.txt`.
 
 The build needs Node.js 22 or newer and Python 3.11 or newer. It has no dependencies to install.
 
