@@ -24,5 +24,7 @@ jobs:
           node tools/check-pack.mjs
           node tools/check-review.mjs
           python3 tools/check-consistency.py
+      - name: Test the build script
+        run: node tools/test-build-pack.mjs
       - name: Check the committed catalog matches the build
         run: git diff --exit-code -- locales/vi.json tools/review sources
