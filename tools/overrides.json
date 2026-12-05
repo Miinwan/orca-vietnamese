@@ -463,5 +463,12 @@
  "bots.apps.chip.more": "Khác",
  "activityInbox.pickRead": "Đã đọc",
  "activityInbox.rowRead": "Đã đọc",
- "resourceManager.pty.workStarted": "Đã có việc bắt đầu. Dùng lại End all để xem lại."
+ "resourceManager.pty.workStarted": "Đã có việc bắt đầu. Dùng lại End all để xem lại.",
+ "auto.components.crash.report.CrashReportDialog.ead6fc0510": "Không ghi nhận được báo cáo sự cố tự động. Bạn vẫn có thể gửi thông tin chi tiết và kèm nhật ký chẩn đoán gần đây nếu có.",
+ "auto.components.mobile.MobileHero.pairingQrError": "Không thể hiển thị mã ghép nối này dưới dạng mã QR. Hãy sao chép mã vào Orca Mobile.",
+ "auto.components.automations.automation.templates.recurringReview.prompt": "Rà soát các thay đổi gần đây trong workspace này. Tập trung vào rủi ro sai chức năng, lỗi UX phát sinh sau thay đổi, bài kiểm tra còn thiếu và việc cần làm tiếp. Giữ báo cáo ngắn gọn, có hướng xử lý cụ thể.",
+ "auto.components.feature.wall.FullDiskAccessSetupPrompt.0d6efe9cf4": "Nên bật trên macOS khi dự án hoặc worktree nằm trong thư mục được bảo vệ.",
+ "bots.new.computer": "Máy",
+ "auto.components.settings.SshPaneToolbar.hostCount_one": "{{count}} máy",
+ "auto.components.settings.SshPaneToolbar.hostCount_other": "{{count}} máy"
 }

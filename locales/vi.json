@@ -4085,7 +4085,7 @@
         "moreOptions": "Tùy chọn khác",
         "fewerOptions": "Ít tùy chọn hơn",
         "localOnly": "Chỉ cục bộ",
-        "needsGitRepo": "Cần kho mã git",
+        "needsGitRepo": "Cần kho mã Git",
         "editingPreset": "Đang sửa cấu hình sẵn",
         "unsavedChanges": "Chưa lưu thay đổi",
         "unsavedPresetCreateHint": "Có thay đổi cấu hình sẵn chưa lưu. Lưu hoặc hủy trong Nâng cao để tạo."
@@ -6265,7 +6265,7 @@
             "active": "Đang hoạt động",
             "inactive": "Không hoạt động",
             "tooltipOn": "Giữ máy hoạt động: Bật",
-            "tooltipAutoActive": "Giữ máy hoạt động: Đang giữ",
+            "tooltipAutoActive": "Đang giữ máy hoạt động",
             "tooltipAutoIdle": "Giữ máy hoạt động: Đang chờ",
             "tooltipOff": "Giữ máy hoạt động: Tắt",
             "onDescription": "Giữ máy luôn thức",
@@ -13554,8 +13554,8 @@
           "clear": "Xóa",
           "removeSelected": "Xóa {{count}}",
           "restoreRemovedCount": "Khôi phục máy đã xóa ({{count}})…",
-          "hostCount_one": "{{count}} máy chủ",
-          "hostCount_other": "{{count}} máy chủ",
+          "hostCount_one": "{{count}} máy",
+          "hostCount_other": "{{count}} máy",
           "selectMatching": "Chọn cả {{count}} mục khớp",
           "testSelected": "Kiểm tra",
           "clearFilter": "Xóa bộ lọc",
@@ -15440,8 +15440,8 @@
         },
         "ProjectPeek": {
           "openRemote": "Mở {{value0}} trong trình duyệt",
-          "folderProject": "Thư mục · không phải kho mã git",
-          "noRemote": "Kho mã git cục bộ · không có remote",
+          "folderProject": "Thư mục · không phải kho mã Git",
+          "noRemote": "Kho mã Git cục bộ · không có remote",
           "openUpstream": "Mở {{value0}} trong trình duyệt",
           "forkOf": "Fork của {{value0}}",
           "resetDone": "Đã đặt lại biểu tượng và màu",
@@ -15749,7 +15749,7 @@
           "e59a252eca": "Tạo lại mã",
           "d0b52871ce": "Điện thoại đã ghép nối.",
           "051978a785": "Điện thoại đã ghép nối.",
-          "pairingQrError": "Mã kết hợp này không thể được hiển thị dưới dạng mã QR. Hãy sao chép nó vào Orca Mobile thay vào đó.",
+          "pairingQrError": "Không thể hiển thị mã ghép nối này dưới dạng mã QR. Hãy sao chép mã vào Orca Mobile.",
           "noRelayCode": "Chưa có mã ghép nối",
           "noPairingCode": "Chưa có mã ghép nối",
           "qrSignInRequired": "Đăng nhập để tạo mã ghép nối Relay",
@@ -16293,7 +16293,7 @@
             "fa809e8ada": "Đã mở Quyền riêng tư & Bảo mật macOS",
             "bfa3402305": "Không xin được quyền",
             "c566bca278": "Toàn quyền ổ đĩa",
-            "0d6efe9cf4": "Được khuyến nghị trên macOS khi các dự án hoặc worktree sống trong các thư mục được bảo vệ.",
+            "0d6efe9cf4": "Nên bật trên macOS khi dự án hoặc worktree nằm trong thư mục được bảo vệ.",
             "dac08ec03e": "Đang mở...",
             "6e3d62b816": "Mở Truy cập Đĩa đầy đủ"
           },
@@ -17350,7 +17350,7 @@
             "8e24fe4f75": "Đã gửi báo cáo lỗi.",
             "8b8473c544": "Đã sao chép báo cáo lỗi.",
             "765591798d": "Đang kiểm tra báo cáo lỗi...",
-            "ead6fc0510": "Không có báo cáo tai nạn tự động nào được ghi lại. Bạn vẫn có thể gửi chi tiết và bao gồm nhật ký chẩn đoán gần đây khi có sẵn."
+            "ead6fc0510": "Không ghi nhận được báo cáo sự cố tự động. Bạn vẫn có thể gửi thông tin chi tiết và kèm nhật ký chẩn đoán gần đây nếu có."
           },
           "submit": {
             "notice": {
@@ -18069,7 +18069,7 @@
             "recurringReview": {
               "category": "Rà soát định kỳ",
               "name": "Rà soát thay đổi hằng ngày",
-              "prompt": "Xem xét các thay đổi gần đây trong workspace này. Tập trung vào các rủi ro chính xác, các lỗi tái diễn về trải nghiệm người dùng (UX), các bài kiểm tra bị thiếu và các nhiệm vụ theo dõi. Giữ báo cáo ngắn gọn và có tính hành động."
+              "prompt": "Rà soát các thay đổi gần đây trong workspace này. Tập trung vào rủi ro sai chức năng, lỗi UX phát sinh sau thay đổi, bài kiểm tra còn thiếu và việc cần làm tiếp. Giữ báo cáo ngắn gọn, có hướng xử lý cụ thể."
             },
             "maintenance": {
               "category": "Bảo trì",
@@ -25616,7 +25616,7 @@
       "colorSlate": "Xám đá",
       "colorGraphite": "Than chì",
       "colorInk": "Mực",
-      "computer": "Máy chủ",
+      "computer": "Máy",
       "computerAccountHint": "Nơi bot chạy, đăng nhập Orca bằng {{account}}.",
       "cancel": "Hủy",
       "openFailed": "Đã tạo {{name}} nhưng chưa mở được.",
@@ -27387,7 +27387,7 @@
         "airtable": "Truy vấn và sửa base, bảng và bản ghi",
         "todoist": "Thêm, sắp xếp và hoàn tất tác vụ",
         "zapier": "Chạy thao tác trong các ứng dụng đã thiết lập ở Zapier",
-        "granola": "Tìm ghi chú và bản ghi lời cuộc họp",
+        "granola": "Tìm ghi chú và bản chép lời cuộc họp",
         "intercom": "Tìm cuộc trò chuyện, liên hệ và bài viết"
       },
       "mcp": {
@@ -27825,10 +27825,10 @@
         "snoozeEnded": "Hết tạm hoãn sớm",
         "waitingOn": "Đang chờ",
         "setWait": "đã đặt lượt chờ {{name}}",
-        "waitWokeOn": "Lượt chờ {{name}} đã đánh thức khi {{event}}",
-        "waitWoke": "Lượt chờ {{name}} đã đánh thức",
-        "waitWokeAtDeadline": "Lượt chờ {{name}} đã đánh thức khi đến hạn",
-        "waitExpired": "Lượt chờ {{name}} hết hạn mà không đánh thức",
+        "waitWokeOn": "Lượt chờ {{name}} đã kích hoạt khi {{event}}",
+        "waitWoke": "Lượt chờ {{name}} đã kích hoạt",
+        "waitWokeAtDeadline": "Lượt chờ {{name}} đã kích hoạt khi đến hạn",
+        "waitExpired": "Lượt chờ {{name}} hết hạn mà chưa kích hoạt",
         "waitCancelled": "Lượt chờ {{name}} đã bị hủy",
         "openChat": "Mở chat",
         "onPr": "trên PR #{{number}}",
