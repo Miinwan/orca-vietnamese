@@ -1,4 +1,18 @@
 {
+  "queueBatch": {
+    "changed": "Hàng đợi đã thay đổi. Xem tin nhắn mới nhất rồi thử lại.",
+    "stopping": "Chờ Agent dừng rồi mới gửi hàng đợi.",
+    "working": "Chờ Agent làm xong rồi mới gửi hàng đợi.",
+    "unavailable": "Chờ cuộc trò chuyện sẵn sàng rồi mới gửi hàng đợi.",
+    "prompt": "Trả lời yêu cầu đang chờ rồi mới gửi hàng đợi.",
+    "editing": "Sửa xong tin nhắn đang chờ rồi mới gửi hàng đợi.",
+    "held": "Một tin nhắn trong hàng đợi đang bị giữ và phải gửi riêng.",
+    "command": "Lệnh / trong hàng đợi phải gửi riêng.",
+    "separate": "Một tin nhắn trong hàng đợi phải gửi riêng.",
+    "settings": "Các tin nhắn trong hàng đợi dùng cài đặt khác nhau.",
+    "limits": "Các tin nhắn trong hàng đợi vượt giới hạn của một tin nhắn.",
+    "incomplete": "Phải tải hết hàng đợi mới gửi được mọi tin nhắn."
+  },
   "agentLaunch": {
     "connectSsh": "Kết nối máy SSH của workspace này, rồi thử lại.",
     "sshUnavailable": "Máy SSH này không hỗ trợ khởi chạy trong terminal. Mở terminal trong workspace và chạy Agent ở đó.",
@@ -83,29 +97,11 @@
       "collapse": "Thu gọn {{title}}",
       "expand": "Mở rộng {{title}}"
     },
-    "worktreeCardsUpdateNotice": {
-      "newLabel": "Mới",
-      "title": "Thẻ worktree",
-      "exampleChildren": "1 mục con",
-      "statusCaption": "Tiêu đề đánh dấu Agent đang cần phản hồi",
-      "childrenCaption": "Thẻ cha tóm tắt worktree con",
-      "unreadCaption": "<label>Chấm xanh:</label> chưa đọc",
-      "dismiss": "Bỏ qua"
-    },
     "worktreeCardsIntroNotice": {
-      "title": "Dùng thử thẻ mới",
       "dismiss": "Để sau",
-      "body": "Trạng thái Agent, chấm chưa đọc và tóm tắt mục con trên mọi thẻ.",
-      "switchBack": "Chuyển lại bất cứ lúc nào trong <path>Tùy chọn workspace › Kiểu thẻ</path>",
       "switchLabel": "Kiểu thẻ",
-      "classic": "Cổ điển",
-      "new": "Mới",
-      "keep": "Giữ kiểu mới",
-      "useClassic": "Dùng kiểu cổ điển",
       "laterToast": "Dùng thử thẻ mới bất cứ lúc nào từ Tùy chọn workspace › Kiểu thẻ",
-      "saveFailedToast": "Không lưu được kiểu thẻ. Thử lại.",
-      "keptTitle": "Đã bật thẻ mới",
-      "keptBody": "Đổi ở đây, trong Kiểu thẻ."
+      "saveFailedToast": "Không lưu được kiểu thẻ. Thử lại."
     },
     "revealFiltered": {
       "title": "Hiện workspace bị ẩn?",
@@ -314,9 +310,9 @@
       "needYouCount": "{{count}} cần phản hồi",
       "needsYou": "Chờ bạn",
       "failed": "Thất bại",
-      "detailsRow": "Hàng chi tiết",
       "workspaceUnread": "Chưa đọc trong workspace này",
-      "unreadTab": "Tab chưa đọc"
+      "unreadTab": "Tab chưa đọc",
+      "detailsRow": "Hàng chi tiết"
     }
   },
   "app": {
@@ -357,10 +353,6 @@
     },
     "clientHosted": {
       "preparationFailed": "Không chạy được trình duyệt từ xa trên máy này. Kiểm tra kết nối ghép nối rồi thử lại.",
-      "unavailableTitle": "Trình duyệt chạy trên máy khách không khả dụng",
-      "unavailableDescription": "Trang này hiện không khả dụng trên máy này.",
-      "unavailableOtherDesktopDescription": "Trang này đang mở trên máy khác.",
-      "unavailableHostOfflineDescription": "{{host}} đang ngoại tuyến. Trang sẽ tải lại sau khi kết nối.",
       "download": {
         "started": "Đang tải {{filename}}…",
         "completed": "Đã tải xuống {{filename}}",
@@ -386,7 +378,7 @@
     },
     "reopenOnServer": {
       "action": "Mở lại trên máy chủ",
-      "pending": "Đang mở lại…",
+      "pending": "Đang mở…",
       "caveat": "Mở trang mới trên máy chủ từ xa tại địa chỉ cuối. Đăng nhập và trạng thái tạm thời có thể khác; trang mở từ biểu mẫu sẽ trống.",
       "failed": "Không mở được trang trên máy chủ từ xa. Kiểm tra kết nối rồi thử lại."
     },
@@ -519,16 +511,9 @@
         "pageChanged": "Trang này đã đóng hoặc đổi hồ sơ trong lúc nhập. Thử lại."
       },
       "notice": {
-        "importedMore_one": "Đã nhập {{count}} cookie cho {{domains}} và {{more}} trang khác. Tải lại trang để dùng.",
-        "importedMore_other": "Đã nhập {{count}} cookie cho {{domains}} và {{more}} trang khác. Tải lại trang để dùng.",
-        "imported_one": "Đã nhập {{count}} cookie cho {{domains}}. Tải lại trang để dùng.",
-        "imported_other": "Đã nhập {{count}} cookie cho {{domains}}. Tải lại trang để dùng.",
         "failed": "Nhập cookie thất bại: {{reason}}"
       },
       "sshPage": {
-        "label": "Trình duyệt trên thiết bị này",
-        "destination": "Nhập vào trình duyệt của {{host}}.",
-        "hostAgents": "Agent trên {{host}} dùng được các phiên đăng nhập này nhưng không đọc được cookie.",
         "stored": "Lưu trong trình duyệt của {{host}}.",
         "googleCookiesSkipped": "Chưa nhập cookie Google. Mở một trang duyệt qua {{host}}, rồi đăng nhập Google."
       }
@@ -639,8 +624,7 @@
       },
       "providers": {
         "title": "Nhà cung cấp",
-        "searchAgents": "Agent",
-        "antigravityAccount": "Tài khoản"
+        "searchAgents": "Agent"
       },
       "permissionsDescriptionOwnAgents": "Cuộc trò chuyện mới theo quyền của từng Agent trong Cài đặt → Agent.",
       "launch": {
@@ -703,21 +687,20 @@
       "statusBar": {
         "claudeToggleDescription": "Hiện token và chi phí Claude cho workspace hiện tại.",
         "codexToggleDescription": "Hiện token và chi phí Codex cho workspace hiện tại.",
-        "geminiToggleDescription": "Hiện token và chi phí Gemini cho workspace hiện tại.",
         "opencodeGoToggleDescription": "Hiện token và chi phí OpenCode Go cho workspace hiện tại.",
         "kimiToggleDescription": "Hiện mức sử dụng gói Kimi cho workspace hiện tại.",
         "minimaxToggleDescription": "Hiện mức sử dụng gói MiniMax cho workspace hiện tại.",
         "sshToggleDescription": "Hiện máy chủ SSH và Orca từ xa đã cài đặt khi có.",
         "resourceUsageToggleDescription": "Hiện Quản lý tài nguyên. Nhấp để xem CPU, bộ nhớ, phiên, daemon và quét dung lượng workspace.",
         "portsToggleDescription": "Hiện cổng workspace đang hoạt động. Nhấp để xem cổng trong workspace và cổng ngoài.",
-        "antigravityToggleDescription": "Hiện mức sử dụng gói Antigravity cho workspace hiện tại.",
         "grokToggleDescription": "Hiện mức sử dụng tín dụng gói Grok khi đăng nhập qua Grok CLI.",
         "cursorToggleDescription": "Hiện mức sử dụng gói Cursor khi đăng nhập qua cursor-agent hoặc Cursor IDE.",
         "zcodeToggleDescription": "Hiện hạn mức gói ZCode Coding.",
         "museToggleDescription": "Hiện hạn mức gói Muse từ Muse CLI.",
         "gitBlameDescription": "Hiện người sửa dòng có con trỏ gần nhất trên thanh trạng thái.",
         "gitBlameKeywordAuthor": "tác giả",
-        "gitBlameToggleDescription": "Hiện tác giả và thời gian sửa dòng có con trỏ. Nhấn để mở commit."
+        "gitBlameToggleDescription": "Hiện tác giả và thời gian sửa dòng có con trỏ. Nhấn để mở commit.",
+        "antigravityToggleDescription": "Hiện mức sử dụng gói Antigravity cho workspace hiện tại."
       },
       "menuBarIcon": {
         "description": "Giữ biểu tượng Orca và trạng thái hoạt động trên thanh menu macOS.",
@@ -880,14 +863,11 @@
         "edit": "Sửa",
         "copy": "Sao chép mật khẩu",
         "delete": "Xóa…",
-        "neverHeading": "Không bao giờ lưu cho {{count}} trang",
         "removeNever": "Xóa",
         "importFailed": "Không nhập được mật khẩu",
         "importDuplicates": "{{count}} mục đã lưu từ trước",
         "importConflicts": "Giữ {{count}} mục vì đã lưu mật khẩu khác",
-        "importInvalid": "{{count}} dòng không đọc được",
         "importUndecryptable": "{{count}} mục được trình duyệt bảo vệ; hãy xuất CSV từ trình duyệt đó",
-        "imported": "Đã nhập {{count}} mật khẩu",
         "deleteAllConfirmDescription": "Mọi mật khẩu đã lưu trong hồ sơ {{profile}} sẽ bị xóa vĩnh viễn. Không thể hoàn tác.",
         "deletedAll": "Đã xóa dữ liệu mật khẩu",
         "offerToSave": "Đề xuất lưu mật khẩu",
@@ -957,7 +937,6 @@
       "defaultOpensAs": "Mở {{value0}} dạng",
       "defaultOpensAsChat": "Cuộc trò chuyện",
       "save": "Lưu",
-      "clearDefault": "Bỏ Agent mặc định",
       "autoUnsupported": "Duyệt thay tôi cần bản Orca mới hơn trên máy này.",
       "permissionsDescription": "Agent được làm bao nhiêu mà không cần hỏi. Agent có tham số khởi chạy tùy chỉnh vẫn giữ chúng.",
       "permissionsAutoDescription": "<agents>Agent được hỗ trợ</agents> tự duyệt các thao tác an toàn.",
@@ -1020,9 +999,6 @@
       "chatUnavailableOnWindows": "Chat {{value0}} chưa có trên Windows, nên {{value0}} mở trong terminal trên máy này. Chat trên máy macOS hoặc Linux vẫn hoạt động.",
       "undetectedCommandHint": "Nếu CLI {{agent}} được cài ngoài PATH, nhập đường dẫn đầy đủ tới tệp chạy trên máy này.",
       "agentActions": "Thao tác {{agent}}",
-      "showDetails": "Hiện chi tiết",
-      "hideDetails": "Ẩn chi tiết",
-      "defaultAutoBadge": "Mặc định · Tự động",
       "newAgentsTitle": "Agent mới",
       "defaultSurfaceServerDescription": "Mặc định cho Agent do {{host}} tự khởi chạy, như từ CLI hoặc worker điều phối. Agent bạn mở từ máy này theo lựa chọn của Máy tính này."
     },
@@ -1233,9 +1209,6 @@
       "tabs": {
         "title": "Tab"
       },
-      "about": {
-        "title": "Giới thiệu"
-      },
       "inlineBlameTitle": "Git blame cùng dòng",
       "inlineBlameDescription": "Hiện người sửa dòng có con trỏ gần nhất, và thời điểm sửa, ở cuối dòng.",
       "inlineBlameKeywordGit": "Git",
@@ -1306,7 +1279,8 @@
         "bot": "Quên, từ {{chat}}",
         "undo": "Hoàn tác",
         "tidyUp": "Dọn dẹp · Hoàn tác sẽ khôi phục mọi thay đổi MEMORY.md của lần này",
-        "tidied": "Đã dọn {{count}} dòng",
+        "tidied_one": "Đã dọn {{count}} dòng",
+        "tidied_other": "Đã dọn {{count}} dòng",
         "today": "Hôm nay",
         "yesterday": "Hôm qua",
         "secret": "{{author}} · Không hoàn tác được: có chứa thông tin bí mật",
@@ -1371,7 +1345,6 @@
         "firstLook": "Lần rà soát đầu: {{time}}",
         "notArmed": "Lần rà soát đầu tiên diễn ra vài giờ sau cuộc trò chuyện đầu tiên.",
         "took": "mất {{value}} phút",
-        "suggestions": "{{value}} đề xuất",
         "title": "Rà soát",
         "onDescription": "Đọc các ứng dụng và dự án đã kết nối để gợi ý bước tiếp theo. Chỉ đọc; không đăng bài hay sửa tệp.",
         "every": "Tần suất",
@@ -1460,12 +1433,8 @@
       "askNewHomeChat": "Hỏi trước khi mở Chat chính mới",
       "askNewHomeChatDescription": "Xác nhận trước khi Chat chính mới thay cuộc trò chuyện bot đang giữ.",
       "tidyUp": {
-        "readChats": "đã đọc {{count}} chat",
         "took": "mất {{value}} phút",
-        "merged": "Đã gộp {{count}} dòng lặp lại",
         "replaced": "Đã đánh dấu bị thay thế: {{fact}}",
-        "filed": "Đã xếp {{count}} dòng vào memory/{{topic}}.md",
-        "moved": "Đã chuyển {{count}} dòng cũ vào memory/archive.md",
         "reviewTitleNight": "Lần dọn đêm qua",
         "reviewTitle": "Lần dọn gần nhất",
         "learned": "Học từ các chat",
@@ -1491,7 +1460,6 @@
         "every": "Tần suất",
         "everyDescriptionAwake": "Nếu lúc đó máy đang ngủ, việc dọn sẽ chạy khi máy thức dậy. Chỉ chạy sau những đêm có chat mới. Mỗi lần dọn dùng gói {{agent}} của bạn, như một chat ngắn.",
         "lastTidied": "Dọn lần cuối",
-        "changes": "{{count}} thay đổi",
         "review": "Xem lại",
         "never": "Chưa có. Lần đầu sẽ chạy sau một đêm có chat mới.",
         "whileRunning": "Orca phải đang chạy trên máy này.",
@@ -1546,21 +1514,11 @@
     "updateDelay": {
       "description": "Số ngày chờ sau khi bản phát hành ra mắt trước khi Orca đề xuất cập nhật.",
       "none": "Không chờ",
-      "availableSoon": "Khả dụng {{relative}}",
-      "availableOn": "Khả dụng vào {{date}} ({{relative}})",
-      "clearedTitle": "Orca {{version}} đã sẵn sàng",
-      "heldTitle": "Orca {{version}} đang được hoãn",
-      "released": "Phát hành {{released}}",
-      "progress": "Thời gian đến khi có Orca {{version}}",
       "skipDelayOnceHint": "Kiểm tra bản phát hành này ngay. Cài đặt độ trễ giữ nguyên.",
-      "upToDateWithHeld": "Đã là bản mới nhất. Bản phát hành mới hơn được hoãn đến {{date}}.",
-      "heldReleaseReady": "Đã có bản phát hành mới hơn. Kiểm tra cập nhật để tải về.",
       "keywordDelay": "độ trễ",
       "keywordCooldown": "thời gian chờ",
       "keywordSecurity": "bảo mật",
       "1b4d825e0e": "Độ trễ cập nhật",
-      "ab7e864374": "Về độ trễ cập nhật",
-      "ee1d96f74a": "Bỏ qua độ trễ một lần",
       "teamManaged": "Do nhóm của bạn đặt"
     },
     "editorFormatOnSave": {
@@ -1723,8 +1681,7 @@
     "automaticUpdates": {
       "saveFailed": "Không lưu được cài đặt cập nhật tự động.",
       "title": "Cập nhật tự động",
-      "description": "Trên các bản cài đặt máy tính được hỗ trợ, Orca tải các bản cập nhật phù hợp theo lịch kiểm tra định kỳ và tự khởi động lại để cài.",
-      "info": "Về cập nhật tự động"
+      "description": "Trên các bản cài đặt máy tính được hỗ trợ, Orca tải các bản cập nhật phù hợp theo lịch kiểm tra định kỳ và tự khởi động lại để cài."
     },
     "cloudConsole": {
       "manageInBrowser": "Quản lý trong trình duyệt",
@@ -1994,10 +1951,6 @@
           }
         },
         "worktrees": {
-          "14bc053a47": "Chưa làm mới branch {{value0}} trên máy",
-          "localBaseRefRefreshFailedForWorktree": "Chưa làm mới branch {{value0}} trên máy cho \"{{value1}}\"",
-          "903b51c2ed": "Đã tạo workspace từ {{value0}}, nhưng Orca không thể fast-forward branch {{value1}} trên máy. {{value2}}",
-          "localBaseRefRefreshFailedDescriptionNamed": "Đã tạo workspace \"{{value0}}\" từ {{value1}}, nhưng Orca không thể fast-forward branch {{value2}} trên máy. {{value3}}",
           "localBaseRefRefreshFailedDetailDirtyNamed": "Worktree tại {{value0}} (nơi {{value1}} cục bộ đã được sao chép) có những thay đổi chưa được commit. Commit, lưu trữ hoặc loại bỏ những thay đổi đó, sau đó cập nhật {{value1}} cục bộ bằng tay.",
           "localBaseRefRefreshFailedDetailDirty": "Worktree nơi {{value0}} cục bộ đã được sao lưu có những thay đổi chưa được commit. Commit, lưu trữ hoặc loại bỏ những thay đổi đó, sau đó cập nhật {{value0}} cục bộ bằng tay.",
           "localBaseRefRefreshFailedDetailNotFastForward": "Branch {{value0}} trên máy không tồn tại hoặc không thể fast-forward từ branch gốc từ xa. Kiểm tra commit chỉ có trên máy trước khi tự cập nhật.",
@@ -2195,9 +2148,6 @@
             "creation": {
               "f3785eddc2": "Tab trình duyệt mới"
             }
-          },
-          "availability": {
-            "web": "Workspace nổi chạy ngay trên máy tính này, nên chỉ có trong ứng dụng Orca cho máy tính."
           }
         }
       },
@@ -2502,13 +2452,11 @@
             "totalTooLarge": "{{fileName}} sẽ khiến tổng dung lượng tệp đính kèm vượt {{maxSize}}.",
             "dimensionsTooLarge": "Kích thước {{fileName}} quá lớn để xem trước an toàn.",
             "invalidImage": "{{fileName}} không phải ảnh hợp lệ được hỗ trợ.",
-            "additionalErrors": "Không đính kèm được {{count}} ảnh bổ sung.",
             "compressed": "Đã nén {{fileName}} từ {{originalSize}} xuống {{size}} để vừa giới hạn đính kèm."
           }
         }
       },
       "activateAiVaultStructuredSession": {
-        "unavailable": "Phiên Agent có cấu trúc chưa khả dụng. Hãy thử lại sau.",
         "gone": "Cuộc trò chuyện này không còn trên máy chủ này nên không thể mở lại tại đây.",
         "hostCannotOpen": "Cập nhật Orca để mở lại cuộc trò chuyện này.",
         "notLocatedNamed": "Orca không tìm thấy nơi {{agent}} đang chạy, nên không mở được.",
@@ -2717,15 +2665,11 @@
           "failedToLoadUsage": "Không tải được dữ liệu sử dụng",
           "failedToParseCliOutput": "Không phân tích được đầu ra CLI",
           "fetchAborted": "Đã hủy lấy giới hạn tốc độ",
-          "geminiCredentialsNotFound": "Không tìm thấy thông tin đăng nhập Gemini CLI",
-          "geminiOauthDisabled": "OAuth của Gemini CLI đang tắt trong cài đặt",
-          "geminiProjectIdLoadFailed": "Không tải được ID dự án Gemini (HTTP {{status}})",
-          "geminiProjectIdMissingInResponse": "Phản hồi API không có ID dự án Gemini",
-          "geminiProjectIdNotFound": "Không tìm thấy ID dự án Gemini",
           "grokAuthInvalid": "Tệp xác thực Grok không hợp lệ",
           "grokAuthUnreadable": "Không đọc được tệp xác thực Grok",
           "grokBillingConfigMissing": "Phản hồi thanh toán của Grok thiếu cấu hình",
           "grokBillingUsageMissing": "Phản hồi thanh toán của Grok thiếu mức dùng tín dụng",
+          "grokBuild2UsageUnsupported": "Chưa xem được mức sử dụng Grok khi đăng nhập bằng Grok Build 2.0",
           "grokNotSignedIn": "Chưa đăng nhập Grok — chạy grok login",
           "grokSignInExpired": "Phiên đăng nhập Grok đã hết hạn — chạy grok trên máy đang chạy Orca; đăng nhập nếu được hỏi. Không cần gửi tin nhắn chat.",
           "grokUsageFailedHttp": "Yêu cầu mức sử dụng Grok thất bại (HTTP {{status}})",
@@ -2736,7 +2680,9 @@
           "kimiCredentialsUnreadable": "Không đọc được thông tin đăng nhập Kimi",
           "kimiNotSignedIn": "Chưa đăng nhập Kimi Code",
           "kimiQuotaWindowsMissing": "Phản hồi mức sử dụng Kimi thiếu các khoảng hạn mức",
-          "kimiSessionExpired": "Phiên Kimi đã hết hạn — chạy kimi {{where}}, rồi thử lại mức sử dụng.",
+          "kimiSessionExpiredLocal": "Phiên Kimi đã hết hạn — chạy kimi trên máy đang chạy Orca rồi tải lại mức sử dụng.",
+          "kimiSessionExpiredWsl": "Phiên Kimi đã hết hạn — chạy kimi trong WSL ({{distro}}) rồi tải lại mức sử dụng.",
+          "kimiSessionExpiredWslDefault": "Phiên Kimi đã hết hạn — chạy kimi trong bản phân phối WSL mặc định rồi tải lại mức sử dụng.",
           "kimiUsageFailedHttp": "Yêu cầu mức sử dụng Kimi thất bại (HTTP {{status}})",
           "kimiUsageRequestFailed": "Yêu cầu mức sử dụng Kimi thất bại",
           "kimiUsageUnauthorizedHttp": "Yêu cầu mức sử dụng Kimi bị từ chối quyền (HTTP {{status}})",
@@ -2757,13 +2703,11 @@
           "opencodeNoWorkspaceIdShort": "Không tìm thấy ID workspace",
           "ptyTimeout": "PTY hết thời gian",
           "ptyUsageTimeout": "PTY hết thời gian — bảng /usage không hiện",
-          "quotaFetchFailed": "Lấy hạn mức thất bại ({{status}})",
           "rpcFailed": "RPC thất bại",
           "rpcProcessExited": "Tiến trình RPC thoát bất ngờ",
           "rpcTimeout": "RPC hết thời gian",
           "sessionCookieNotConfigured": "Chưa cấu hình cookie phiên",
           "signInWithChatgpt": "Đăng nhập bằng ChatGPT",
-          "tokenRefreshFailed": "Làm mới token thất bại",
           "unknown": "Lỗi chưa rõ",
           "usagePageFetchFailed": "Tải trang mức sử dụng thất bại ({{status}})",
           "waitingForClaudeSession": "Đang chờ phiên Claude",
@@ -2884,7 +2828,6 @@
         "cd50cec5d7": "Điều phối nhiều Agent lập trình qua Orca.",
         "58a868e8e4": "Điều phối",
         "7c79d3b7bf": "Tùy chọn",
-        "b1c2f8b0ac": "Chuyển tài khoản và cài đặt mức sử dụng cho Claude, Codex, Gemini, OpenCode Go, MiniMax và Grok.",
         "f70ac54d38": "Tài khoản AI",
         "4121f7a0a2": "Quản lý Agent AI, đặt mặc định và tùy chỉnh lệnh.",
         "b49abbd2f7": "Agent",
@@ -2907,8 +2850,7 @@
         "automationsTitle": "Tự động hóa",
         "automationsDescription": "Lên lịch việc cho Agent và chọn hiển thị Tự động hóa trên thanh bên.",
         "shareSkillsTitle": "Chia sẻ kỹ năng",
-        "shareSkillsDescription": "Chia sẻ kỹ năng qua liên kết riêng tư. Ai có liên kết đều có thể cài.",
-        "floatingWorkspaceWebDescription": "Tab terminal và Markdown toàn cục."
+        "shareSkillsDescription": "Chia sẻ kỹ năng qua liên kết riêng tư. Ai có liên kết đều có thể cài."
       },
       "useAppMenuPaste": {
         "pasteTooLarge": "Nội dung dán quá lớn."
@@ -3389,9 +3331,6 @@
       "NewWorkspaceComposerCard": {
         "openExistingWorkspace": "Mở workspace có sẵn",
         "createMultiple": "Tạo thêm",
-        "cbb47ee0dc": "Chỉ hỗ trợ dự án Git trên máy.",
-        "d861de981b": "Checkout một phần",
-        "090cfedeb4": "Ghi chú",
         "f8728aa4f9": "Ghi chú",
         "0ee17638fe": "Tên workspace",
         "2688050e4b": "Tên",
@@ -3431,7 +3370,6 @@
         "chooseRunTarget": "Chọn máy chạy",
         "noRunTargets": "Không có mục tiêu chạy nào sẵn sàng cho dự án này.",
         "perWorkspaceEnvHint": "Cung cấp một môi trường theo yêu cầu từ một công thức",
-        "branchName": "Tên branch",
         "connectTimedOut": "Kết nối đã hết thời gian. Nó vẫn có thể đang kết nối ở chế độ nền.",
         "connectingHost": "Đang kết nối…",
         "connectHost": "Kết nối",
@@ -3480,16 +3418,13 @@
         "6ad2c1ab9c": "Không có tệp thay đổi.",
         "filesUnavailable": "Không thể tải các tệp đã thay đổi.",
         "filesRetry": "Thử lại",
-        "4d18310d55": "Tệp thay đổi",
         "94d95cf1f7": "Kiểm tra",
         "9e8d45700e": "Cuộc trò chuyện",
-        "dd5d9a4f17": "cập nhật {{value0}}",
         "71a3c0f9d2": "Bắt đầu workspace",
         "00b7b82329": "branch HEAD",
         "c44b70352b": "branch gốc",
         "8ecda455a0": "Mở trên GitHub",
         "1a2570e18e": "Bắt đầu workspace mới",
-        "57c13a5aa4": "Thao tác khác với workspace PR",
         "25690a3855": "Bắt đầu workspace từ PR",
         "a459866967": "Tiếp tục workspace của PR",
         "347034903a": "Sao chép liên kết GitHub",
@@ -3532,7 +3467,6 @@
         "c057f2fcb0": "Không thể làm mới các kiểm tra mà không có đường dẫn kho mã.",
         "6591b1fa82": "Hủy",
         "7df8d5fc60": "Mở hộp merge trên GitHub",
-        "1939d0f663": "Pull Request",
         "973ef2fac9": "Không tắt được tự merge",
         "d31f4b508c": "Không bật được tự động merge",
         "0f5821b035": "Đã tắt tự động merge",
@@ -3584,23 +3518,15 @@
         "dace0d1a9f": "Nhập người duyệt",
         "77d9388fb0": "không rõ",
         "c9e7094a7b": "Tiếp tục workspace",
-        "3b6886b2ee": "Đã sao chép",
         "35a0573f41": "Chú thích",
-        "a4541fd3db": "Sửa lượt kiểm tra lỗi",
         "c808db1dd1": "Sửa lỗi kiểm tra",
         "c4c02ea23e": "Không tự tạo được workspace để sửa lỗi.",
         "f119e5f5ef": "Trả lời",
         "894cfd884b": "Đang đăng…",
-        "9d5425918e": "Mở lại PR",
         "96d013ed28": "Đóng Pull Request",
-        "eca289e593": "Merge cần kho mã cục bộ đã đăng ký",
         "31a7b202f2": "Trả lời @{{value0}}",
         "408e634fbb": "Trả lời trong luồng duyệt này",
         "5821aab360": "Không thể đăng trả lời.",
-        "1378d79e83": "Bên cạnh nhau",
-        "e5f4a24f78": "Nội tuyến",
-        "dd94111c18": "Thu gọn tất cả",
-        "eb722a5a8c": "Mở rộng tất cả",
         "19628e058d": "Không thể thêm bình luận đánh giá.",
         "56ec6eafb7": "Mở chi tiết PR để xem người duyệt.",
         "7f964a365a": "Xóa người duyệt",
@@ -3615,8 +3541,6 @@
         "closePullRequestFailed": "Không đóng được Pull Request",
         "reopenPullRequestFailed": "Không thể mở lại Pull Request",
         "diffLoadTimedOut": "Hết thời gian tải diff.",
-        "filesViewed_one": "Đã xem {{viewed}} / {{count}} tệp",
-        "filesViewed_other": "Đã xem {{viewed}} / {{count}} tệp",
         "updatedRelativeTime": "cập nhật {{time}}",
         "resolvedThreadBy": "Luồng đã giải quyết của {{author}}",
         "resolvedCommentBy": "Bình luận đã giải quyết của {{author}}",
@@ -3626,7 +3550,9 @@
           "commenter": "Người bình luận",
           "participant": "Người tham gia",
           "teamMember": "Thành viên nhóm"
-        }
+        },
+        "eb722a5a8c": "Mở rộng tất cả",
+        "dd94111c18": "Thu gọn tất cả"
       },
       "QuickOpen": {
         "1dbd3f59ff": "Di chuyển",
@@ -3784,7 +3710,7 @@
         "99c2755218": "Tìm issue hoặc nhập JQL, ví dụ project = ABC",
         "2ff9fd71fd": "Làm mới issue Jira",
         "0b65d3fb2c": "Tìm dự án Linear…",
-        "eec0c5c079": "Tìm issue Linear…",
+        "eec0c5c079": "Tìm kiếm...",
         "8964184a8b": "Làm mới Linear",
         "3feb524d42": "Issue Linear mới",
         "0cbf7e5cf3": "Chế độ tác vụ Linear",
@@ -4012,7 +3938,6 @@
         "f58b5c57a6": "Mới:",
         "ec8fe71cfc": "Cập nhật",
         "44324ef542": "Ghi chú phát hành",
-        "fdd4a364fa": "Các phiên sẽ không bị gián đoạn.",
         "05ad78a6d1": "Orca v{{value0}} đã sẵn sàng.",
         "318d3b4bc7": "Bỏ qua bản cập nhật",
         "9abc59f814": "Có bản cập nhật",
@@ -4028,8 +3953,7 @@
         "7f1a4c9e02": "Trình quản lý gói hệ thống của bạn đã cài đặt Orca, vì vậy hãy cập nhật nó từ đó — Orca không thể tự cài đặt bản phát hành này.",
         "compatibilityModeFailed": "Không bật được chế độ tương thích. {{message}}",
         "moreSinceLastUpdate": "+{{count}} mục khác từ lần cập nhật trước",
-        "downloadingPercent": "Đang tải… {{percent}}%",
-        "b3b02a9d84": "Thử lại"
+        "downloadingPercent": "Đang tải… {{percent}}%"
       },
       "WorktreeJumpPalette": {
         "ac037cfac2": "Di chuyển",
@@ -4041,15 +3965,11 @@
         "52404f8096": "Tab hiện tại",
         "739bda980c": "chính",
         "556e7232ca": "Hiện tại",
-        "684e8d7bc2": "Đang thu thập worktree và tab gần đây.",
-        "ff908adfe9": "Đang tải đích chuyển",
         "4ee378034d": "Chuyển đến…",
         "f7fda8d562": "Tạo một worktree hoặc mở một tab trong Orca để bắt đầu.",
         "1628fd7dfa": "Không có worktree, cài đặt, hành động hoặc tab đang mở nào hoạt động",
         "b781ae05e3": "Nhập để tìm kiếm các worktree, cài đặt, tab và hành động.",
         "f60f8730be": "Không có worktree khác để chuyển",
-        "c4afa68159": "Thử worktree, dự án, cài đặt, thao tác, tiêu đề tab, prompt Agent, URL, PR hoặc cổng.",
-        "dbd9d87eec": "Không có kết quả khớp tìm kiếm",
         "2c38630a01": "Workspace không còn tồn tại",
         "7726ce9970": "Tab giả lập di động không còn tồn tại",
         "d7d496a451": "Trang trình duyệt không còn tồn tại",
@@ -4069,7 +3989,6 @@
         "repoGroupBadge": "Nhóm kho mã",
         "pluginCommandFailed": "Không thể chạy lệnh tiện ích.",
         "recentChatsTerminalsHeader": "Chat và terminal gần đây",
-        "27f10cca63": "Tìm cuộc trò chuyện, terminal, workspace, tác vụ, cài đặt và thao tác…",
         "2770f02910": "Tìm cuộc trò chuyện, terminal, workspace, tác vụ, cài đặt và thao tác",
         "lastActiveTime": "Hoạt động cách đây {{value0}}",
         "resultsFound_one": "Tìm thấy {{count}} kết quả.",
@@ -4324,12 +4243,7 @@
           "ea3416d646": "Người được giao",
           "b1d9fdea08": "Nhãn",
           "24754c44ad": "Tác giả",
-          "764a0b4ce1": "Trạng thái",
-          "f0cf6dd591": "tắt",
-          "1e9b5244f2": "bật",
           "b930de7194": "Chỉ bản nháp",
-          "e0002f1eba": "đã chọn",
-          "2b2f019091": "Mọi trạng thái",
           "0fd3249e2e": "Đã đóng",
           "d78b60b5c2": "Mở",
           "bd162b7d5a": "Đã merge",
@@ -4338,7 +4252,6 @@
           "labelCount_other": "{{count}} nhãn",
           "authorCount_one": "{{count}} tác giả",
           "authorCount_other": "{{count}} tác giả",
-          "allStates": "Tất cả",
           "filterPullRequests": "Lọc Pull Request",
           "filterIssues": "Lọc issue",
           "filterOrTypeLogin": "Lọc hoặc nhập tên đăng nhập…",
@@ -4498,7 +4411,6 @@
           },
           "PendingNativeChatCreation": {
             "sendBlockedFailed": "Thử tạo lại worktree để gửi",
-            "sendBlockedHeld": "Gửi khi worktree sẵn sàng",
             "openingChat": "Đang mở chat…"
           },
           "WorktreeSetupSteps": {
@@ -4533,9 +4445,8 @@
             "3828408538": "Xóa {{value0}}",
             "a9957007eb": "Bỏ qua {{value0}}",
             "bbb1ab6a6f": "Chọn {{value0}}",
-            "b771c92598": "Xóa mục đã chọn",
             "7eee951968": "Đang quét workspace",
-            "7ae2ad30f4": "Làm mới",
+            "191f0bc98e": "Đóng",
             "7f451a3e2c": "Không bỏ qua được đề xuất dọn dẹp",
             "662b8ec3f8": "Quét dọn workspace thất bại",
             "9cc26c019d": "Xóa",
@@ -4601,10 +4512,6 @@
             "ebcf6ba29e": "Màu hex không hợp lệ.",
             "1cec618bcc": "Trình chọn {{value0}}"
           }
-        },
-        "dialog": {
-          "f26c4baeda": "Đóng",
-          "minimize": "Thu nhỏ"
         },
         "repo": {
           "multi": {
@@ -5102,19 +5009,10 @@
             "omniboxPlaceholderWithHistory": "Tìm tab, lịch sử, tệp, URL, Agent…"
           },
           "TabBarQuickCommandsButton": {
-            "a2c7a33831": "Lệnh",
             "20bbd75896": "Không có lệnh",
-            "b82e237a4b": "Lệnh nhanh khác",
-            "85482c57bc": "Chạy lệnh nhanh",
-            "b775303755": "Chạy lệnh nhanh: {{value0}}",
             "196593b6a9": "Xóa {{value0}}",
             "15529ede69": "Sửa {{value0}}",
-            "1d411fb6a5": "Lưu lệnh nhanh cho kho mã này",
-            "8f1e971966": "Thêm lệnh nhanh",
             "3220e2da27": "Lệnh nhanh này sẽ bị xóa khỏi danh sách đã lưu.",
-            "37e1bb90ce": "Chạy: {{value0}}",
-            "77ac113df0": "Bắt đầu {{value0}}: {{value1}}",
-            "7b1c9d6ae1": "Chạy",
             "be8f0ff166": "Xóa",
             "f3a8c2d1e7": "Tìm lệnh nhanh...",
             "b4e7f9a2c1": "Không có lệnh khớp",
@@ -5122,7 +5020,13 @@
             "53b17a4b1b": "Không sao chép được",
             "a9a564b7e7": "Sao chép {{value0}}",
             "69a1441a21": "Không có gì để sao chép",
-            "192a4616a5": "Thao tác lệnh nhanh"
+            "192a4616a5": "Thao tác lệnh nhanh",
+            "b82e237a4b": "Lệnh nhanh khác",
+            "85482c57bc": "Chạy lệnh nhanh",
+            "b775303755": "Chạy lệnh nhanh: {{value0}}",
+            "37e1bb90ce": "Chạy: {{value0}}",
+            "77ac113df0": "Bắt đầu {{value0}}: {{value1}}",
+            "7b1c9d6ae1": "Chạy"
           },
           "tab": {
             "create": {
@@ -5171,10 +5075,6 @@
           },
           "TerminalTabLeadingIcon": {
             "7ab2964bea": "Agent hoàn tất nhưng chưa xem"
-          },
-          "TabBarQuickCommandAddActions": {
-            "45a2f36d51": "Lệnh",
-            "b856c833ae": "Lệnh trên {{value0}}"
           },
           "TabBarQuickCommandHostLoadStatus": {
             "82e294f3ca": "Không kết nối được máy chủ",
@@ -5244,7 +5144,6 @@
           },
           "ResourceUsageStatusSegment": {
             "92924a14e3": "Dọn dẹp workspace",
-            "27a74f91f0": "Hiện không có gì đang chạy",
             "2aa2de6cb9": "Tên",
             "e7cf14ec78": "Không lấy được danh sách phiên terminal; dữ liệu có thể đã cũ.",
             "93b0de3c21": "Khởi động lại",
@@ -5268,12 +5167,7 @@
             "16bc3c998a": "Xóa workspace {{value0}}",
             "0f9e50eb07": "Khác",
             "d406915b78": "Trình hiển thị",
-            "81cd37af99": "Chính",
-            "fa6d36758d": "Buộc dừng phiên {{value0}}",
-            "endOrphanTerminals_one": "Đóng {{count}} terminal không còn dùng",
-            "endOrphanTerminals_other": "Đóng {{count}} terminal không còn dùng",
-            "orphanCount_one": "{{count}} không còn dùng",
-            "orphanCount_other": "{{count}} không còn dùng"
+            "81cd37af99": "Chính"
           },
           "SshStatusSegment": {
             "3ad70e0365": "Quản lý máy chủ từ xa…",
@@ -5294,8 +5188,6 @@
             "runtime_last_close_reason": "Đã đóng: {{value0}}",
             "runtime_reconnect_attempt": "Lần thử {{value0}}",
             "runtime_workspace_window_closed": "Cửa sổ workspace đã đóng",
-            "connectedHostCount_one": "{{count}} máy chủ",
-            "connectedHostCount_other": "{{count}} máy chủ",
             "searchSshHosts": "Tìm máy SSH…",
             "noMatchingSshHosts": "Không có máy SSH nào khớp.",
             "moreSshHostMatches_one": "Còn {{count}} kết quả khớp. Gõ tiếp để thu hẹp.",
@@ -5309,7 +5201,6 @@
             "24ac89df1a": "Máy chủ từ xa",
             "5e59007df4": "Mức sử dụng Kimi",
             "8c86cd77b0": "Mức sử dụng OpenCode Go",
-            "c1df0d67ec": "Mức sử dụng Gemini",
             "c0909c686e": "Mức sử dụng Codex",
             "3885eb74d8": "Mức sử dụng Claude",
             "c8857b40f7": "Làm mới dữ liệu sử dụng",
@@ -5338,7 +5229,6 @@
             "c0e972d726": "Hủy",
             "3bbf140864": "Mức sử dụng MiniMax",
             "remoteServerLabel": "Máy chủ từ xa",
-            "antigravityUsage": "Mức sử dụng Antigravity",
             "grokUsageMenu": "Mức sử dụng Grok",
             "floatingTerminalNewActivity": "{{label}}, có hoạt động mới",
             "4fba7dc1e7": "Dư {{value0}}",
@@ -5367,31 +5257,21 @@
             "9a542f46c7": "Ẩn khỏi thanh trạng thái",
             "84c3b15dca": "Giới hạn sử dụng Agent",
             "d663430cf9": "Cấu hình theo dõi mức sử dụng",
-            "remoteLabel": "Chưa có mức sử dụng trên {{host}}",
-            "remoteTitle": "Mức sử dụng trên {{host}}",
-            "remoteBody": "Workspace này chạy trên {{host}} nên thanh trạng thái hiện mức sử dụng của máy đó. Đăng nhập Agent ở đó, hoặc chuyển sang workspace cục bộ để xem mức sử dụng của máy này.",
-            "remoteOpenAccounts": "Mở tài khoản trên {{host}}"
+            "remoteLabel": "Chưa có mức sử dụng trên {{host}}"
           },
           "SkillUpdateStatusSegment": {
             "runningLabel": "Cập nhật kỹ năng",
             "runningOne": "Đang cập nhật {{value0}}…",
-            "runningAria": "Đang cập nhật kỹ năng. Nhấp để xem chi tiết.",
             "successLabel": "Đã cập nhật kỹ năng",
-            "successAria": "Đã cập nhật kỹ năng. Nhấp để xem chi tiết.",
-            "attentionAria": "Một số bản cập nhật kỹ năng đã bị bỏ qua. Nhấp để xem chi tiết.",
-            "attentionLabel": "Kỹ năng cần xử lý",
             "attentionTooltip": "Một số bản cập nhật kỹ năng đã bị bỏ qua, nhấp để xem chi tiết",
             "runningSkills_one": "Đang cập nhật {{count}} kỹ năng…",
             "runningSkills_other": "Đang cập nhật {{count}} kỹ năng…"
           },
           "UpdateStatusSegment": {
-            "5cd13105a3": "Cập nhật thất bại. Nhấp để mở chi tiết.",
             "2201df6987": "Cập nhật thất bại — nhấp để xem chi tiết",
             "8533c12c3c": "Cập nhật thất bại",
-            "962404f68e": "Sẵn sàng cài bản cập nhật. Nhấp để mở chi tiết.",
             "248ee5d8ef": "Đang tải Orca v{{value0}}… {{value1}}%",
             "57a29c3b0e": "Sẵn sàng cập nhật",
-            "fd1d3b3a1d": "Đang tải bản cập nhật, {{value0}}%. Nhấp để mở chi tiết.",
             "9d13213a56": "Orca v{{value0}} sẵn sàng cài đặt"
           },
           "WorkspaceSpaceCompactPanel": {
@@ -5400,7 +5280,6 @@
             "6a5dc3c61a": "Xem lại",
             "8ff597593d": "Dung lượng",
             "0582df6d2e": "Quét",
-            "f5e1a84d79": "Làm mới",
             "2af2174d6d": "Hủy",
             "5691353a21": "Đang dừng",
             "0583c806ac": "Chưa quét dung lượng ổ đĩa của workspace.",
@@ -5574,6 +5453,12 @@
                 "message": "Mức sử dụng sẽ cập nhật ở lần chạy Claude tiếp theo."
               }
             },
+            "codex": {
+              "waiting": {
+                "label": "Cập nhật khi Codex chạy",
+                "message": "Mức sử dụng Codex sẽ cập nhật vào lần Codex chạy tiếp theo."
+              }
+            },
             "justNow": "vừa xong",
             "minutesAgo": "{{minutes}} phút trước",
             "hoursAgo": "{{hours}} giờ trước",
@@ -5581,7 +5466,12 @@
             "notYetUpdated": "Chưa cập nhật",
             "rateLimitResetsAvailable_one": "Có {{count}} lượt đặt lại hạn mức",
             "rateLimitResetsAvailable_other": "Có {{count}} lượt đặt lại hạn mức",
-            "unsupportedOwner": "Không có dữ liệu sử dụng cho {{server}}"
+            "unsupportedOwner": "Không có dữ liệu sử dụng cho {{server}}",
+            "deepseek": {
+              "expired": {
+                "apiKey": "Khóa API DeepSeek bị từ chối. Thay trong Cài đặt."
+              }
+            }
           },
           "SshTargetStatusRow": {
             "sshHost": "Máy chủ SSH"
@@ -5681,29 +5571,15 @@
             "server_replaced_explanation": "Orca kết nối tới máy đó bằng người dùng SSH khác, hoặc máy chủ đã được cài lại. Trong Cài đặt › Máy chủ Orca từ xa, mở menu ⋯ của máy chủ này, chọn Quên…, rồi kết nối máy SSH để ghép nối với máy chủ hiện tại."
           },
           "NativeChatResumeStatusSegment": {
-            "tooltip": "Mở danh sách Agent bị gián đoạn có thể tiếp tục",
-            "failedTooltip": "Orca không tiếp tục được các Agent này sau khi khởi động lại. Nhấp để xem chi tiết.",
-            "checkTooltip": "Orca không tiếp tục được, hoặc không xác nhận được đã tiếp tục, các Agent này sau khi khởi động lại. Nhấp để xem chi tiết.",
-            "resumingTooltip": "Đang khôi phục các Agent bị gián đoạn và yêu cầu chúng làm tiếp…",
             "resumingProgressLabel": "Đang tiếp tục Agent {{value0}}/{{value1}}",
-            "resumingProgressAria": "Đang tiếp tục Agent, xong {{value0}}/{{value1}}. Nhấp để xem chi tiết.",
-            "resumedTooltip": "Orca đã tiếp tục các Agent sau khi khởi động lại. Nhấp để xem.",
             "chatsFailedLabel_one": "{{count}} Agent không tiếp tục được",
             "chatsFailedLabel_other": "{{count}} Agent không tiếp tục được",
-            "chatsFailedAria_one": "{{count}} Agent không tiếp tục được. Nhấp để xem chi tiết.",
-            "chatsFailedAria_other": "{{count}} Agent không tiếp tục được. Nhấp để xem chi tiết.",
             "resumedLabelCount_one": "Đã tiếp tục {{count}} Agent",
             "resumedLabelCount_other": "Đã tiếp tục {{count}} Agent",
-            "resumedAriaCount_one": "Đã tiếp tục {{count}} Agent. Nhấp để xem.",
-            "resumedAriaCount_other": "Đã tiếp tục {{count}} Agent. Nhấp để xem.",
             "checkLabelCount_one": "{{count}} Agent cần kiểm tra",
             "checkLabelCount_other": "{{count}} Agent cần kiểm tra",
-            "checkAriaCount_one": "{{count}} Agent cần kiểm tra sau khi tiếp tục. Nhấp để xem chi tiết.",
-            "checkAriaCount_other": "{{count}} Agent cần kiểm tra sau khi tiếp tục. Nhấp để xem chi tiết.",
             "labelCount_one": "{{count}} Agent chờ tiếp tục",
-            "labelCount_other": "{{count}} Agent chờ tiếp tục",
-            "ariaLabelCount_one": "{{count}} Agent có thể tiếp tục",
-            "ariaLabelCount_other": "{{count}} Agent có thể tiếp tục"
+            "labelCount_other": "{{count}} Agent chờ tiếp tục"
           },
           "StatusBarUsageChangeNotices": {
             "compactTitle": "Mức sử dụng hiện hiển thị gọn",
@@ -5781,16 +5657,9 @@
             "mainWorktree": "worktree chính",
             "detached": "tách rời"
           },
-          "antigravity": {
-            "unknownAccount": "Tài khoản Google",
-            "accounts": "Tài khoản Antigravity đã lưu",
-            "readAgo": "Đã đọc {{time}}",
-            "notRead": "Chưa rõ mức sử dụng: chưa đọc"
-          },
           "AccountSwitchList": {
             "used": "Đã dùng",
             "left": "Trái",
-            "reset": "Đặt lại",
             "accounts": "Tài khoản"
           },
           "InlineUsageBars": {
@@ -6128,7 +5997,6 @@
           "c13b82793c": "Quản lý bản cài",
           "aee7b99cc6": "Cài đặt từ liên kết",
           "filterProvider": "Lọc theo Agent",
-          "filterSource": "Lọc theo nguồn",
           "allSources": "Tất cả",
           "clearFilters": "Xóa bộ lọc",
           "closeSkills": "Đóng mục Kỹ năng",
@@ -6549,8 +6417,7 @@
           "strandedDescription": "Chỉnh sửa vẫn nằm trong {{value0}}. Sao chép ra nơi an toàn trước khi cập nhật lại.",
           "preservedTitle": "Chỉnh sửa trên {{value0}} đã được lưu riêng",
           "preservedDescription": "Orca đã cập nhật kỹ năng và lưu chỉnh sửa vào {{value0}}.",
-          "uncertainTitle": "Orca không xác nhận được cập nhật kỹ năng trên {{value0}}",
-          "uncertainDescription": "Orca có thể đã cập nhật kỹ năng trên {{value0}} nhưng không xác nhận được kết quả. Nếu đã sửa kỹ năng trong lúc cập nhật, bản sao nằm trong {{value1}}."
+          "uncertainTitle": "Orca không xác nhận được cập nhật kỹ năng trên {{value0}}"
         },
         "SkillBackupPathLine": {
           "movedTo": "Đã chuyển bản cũ tới:",
@@ -6564,13 +6431,8 @@
             "ref": {
               "suggestion": {
                 "toast": {
-                  "670864ab52": "Đang cập nhật {{value0}} trên máy",
                   "84c62e4d7f": "Không bật được {{value0}}",
-                  "442552c656": "Mở Cài đặt và thử lại.",
-                  "34a03a6565": "Luôn cập nhật {{value0}}",
-                  "4a18052018": "{{value0}} trên máy đi sau {{value1}}",
-                  "staleLocalBranch_one": "Worktree mới đã cập nhật, nhưng {{branch}} cục bộ đang đi sau {{count}} commit nên diff AI có thể so với lịch sử cũ. Để Orca tự cập nhật branch này. Đổi bất cứ lúc nào trong <settings>Cài đặt › {{setting}}</settings>",
-                  "staleLocalBranch_other": "Worktree mới đã cập nhật, nhưng {{branch}} cục bộ đang đi sau {{count}} commit nên diff AI có thể so với lịch sử cũ. Để Orca tự cập nhật branch này. Đổi bất cứ lúc nào trong <settings>Cài đặt › {{setting}}</settings>"
+                  "442552c656": "Mở Cài đặt và thử lại."
                 }
               }
             }
@@ -6607,7 +6469,6 @@
           "addRemoteServer": "Thêm máy chủ từ xa",
           "addRemoteHost": "Thêm máy chủ từ xa",
           "addSshHostDetail": "Dùng máy có sẵn qua SSH.",
-          "addRemoteServerDetail": "Ghép nối với Orca đang chạy trên máy khác.",
           "addRemoteHostDetail": "Máy chủ SSH hoặc máy chủ Orca",
           "addWslHost": "Thêm bản phân phối WSL",
           "addWslHostDetail": "Chạy máy chủ Orca trong bản phân phối WSL 2. Tính năng thử nghiệm.",
@@ -6695,10 +6556,7 @@
           "eab8b45238": "Sao chép lỗi",
           "a23b22d16f": "Đã sao chép",
           "74fc00776f": "Chi tiết lỗi",
-          "ca3b225195": "Không tự đặt được tên branch",
-          "couldNotGenerateBranchName": "Orca không tạo được tên branch cho <name>{{name}}</name> từ tin nhắn đầu tiên gửi Agent.",
           "tryAgain": "Thử lại",
-          "namingBranch": "Đang đặt tên branch…",
           "errorDetailsAt": "Chi tiết lỗi · {{time}}",
           "reasonNothingYet": "Chưa có thay đổi nào để đặt tên branch.",
           "reasonBranchChanged": "Branch đã thay đổi trong lúc Orca đặt tên.",
@@ -6712,8 +6570,7 @@
           "reasonNoDistinctName": "Tên được tạo trùng với tên hiện tại.",
           "reasonFirstMessageUnavailable": "Orca không tìm thấy tin nhắn đầu tiên của workspace này.",
           "reasonAlreadyNamed": "Workspace này đã được đổi tên.",
-          "reasonUnavailable": "Orca không thể đặt tên branch này nữa.",
-          "branchNameKept": "Đã giữ tên branch"
+          "reasonUnavailable": "Orca không thể đặt tên branch này nữa."
         },
         "CreateProjectLocationField": {
           "95548e33bf": "Chọn thư mục cha...",
@@ -7049,9 +6906,6 @@
           "0f33af979b": "Checkout một phần. Tệp ngoài các đường dẫn này không có trên ổ đĩa.",
           "4f964d5e8c": "một phần",
           "7d517f82e2": "chính",
-          "4eba2ea99e": "Không tự đặt được tên. Nhấp để xem chi tiết.",
-          "74522ee457": "đổi tên thất bại",
-          "02e19349f4": "Tự đổi tên thất bại: xem lỗi",
           "691ccfd622": "Đang xóa…",
           "deleteFailed": "Xóa thất bại",
           "35ccfe2475": "Dự án {{value0}}",
@@ -7672,24 +7526,18 @@
           "branch": {
             "batch": {
               "toast": {
-                "a3cdd9d9e6_one": "Git giữ {{count}} branch trên máy vì có thể chứa commit chưa merge. Thư mục workspace tương ứng không còn, nhưng commit vẫn trong kho mã. Orca có thể tiếp tục dọn dung lượng workspace trong nền.",
-                "a3cdd9d9e6_other": "Git giữ {{count}} branch trên máy vì có thể chứa commit chưa merge. Thư mục workspace tương ứng không còn, nhưng commit vẫn trong kho mã. Orca có thể tiếp tục dọn dung lượng workspace trong nền.",
-                "6310412304_one": "Xem {{count}} branch",
-                "6310412304_other": "Xem {{count}} branch",
                 "cea24c2b7d_one": "Đã xóa {{count}} workspace",
                 "cea24c2b7d_other": "Đã xóa {{count}} workspace",
-                "0e0379f24a_one": "Đã giữ {{count}} branch",
-                "0e0379f24a_other": "Đã giữ {{count}} branch",
                 "e61d78054f": "Đang xóa branch trên máy: {{value0}}",
                 "1e1a5f6763": "Branch trên máy đã xóa: {{value0}}",
                 "43d9395605": "Đã xóa {{value0}}, chưa xóa {{value1}}",
                 "d42f1f14e0_one": "Thử lại {{count}} branch",
                 "d42f1f14e0_other": "Thử lại {{count}} branch",
-                "0e0379f24a": "Đã giữ {{count}} branch",
-                "6310412304": "Xem {{count}} branch",
-                "a3cdd9d9e6": "Git giữ {{count}} branch trên máy vì có thể chứa commit chưa merge. Thư mục workspace tương ứng không còn, nhưng commit vẫn trong kho mã. Orca có thể tiếp tục dọn dung lượng workspace trong nền.",
                 "cea24c2b7d": "Đã xóa {{count}} workspace",
-                "d42f1f14e0": "Thử lại {{count}} branch"
+                "d42f1f14e0": "Thử lại {{count}} branch",
+                "0e0379f24a_one": "Đã giữ {{count}} branch",
+                "0e0379f24a_other": "Đã giữ {{count}} branch",
+                "0e0379f24a": "Đã giữ {{count}} branch"
               }
             }
           }
@@ -7724,11 +7572,6 @@
         "RepoScanUnavailableIndicator": {
           "title": "Quét worktree của {{value0}} thất bại",
           "retry": "Quét lại",
-          "retained": "Giữ worktree hiện có đến khi quét thành công. Nhấp biểu tượng cảnh báo để thử lại.",
-          "xcodeLicense": "Cần chấp nhận giấy phép công cụ phát triển Apple trước khi chạy Git.",
-          "developerTools": "Thiếu hoặc không dùng được công cụ dòng lệnh Apple.",
-          "architectureMismatch": "Không chạy được công cụ Git vì kiến trúc CPU không tương thích với máy này. Cài Git và công cụ liên quan đúng kiến trúc.",
-          "copyDiagnostics": "Sao chép chẩn đoán",
           "wslStoppedTitle": "Bản phân phối WSL {{value0}} đã dừng",
           "wslUnverifiableTitle": "Không xác nhận được bản phân phối WSL {{value0}} đang chạy",
           "wslRetained": "Đang hiện các worktree Orca đã biết. Danh sách sẽ làm mới khi Orca thấy bản phân phối chạy.",
@@ -7954,12 +7797,6 @@
           "67e3c33670": "Cookie phiên OpenCode Go",
           "0335bd31d5": "Dán toàn bộ tiêu đề Cookie opencode.ai, bao gồm __Host-console_session, để lấy giới hạn tốc độ.",
           "ea631977b5": "Cấu hình nhà cung cấp OpenCode Go.",
-          "c2aee76420": "Lấy thông tin OAuth từ Gemini CLI trên máy để xác thực Google cho {{value0}}. Đây là thông tin cấp cho Gemini CLI, không phải Orca. Có thể lỗi khi Google cập nhật CLI. Bạn tự chịu rủi ro khi dùng.",
-          "96f3649526": "Sử dụng thông tin đăng nhập Gemini CLI (thử nghiệm)",
-          "d676c41fc6": "Lấy thông tin OAuth từ Gemini CLI trên máy để xác thực Google. Đây là thông tin cấp cho Gemini CLI, không phải Orca. Có thể lỗi khi Google cập nhật CLI. Bạn tự chịu rủi ro khi dùng.",
-          "0c7f915b01": "Dùng thông tin đăng nhập Gemini CLI",
-          "973741a871": "Giữ phiên Gemini CLI hiện có. Thông tin đăng nhập Gemini không đăng nhập vào Antigravity.",
-          "0c64dc2a64": "Gemini CLI (cũ)",
           "db209ee572": "Xóa",
           "8a0f870153": "Xác thực lại",
           "3d245ef7d9": "Codex báo phiên đăng nhập này đã hết hạn",
@@ -8130,8 +7967,6 @@
           "0d9e293a02": "Làm mới",
           "c9b33eb5c0": "Đang làm mới…",
           "13647f9f80": "Đọc lại PATH của shell và phát hiện lại Agent đã cài",
-          "24e032fa34": "Mặc định",
-          "5f986a9b92": "Đặt làm mặc định",
           "cfb3f35775": "Tham số",
           "6f99bf5dd0": "Không có tham số mặc định",
           "8fbe1f37c1": "Môi trường",
@@ -8253,18 +8088,14 @@
         },
         "BrowserProfileRow": {
           "8e636cae25": "Đã xóa hồ sơ \"{{value0}}\".",
-          "2d4bea7f35": "Đã xóa cookie mặc định.",
           "796d846483": "Chưa nhập cookie",
           "c29648fe5b": "Đang hoạt động",
           "b4c167764d": "Đã nhập {{value0}} cookie từ tệp vào {{value1}}.",
           "a3f8c2d1e0b4": "Đã nhập {{value0}} cookie từ {{value1}} ({{value2}}) vào {{value3}}.",
           "b4e9d3f2a1c5": "Đã nhập {{value0}} cookie từ {{value1}} vào {{value2}}.",
           "c5a273a809": "Từ {{value0}}",
-          "4054c458e1": "Xóa cookie mặc định",
           "80bffd32bf": "Nhập cookie",
-          "bd7d68f138": "Từ tệp…",
-          "3b662becd5": "Xóa cookie trong hồ sơ Mặc định?",
-          "f159cf5a3e": "Thao tác này có thể đăng xuất khỏi các trang trong hồ sơ này."
+          "bd7d68f138": "Từ tệp…"
         },
         "BrowserUseComputerUseNotice": {
           "79209b37b9": "Nếu nhập cookie không phù hợp, Computer Use có thể điều khiển ứng dụng cục bộ và dùng phiên trình duyệt đã đăng nhập. Cài kỹ năng Orca Computer Use; macOS cần cấp quyền riêng tư.",
@@ -8502,10 +8333,7 @@
           },
           "worktreeCardStyle": {
             "title": "Kiểu thẻ",
-            "copy": "Chọn cách hiển thị thẻ workspace ở thanh bên.",
-            "ariaLabel": "Kiểu thẻ",
-            "classic": "Cổ điển",
-            "experimental": "Thử nghiệm"
+            "classic": "Cổ điển"
           },
           "appRail": {
             "title": "Thanh ứng dụng",
@@ -8598,32 +8426,14 @@
           "5cb5475664": "Hỏi trước khi đóng tab ghim"
         },
         "GeneralSupportSection": {
-          "af7d9f4396": "Cảm ơn bạn đã ủng hộ!",
           "6922c1fa2b": "Gắn sao Orca trên GitHub",
-          "511782265b": "Ủng hộ dự án bằng một sao trên GitHub.",
-          "55a87e5fd1": "Hỗ trợ Orca",
-          "964acc6bb4": "Gắn sao",
-          "397719bee5": "Đang gắn sao...",
-          "cb65c75b11": "Đang mở...",
-          "f2d4f877b2": "Mở GitHub"
+          "964acc6bb4": "Gắn sao"
         },
         "GeneralUpdateSettingsSection": {
-          "8a52ca1d02": "Ghi chú phát hành",
           "02dc082e70": "Không tải được bản cập nhật.",
           "ceb579abaf": "Kiểm tra cập nhật ứng dụng và cài phiên bản Orca mới.",
-          "bd79d412f0": "Kiểm tra cập nhật thất bại. {{value0}}",
-          "b9ad70c30d": "Lỗi cập nhật. {{value0}}",
-          "f40d88390d": "Bạn đang dùng phiên bản mới nhất.",
-          "31fd7150cf": "Đang kiểm tra cập nhật...",
-          "d69a09b672": "Tự kiểm tra cập nhật khi mở ứng dụng.",
           "6d27bd46e3": "Kiểm tra cập nhật",
-          "downloadUpdate": "Tải bản cập nhật",
-          "restartToUpdate": "Khởi động lại để cập nhật",
-          "versionAvailable": "Đã có phiên bản {{version}}.",
-          "externallyManagedVersionAvailable": "Đã có phiên bản {{version}}. Cập nhật Orca qua trình quản lý gói của hệ thống; Orca không tự cài bản này được.",
-          "versionReadyToInstall": "Phiên bản {{version}} đã sẵn sàng để cài.",
-          "versionInstalling": "Đang cài phiên bản {{version}}.",
-          "downloadingVersion": "Đang tải phiên bản {{version}} ({{percent}}%)…"
+          "externallyManagedVersionAvailable": "Đã có phiên bản {{version}}. Cập nhật Orca qua trình quản lý gói của hệ thống; Orca không tự cài bản này được."
         },
         "GeneralWorkspaceSettingsSection": {
           "3d538a98f7": "Chọn ứng dụng trong menu Mở bằng của workspace.",
@@ -9181,17 +8991,11 @@
           "b0a0c14a1c": "Thông tin dự án hiển thị ở thanh bên và tab.",
           "ee5a290616": "Mở dưới dạng thư mục. Không dùng được tính năng Git trong workspace này.",
           "323debba71": "Loại:",
-          "availableHostsDescription": "Máy chủ đã thiết lập dự án này.",
-          "availableHostsHelp": "Đường dẫn và cài đặt worktree riêng theo máy chủ; workspace mới có thể dùng bất kỳ cấu hình đã sẵn sàng.",
-          "viewingHost": "Đang xem máy chủ",
-          "currentSetup": "Hiện tại",
           "hostSetupStateReady": "Sẵn sàng",
           "hostSetupStateNotSetUp": "Chưa thiết lập",
           "hostSetupStateSettingUp": "Đang thiết lập",
           "hostSetupStateError": "Lỗi",
           "hostSetupStateUnsupported": "Không hỗ trợ",
-          "setupPathPending": "Đang chờ đường dẫn",
-          "openSetup": "Mở",
           "removeSetup": "Xóa",
           "hostSetupBlockedVersion": "Phiên bản máy chủ Orca không tương thích",
           "hostSetupMissingCapability": "Cập nhật Orca trên máy chủ để thiết lập dự án",
@@ -9207,9 +9011,6 @@
           "creatingPendingSetup": "Đang thêm...",
           "499a437335": "Danh tính",
           "hostSetupCheckingCapability": "Đang kiểm tra khả năng máy chủ",
-          "hostAvailability": "Máy chủ khả dụng",
-          "hostAvailabilityHelp": "Thêm dự án này trên máy chủ khác đã kết nối.",
-          "addToAnotherHost": "Thêm vào máy chủ khác",
           "addProjectHost": "Thêm dự án vào máy chủ",
           "addProjectHostHelp": "Chọn máy chủ khác nơi dự án cũng sẽ có.",
           "closeHostSetup": "Đóng",
@@ -9229,7 +9030,6 @@
           "hostStateUnknown": "Không rõ",
           "nestedHostLabel": "{{value0}} qua {{value1}}",
           "hostStateWorkspaceWindowClosed": "Cửa sổ workspace đã đóng",
-          "hostWorkspaceWindowClosedHelp": "Máy chủ vẫn kết nối nhưng cửa sổ Orca đã đóng. Mở Orca trên {{value0}} để dùng cấu hình này.",
           "externalWorktrees": "Worktree bên ngoài",
           "externalWorktreesDescription": "Chọn có hiện worktree tạo ngoài Orca cho dự án này hay không.",
           "externalWorktreesInherited": "Theo mặc định chung: {{value0}}",
@@ -9241,7 +9041,6 @@
           "41ccd99b57": "Runtime dự án",
           "38df44846b": "Branch gốc worktree mặc định",
           "077dc18a4a": "Dùng cài đặt chung",
-          "82733ff808": "Máy chủ khả dụng",
           "5ff7788414": "Vị trí worktree",
           "e856e61455": "Biểu tượng dự án"
         },
@@ -9333,8 +9132,6 @@
           "repair": "Ghép nối lại…",
           "serverAccessRevoked": "Đã thu hồi quyền",
           "pairedTwice": "Cùng máy chủ với {{value0}}, bị ghép nối hai lần. Xóa một bản để sửa được dự án của nó.",
-          "connectedNewProjectsHint": "Đã kết nối {{value0}}. Muốn tạo dự án mới ở đó theo mặc định, chọn máy này ở mục Dự án mới mở trên.",
-          "removeDefaultServerBlocked": "Máy chủ này là máy mặc định cho dự án mới. Chọn máy khác ở mục Dự án mới mở trên trước khi xóa.",
           "serverReplaced": "{{value0}} không phải máy chủ Orca mà máy này đã ghép nối: Orca kết nối tới máy đó bằng người dùng SSH khác, hoặc máy chủ đã được cài lại. Mở menu ⋯ tại đây, chọn Quên…, rồi kết nối máy SSH để ghép nối với máy chủ hiện tại."
         },
         "RuntimePairingGeneratedUrlRows": {
@@ -9989,10 +9786,6 @@
             "61f7d1fcbe": "bánh quy",
             "37020a02c2": "bảng điều khiển",
             "25591bf95b": "Dán toàn bộ header Cookie của opencode.ai, gồm __Host-console_session, để lấy hạn mức.",
-            "b7c2cee442": "thử nghiệm",
-            "7118d2f908": "thông tin đăng nhập",
-            "bada4a3218": "Lấy thông tin OAuth từ Gemini CLI cài trên máy để xác thực với Google.",
-            "d819755b02": "Dùng thông tin đăng nhập Gemini CLI",
             "35b461d817": "đăng nhập",
             "f2d666a886": "tùy chọn",
             "8b06729e0f": "đang dùng",
@@ -10198,7 +9991,6 @@
             "edbf0f63a0": "chi phí",
             "afbb6a3767": "token",
             "7f72de7cbe": "Hiện mức dùng token và chi phí OpenCode Go trên thanh trạng thái.",
-            "9660c5b2f1": "Hiện mức dùng token và chi phí Gemini trên thanh trạng thái.",
             "8dfd676c28": "Codex",
             "e9e4412545": "Hiện mức dùng token và chi phí Codex trên thanh trạng thái.",
             "dea0a9a665": "Anthropic",
@@ -10235,8 +10027,6 @@
               "status": "trạng thái",
               "duplicate": "bản sao"
             },
-            "antigravityUsageDescription": "Hiện mức sử dụng gói Antigravity trên thanh trạng thái.",
-            "antigravityKeyword": "Antigravity",
             "e7d1b0f3a5": "Hiện tín dụng Grok dùng trong tuần qua Grok CLI OAuth.",
             "usagePercentageDisplayTitle": "Phần trăm sử dụng",
             "usagePercentageDisplayDescription": "Chọn hiển thị phần trăm hạn mức đã dùng hay còn lại.",
@@ -10271,7 +10061,6 @@
             "1b404ee6ad": "Hiện nút Orca Mobile",
             "183e6b8ef9": "Mức sử dụng ZCode",
             "d408ece868": "Thu nhỏ vào khay khi đóng",
-            "585be839e9": "Mức sử dụng Gemini",
             "20e7d30150": "Mức sử dụng OpenCode Go",
             "ca64c95969": "Mức sử dụng Grok",
             "7f5d534f81": "Hiện nút Tự động hóa",
@@ -10286,7 +10075,9 @@
             "96e32c1118": "Mức sử dụng MiniMax",
             "e8d2710689": "Mức sử dụng Muse",
             "aff6e6afdf": "Phông chữ IDE",
-            "ba1f9d39a6": "Mức sử dụng Antigravity"
+            "ba1f9d39a6": "Mức sử dụng Antigravity",
+            "antigravityUsageDescription": "Hiện mức sử dụng gói Antigravity trên thanh trạng thái.",
+            "antigravityKeyword": "Antigravity"
           }
         },
         "auto": {
@@ -11652,9 +11443,6 @@
                   "793a06e899": "Kiểm tra lại",
                   "1a9475dace": "Tìm hiểu thêm",
                   "19fb419c12": "Đã cấu hình thông tin đăng nhập Gitea nhưng xác thực thất bại. Kiểm tra token, URL API cơ sở và quyền kho mã; khởi động lại Orca nếu vừa đổi biến môi trường.",
-                  "60708f23da": "chỉ khi Orca không suy ra được URL API từ remote.",
-                  "6da9dfa5de": "cho kho mã riêng tư và đặt",
-                  "fcbe0469fd": "Kho mã công khai được phát hiện từ Git remote. Đặt",
                   "0613928cb3": "Chưa xem được trạng thái Gitea trong môi trường chạy này.",
                   "05863d2599": "Pull Request và trạng thái commit qua Gitea REST API.",
                   "52f75876be": "Pull Request và trạng thái commit cho các kho mã được phát hiện",
@@ -11699,9 +11487,7 @@
         "providerAccountScope": {
           "remoteServer": "Máy chủ từ xa: {{value0}}",
           "remoteServerRateLimit": "Hạn mức API {{value0}} lấy từ CLI trên máy chủ từ xa này. Chọn máy khác trong menu Máy chủ ở đầu Cài đặt để xem hạn mức.",
-          "localRateLimit": "Hạn mức API {{value0}} lấy từ CLI trên máy tính này. Chọn máy chủ trong menu Máy chủ ở đầu Cài đặt để xem hạn mức của nó.",
-          "remoteServerCredentialsNewProjects": "Thông tin đăng nhập và kiểm tra tài khoản của nhà cung cấp này do máy chủ từ xa này quản lý. Muốn dùng máy khác, đổi Cài đặt > Máy chủ Orca từ xa > Dự án mới mở trên.",
-          "localCredentialsNewProjects": "Thông tin đăng nhập và kiểm tra tài khoản của nhà cung cấp này do ứng dụng máy tính này quản lý. Muốn dùng máy chủ, đổi Cài đặt > Máy chủ Orca từ xa > Dự án mới mở trên."
+          "localRateLimit": "Hạn mức API {{value0}} lấy từ CLI trên máy tính này. Chọn máy chủ trong menu Máy chủ ở đầu Cài đặt để xem hạn mức của nó."
         },
         "settingOwnership": {
           "clientDefault": "Mặc định ứng dụng",
@@ -12071,15 +11857,12 @@
         },
         "GeneralRemoteServerUpdates": {
           "serverCount": "{{value0}} máy chủ đã ghép",
-          "availableCount": "{{value0}} sẵn sàng cập nhật",
           "currentCount": "{{value0}} đã cập nhật",
           "manualCount": "{{value0}} thủ công",
           "offlineCount": "{{value0}} ngoại tuyến",
           "description": "Kiểm tra và cập nhật máy chủ Orca đã ghép đôi từ ứng dụng này.",
-          "updating": "Đang cập nhật máy chủ…",
           "serverCountOne": "1 máy chủ đã ghép",
           "fdd271abf0": "Máy chủ Orca từ xa",
-          "e4e5937469": "Kiểm tra cập nhật",
           "newerCount": "{{value0}} mới hơn ứng dụng này"
         },
         "RemoteServerUpdateDialog": {
@@ -12112,10 +11895,7 @@
           "restarting": "Đang khởi động lại…",
           "updated": "Đã cập nhật",
           "failed": "Cập nhật thất bại",
-          "serviceManagerHelp": "Cập nhật Orca trên máy chủ: dùng trình quản lý gói nếu cài từ .deb hoặc .rpm; nếu không, dùng trình quản lý dịch vụ đã khởi chạy Orca.",
-          "unpackedHelp": "Bản dựng phát triển phải được cập nhật từ checkout mã nguồn.",
-          "legacyHelp": "Máy chủ này không hỗ trợ cập nhật từ xa. Hãy cập nhật Orca trên máy chủ đó.",
-          "managedOverSshHelp": "Máy tính này cập nhật máy chủ qua SSH. Bấm Cập nhật ở dòng của máy chủ trong Máy chủ Orca từ xa."
+          "legacyHelp": "Máy chủ này không hỗ trợ cập nhật từ xa. Hãy cập nhật Orca trên máy chủ đó."
         },
         "BrowserLinkRoutingSetting": {
           "description": "Mở liên kết http(s) từ mọi nơi trong Orca bằng trình duyệt tích hợp. Trang đăng nhập và {{shortcut}} luôn dùng trình duyệt hệ thống.",
@@ -12295,30 +12075,14 @@
         },
         "ReleaseChannelSection": {
           "switchFailed": "Không chuyển sang bản dựng đó được.",
-          "title": "Kênh cập nhật",
-          "description": "Đổi kênh cập nhật hoặc chuyển sang bản dựng đã phát hành, kể cả bản cũ. Có thể hạ cấp; bản chưa kiểm thử có thể lỗi.",
-          "devOnly": "Chỉ bản dev",
-          "adhocWarning": "Bản Windows chưa được ký. Tác giả có thể ngừng duy trì bản này, nên hãy giữ sẵn một bản ổn định.",
           "loadingBuilds": "Đang tải bản dựng…",
           "noBuilds": "Không tìm thấy bản dựng",
           "refresh": "Làm mới danh sách bản dựng",
-          "cacheHint": "Danh sách bản dựng được lưu cache 5 phút. Làm mới để tìm bản mới.",
-          "switchTo": "Chuyển sang bản dựng",
-          "alreadyRunning": "Bạn đang dùng bản này.",
           "webUnavailable": "Chỉ đổi bản dựng trong ứng dụng trên máy.",
-          "devChannelUnsupportedAria": "{{value0}} (chỉ {{value1}})",
-          "devChannelUnsupported": "Bản {{value0}} chỉ có cho {{value1}}. Linux chỉ dùng {{stable}} hoặc {{rc}}.",
           "downloadInstaller": "Tải bộ cài",
           "manualInstallHint": "Bản {{value0}} trên Windows chưa được ký nên không thể cài đè bản đã ký qua trình cập nhật trong ứng dụng. Chạy trình cài tải về một lần; Windows sẽ cảnh báo nhà phát hành không rõ. Sau đó có thể đổi bản tại đây, kể cả về {{stable}}.",
-          "stableDescription": "Bản phát hành ổn định cho mọi người dùng.",
-          "rcDescription": "Bản ứng viên phát hành, ra trước bản ổn định.",
           "hourlyLabel": "Theo giờ",
-          "hourlyDescription": "Dựng mỗi giờ từ main.",
-          "dailyLabel": "Hằng ngày",
-          "dailyDescription": "Dựng mỗi ngày một lần từ main.",
-          "adhocDescription": "Bản dựng một lần từ một branch để thử thay đổi trước khi merge.",
-          "devChannelPlatforms": "macOS và Windows",
-          "scheduledWarning": "Các bản này phát hành không qua kiểm thử. Bản Windows chưa được ký. Hãy giữ sẵn một bản ổn định."
+          "devChannelPlatforms": "macOS và Windows"
         },
         "VoiceMicrophoneSetting": {
           "systemDefault": "Mặc định hệ thống",
@@ -12700,7 +12464,6 @@
             "migration": "Chưa thể dừng: chưa chuyển xong sang máy chủ này. Hãy tiếp tục trước.",
             "deferred": "Máy chủ chưa sẵn sàng. Thử lại sau.",
             "failed": "Orca không hoàn tất được trên máy chủ. Thử lại.",
-            "defaultServer": "Chưa làm: máy chủ này là máy mặc định cho dự án mới. Chọn máy khác ở mục Dự án mới mở trên trước khi dừng.",
             "wslMoveRunning": "Chưa làm: đang có dự án chuyển sang máy chủ này. Orca sẽ cập nhật khi chuyển xong."
           },
           "reassurance": "Chạy trên từng máy, truy cập qua kết nối SSH của bạn. Mã và tệp vẫn ở nguyên chỗ. Chỉ danh sách dự án, tab và terminal của Orca chuyển sang máy đó."
@@ -12880,8 +12643,7 @@
           "description": "Orca khởi động lại máy chủ của nó trên máy này qua kết nối hiện tại. Chỉ khởi động lại khi không còn terminal chạy trên máy, vì terminal còn mở vẫn bị ngắt. Hãy đóng chúng trước.",
           "cancel": "Hủy",
           "confirm": "Khởi động lại",
-          "terminalsUnknown": "Orca không xác nhận được có terminal đang chạy trên máy này hay không nên chưa khởi động lại máy chủ Orca.",
-          "terminalsRunning": "{{count}} terminal vẫn đang chạy trên máy này. Đóng chúng rồi khởi động lại máy chủ Orca."
+          "terminalsUnknown": "Orca không xác nhận được có terminal đang chạy trên máy này hay không nên chưa khởi động lại máy chủ Orca."
         },
         "RuntimeRepairDialog": {
           "title": "Ghép lại {{name}}",
@@ -12917,7 +12679,6 @@
           "clear": "Xóa",
           "removeSelected": "Xóa {{count}}",
           "restoreRemovedCount": "Khôi phục máy đã xóa ({{count}})…",
-          "hostCount": "{{count}} máy chủ",
           "selectMatching": "Chọn cả {{count}} mục khớp",
           "testSelected": "Kiểm tra",
           "clearFilter": "Xóa bộ lọc",
@@ -12971,13 +12732,9 @@
           "defaultChip": "Mặc định",
           "sshDialogTitle": "Kết nối {{name}} qua SSH",
           "sshDialogDescription": "Dùng khi không truy cập trực tiếp được máy chủ. Orca mở tunnel qua một máy SSH.",
-          "defaultHostLabel": "Dự án mới mở trên",
           "thisComputer": "Máy tính này",
-          "defaultHostHelp": "Dự án hiện có vẫn ở nguyên chỗ.",
-          "defaultHostWebHelp": "Trình duyệt này mở dự án mới trên máy chủ đã chọn.",
           "updateAll": "Cập nhật tất cả",
           "addServer": "Thêm máy chủ",
-          "moreWaysToAdd": "Thêm cách khác để thêm máy chủ",
           "pasteAccessLink": "Dán liên kết truy cập",
           "checkForUpdates": "Kiểm tra cập nhật",
           "movePaused": "Đã tạm dừng chuyển",
@@ -12990,9 +12747,7 @@
           "loopbackTip": "Địa chỉ 127.0.0.1 chỉ dùng được qua SSH tunnel.",
           "lastSeen": "Thấy lần cuối {{when}}",
           "retry": "Thử lại",
-          "pasteAccessLinkHelp": "Ghép nối với Orca đang chạy trên máy khác.",
           "cloudVm": "VM đám mây",
-          "cloudVmHelp": "Tạo cho từng workspace từ một cấu hình môi trường.",
           "addDescriptionShort": "Dán liên kết truy cập lấy từ Chia sẻ máy này trên máy kia.",
           "installHostPlaceholder": "Chọn máy SSH chưa có Orca",
           "oneActiveLink": "1 liên kết đang hoạt động",
@@ -13001,11 +12756,9 @@
           "shownAs": "Hiện với người khác là {{name}}",
           "editName": "Sửa",
           "close": "Đóng",
-          "noSavedServers": "Chưa có máy chủ đã lưu",
           "hideError": "Ẩn lỗi",
           "showError": "Hiện lỗi",
           "neverConnected": "Chưa từng kết nối",
-          "defaultHostEmptyLine": "Dự án mới mở trên máy này cho tới khi bạn thêm máy chủ.",
           "installNamePlaceholder": "Giống máy SSH",
           "setUpDone": "Đã thiết lập Orca trên {{name}}.",
           "settingUpInBackground": "Đang thiết lập Orca trên {{name}} ở chế độ nền. Máy sẽ hiện trong danh sách khi sẵn sàng.",
@@ -13014,7 +12767,6 @@
           "overYourSsh": "Qua kết nối SSH hiện có",
           "newerThanApp": "Mới hơn ứng dụng này (v{{version}})",
           "installViaSsh": "Cài qua SSH",
-          "shareRowHint": "Cho Orca khác kết nối tới đây.",
           "manageShare": "Quản lý",
           "share": "Chia sẻ",
           "serversCaption": "Máy chủ",
@@ -13178,7 +12930,6 @@
             "windows": "phần trăm theo khoảng",
             "reset": "thời gian đến lúc đặt lại, vd. 3h 15m",
             "resetAt": "giờ đặt lại, vd. 20:50",
-            "buckets": "nhóm mô hình Gemini",
             "optional": "bị bỏ khi chỗ trống bên trong không có giá trị"
           }
         }
@@ -13220,10 +12971,6 @@
             "653c105ecc": "Thao tác PR khác",
             "f316a8ca2b": "Chưa chọn bình luận cần xử lý.",
             "d00ebdc402": "Dùng AI xử lý {{value0}} bình luận",
-            "5eb2163b6b": "Xem lại prompt trước khi khởi chạy Agent. Sau khi gửi prompt, Orca sẽ giải quyết các luồng đã chọn trên máy chủ và trả lời bình luận không thể giải quyết.",
-            "f273f2271c": "Đã khởi chạy Agent. Giải quyết {{value0}}, trả lời {{value1}}, bỏ qua {{value2}}, lỗi {{value3}}.{{value4}}",
-            "aa95b81a3a": "Đã khởi chạy Agent. Giải quyết {{value0}}, trả lời {{value1}}, bỏ qua {{value2}}, lỗi {{value3}}.",
-            "495b2f8c4b": "Đã khởi chạy Agent nhưng không thể giải quyết hoặc trả lời các bình luận đã chọn.",
             "review": {
               "auto_retry": "Orca sẽ thử lại lúc {{time}}.",
               "open_review": "Mở review",
@@ -13233,7 +12980,6 @@
               "pending": "Đang đồng bộ…",
               "branch": "Đồng bộ branch"
             },
-            "7e4b2a19c0": "Không tìm thấy PR GitHub để trả lời.",
             "430f1a62d4": "Không thể giải quyết luồng bình luận đã chọn trên máy chủ.",
             "updateReactionFailed": "Không cập nhật được biểu cảm.",
             "gitlabMoreActions": "Thao tác MR khác",
@@ -13244,8 +12990,7 @@
             "741ff8a0d2": "Đẩy và tạo {{value0}}"
           },
           "FileExplorer": {
-            "79b1537dd3": "Chọn workspace để xem tệp",
-            "2f4483d6c4": "Không có tệp nào khớp bộ lọc"
+            "79b1537dd3": "Chọn workspace để xem tệp"
           },
           "FileExplorerBackgroundMenu": {
             "3b5e2dcb8d": "Thư mục mới",
@@ -13288,7 +13033,6 @@
             "31b4c3195d": "Thao tác tệp khác",
             "d95e30fe28": "Làm mới danh sách tệp",
             "6026b16950": "Thu gọn tất cả",
-            "c1f3f3ec70": "Tìm nội dung tệp",
             "openInApp": "Mở trong {{app}}"
           },
           "FileExplorerTreeStatus": {
@@ -13296,13 +13040,6 @@
             "c76693e456": "Không tải được tệp trong workspace này:"
           },
           "GitHistoryPanel": {
-            "cf7cad58d2": "Chưa có commit",
-            "d0fb0f4bf2": "Làm mới commit",
-            "9f7535d22b": "Ref là tên branch hoặc tag trỏ đúng commit đó. Chúng chỉ hiện khi Git có ref được đặt tên cho commit.",
-            "9289ba0cb9": "Ref là gì?",
-            "d836037d02": "Commit",
-            "8232c8b2f2": "Mở commit {{value0}}: {{value1}}",
-            "e5e81e59a6": "Đổi kích thước vùng commit",
             "6d1e0a7c3b": "Không tải được tệp trong commit"
           },
           "HostedReviewActions": {
@@ -13405,17 +13142,6 @@
             "localPortInUse": "Cổng {{port}} đang được dùng. Chọn cổng cục bộ khác.",
             "localPortRequiresPrivileges": "Cổng {{port}} cần quyền nâng cao. Dùng cổng cục bộ ≥ 1024."
           },
-          "Search": {
-            "1abfb25a66": "Nhập để tìm trong tệp",
-            "d56d140747": "Nhấn Enter để tìm",
-            "98c8435e36": "Chọn workspace để tìm kiếm",
-            "dcc294f28d": "(kết quả bị cắt ngắn)",
-            "resultsInFiles": "{{results}} trong {{files}}",
-            "resultCount_one": "{{count}} kết quả",
-            "resultCount_other": "{{count}} kết quả",
-            "fileCount_one": "{{count}} tệp",
-            "fileCount_other": "{{count}} tệp"
-          },
           "SearchFilters": {
             "01e4671ccf": "ví dụ *.min.js, dist/**",
             "0a6412a895": "tệp cần loại trừ",
@@ -13423,10 +13149,10 @@
             "a69ee1bd0e": "tệp cần tìm"
           },
           "SearchHeader": {
+            "693cbeadd0": "Tìm kiếm",
             "6234a5ef85": "Dùng biểu thức chính quy",
             "4567e6e0b6": "Khớp nguyên từ",
-            "464ae3974f": "Phân biệt hoa/thường",
-            "693cbeadd0": "Tìm kiếm"
+            "464ae3974f": "Phân biệt hoa/thường"
           },
           "SearchQueryRow": {
             "queryLabel": "Tìm trong tệp",
@@ -13459,7 +13185,6 @@
             "286dbda4d6": "Thử lại",
             "ed34038d0d": "Làm mới so sánh branch",
             "493f963029": "Đổi ref gốc",
-            "11b5dd8e41": "So sánh với",
             "a9bf7c171a": "Commit thất bại",
             "011f9713fc": "Commit bị chặn",
             "cc199ccc5f": "Thao tác commit và remote khác",
@@ -13489,7 +13214,6 @@
             "7d6a8f0082": "Tiêu đề",
             "a6eda33521": "Tiêu đề {{value0}}",
             "02d8c04339": "Tạo chi tiết {{value0}} với AI",
-            "e868cec4e1": "Đang tạo…",
             "b355e740b2": "Dừng tạo chi tiết {{value0}}",
             "e1970d327d": "{{value0}} mới",
             "48db37cca9": "Xem tất cả",
@@ -13506,7 +13230,6 @@
             "812cb992ee": "Mở trên {{value0}}",
             "eef5446523": "{{value0}} #{{value1}} đã mở",
             "0453ca3a9a": "{{value0}} đã được tạo, nhưng Orca vẫn chưa thể làm mới nó.",
-            "eae7a1da5f": "Không thể xóa ghi chú.",
             "df5040e3c3": "Bỏ stage",
             "d54dd48b0b": "Bỏ thay đổi",
             "989f3d5e34": "Khôi phục tệp",
@@ -13591,8 +13314,6 @@
             "c8e4a1f902": "Lọc: {{value0}}",
             "b3c8f1a902": "Lọc tệp theo tên",
             "d4f8c2a901": "Xóa và đóng bộ lọc",
-            "e8a1c4b203": "so với",
-            "4b4a7de138": "Mở trang review trong trình duyệt",
             "createPrIntentCommitBlockedSummary": "Commit bị chặn: {{value0}} Khắc phục lỗi rồi thử Tạo PR lại.",
             "pushRecovery": {
               "4b37ae99b0": "Khởi chạy Agent AI mặc định để sửa lỗi push",
@@ -13611,14 +13332,12 @@
             },
             "97e7124eac": "Không làm mới được mục Git. Thử lại.",
             "a4e93c21d7": "Branch hiện tại: {{value0}}",
-            "c7d4e2f801": "Đổi ref gốc: {{value0}}",
             "createPrIntentGenerateDetailsFailed": "Không tạo được chi tiết review. Thử Tạo PR lại.",
             "entryStageFailed": "Không thể stage “{{value0}}”",
             "entryUnstageFailed": "Không bỏ stage được “{{value0}}”",
             "entryDiscardFailed": "Không bỏ được thay đổi ở “{{value0}}”",
             "entryDeleteFailed": "Không xóa được “{{value0}}”",
             "entryFailedInWorkspace": "{{value0}} trong {{value1}}",
-            "diffCommentNotesCopyFailed": "Không sao chép được ghi chú",
             "conflictCount_one": "{{count}} xung đột",
             "conflictCount_other": "{{count}} xung đột",
             "statusReadFailed": "Git không đọc được workspace này. Thay đổi đang hiện có thể đã cũ.",
@@ -13651,10 +13370,6 @@
             "abortMergeFailedFallback": "Không hủy được merge",
             "abortRebaseFailed": "Hủy rebase thất bại",
             "abortMergeFailed": "Hủy merge thất bại",
-            "clearNotesFromWorkspace_one": "Xóa {{count}} ghi chú khỏi workspace này?",
-            "clearNotesFromWorkspace_other": "Xóa {{count}} ghi chú khỏi workspace này?",
-            "clearNotesFromFile_one": "Xóa {{count}} ghi chú khỏi {{path}}?",
-            "clearNotesFromFile_other": "Xóa {{count}} ghi chú khỏi {{path}}?",
             "markResolved": "Đánh dấu đã giải quyết",
             "keepFile": "Giữ tệp",
             "keepDeletion": "Giữ trạng thái xóa",
@@ -13806,8 +13521,6 @@
                 "pendingCount_other": "{{count}} đang chờ",
                 "unresolvedCount_one": "{{count}} chưa giải quyết",
                 "unresolvedCount_other": "{{count}} chưa giải quyết",
-                "sendQueuedCommentsToAi_one": "Gửi {{count}} bình luận đang chờ cho AI",
-                "sendQueuedCommentsToAi_other": "Gửi {{count}} bình luận đang chờ cho AI",
                 "conflictsBlockThisMr": "Xung đột đang chặn MR này",
                 "conflictsBlockThisPr": "Xung đột đang chặn PR này",
                 "copyComment": "Sao chép bình luận",
@@ -14066,10 +13779,8 @@
                   "titlePublishBranchFirst": "Đẩy branch lên trước để đồng bộ commit",
                   "titleUseForcePush": "Dùng commit và force push: remote chỉ có bản cũ của các commit cục bộ",
                   "titleCommitThenPullPush": "Commit, sau đó kéo và đẩy",
-                  "rebaseFromNamedBase": "Rebase từ {{baseRef}}",
                   "rebaseFromBase": "Rebase từ nhánh gốc",
                   "rebaseChooseRemoteBase": "Chọn branch gốc trên remote để rebase",
-                  "rebaseDirtyHint": "Thử rebase; git có thể yêu cầu commit hoặc stash thay đổi cục bộ trước",
                   "rebaseWithLatestFrom": "Rebase branch hiện tại theo các commit mới nhất từ {{baseRef}}",
                   "blockedCommitFirst": "Hãy commit các thay đổi trước",
                   "blockedCheckOutBranchFirst": "Hãy checkout một branch trước",
@@ -14091,7 +13802,6 @@
                   "titleCommitAndPush": "Commit thay đổi đã stage rồi đẩy",
                   "commitForcePush": "Commit và force push",
                   "commitPush": "Commit và đẩy",
-                  "titleOperationInProgress": "Đang thực hiện thao tác…",
                   "titleAbortRebaseInProgress": "Hủy rebase đang chạy",
                   "titleAbortMergeInProgress": "Hủy merge đang chạy",
                   "titleNothingToPushTo": "Không có gì để đẩy lên {{upstreamName}}",
@@ -14150,7 +13860,6 @@
                   "statusSetsUpstream": "Đặt upstream",
                   "statusMayFail": "Có thể thất bại",
                   "statusPublished": "Đã đẩy lên",
-                  "statusStashFirst": "Stash trước",
                   "statusReplaces": "Thay ↓{{behind}}",
                   "statusCommitFirst": "Commit trước",
                   "statusReviewOpen": "{{shortLabel}} đang mở",
@@ -14161,7 +13870,10 @@
                   "statusPushFirst": "Đẩy trước",
                   "statusForcePushFirst": "Force push trước",
                   "statusSyncFirst": "Đồng bộ trước",
-                  "statusUnsupported": "Không hỗ trợ"
+                  "statusUnsupported": "Không hỗ trợ",
+                  "rebaseFromNamedBase": "Rebase từ {{baseRef}}",
+                  "rebaseDirtyHint": "Thử rebase; git có thể yêu cầu commit hoặc stash thay đổi cục bộ trước",
+                  "statusStashFirst": "Stash trước"
                 }
               },
               "primary": {
@@ -14235,15 +13947,7 @@
               "conflict": {
                 "status": {
                   "cards": {
-                    "5302a1ddba": "Xung đột merge",
-                    "7f3af87549": "Xung đột rebase",
-                    "6a8e9ad490": "Xung đột cherry-pick",
-                    "bdf8772106": "Xung đột",
-                    "edc2d82a2b": "Đang merge",
-                    "5c3707aa44": "Đang rebase",
-                    "ffe53a1da6": "Đang cherry-pick",
-                    "35eb76d323": "Đang xử lý",
-                    "completeMerge": "Hoàn tất merge"
+                    "bdf8772106": "Xung đột"
                   }
                 }
               },
@@ -14482,23 +14186,8 @@
             "remoteDescription": "\"{{value0}}\" sẽ bị xóa khỏi {{value2}}. Sau khi xóa, dòng lệnh của {{value1}} cũng không tiếp tục được phiên này.",
             "confirm": "Xóa"
           },
-          "FileExplorerNameFilter": {
-            "26fb73c6e3": "Tìm tệp",
-            "4d5a6b2a49": "Xóa bộ lọc tệp",
-            "7a9fb1e6aa": "Nội dung"
-          },
-          "FileExplorerViewSwitch": {
-            "c4e9a2b713": "Tên",
-            "b3c8f1a902": "Lọc tệp theo tên",
-            "f8a2c4d1e0": "Chế độ tìm tệp"
-          },
           "GitHistoryCommitFiles": {
-            "b2c3d4e5f6": "Không có thay đổi tệp trong commit này",
-            "c3d4e5f6a7": "Mở mọi thay đổi"
-          },
-          "GitHistoryRow": {
-            "2f9c41ab07": "Hiện tệp trong commit {{value0}}: {{value1}}",
-            "4a8d9e0c1f": "Ẩn tệp trong commit {{value0}}: {{value1}}"
+            "b2c3d4e5f6": "Không có thay đổi tệp trong commit này"
           },
           "GitHistoryCommitContextMenu": {
             "7b1c4e9a02": "Mở commit trong trình duyệt",
@@ -15103,21 +14792,8 @@
             "0bb39f8fe6": "Gửi",
             "69334b4b10": "Nhập giọng nói",
             "29f2d13839": "Nhập một lệnh…",
-            "4930eaaae7": "Thoát",
             "fa22927f13": "Dán",
             "985373052e": "Đổi sang chế độ điện thoại",
-            "58a9ee6003": "định dạng lời gọi công cụ. Tôi thêm diff tiếp nhé?",
-            "aa64b519c6": "màn hình terminal. Bảng màu Tokyonight, Menlo, Claude thật",
-            "e75112c834": "Tôi đã thay thế bản slide quét cặp bằng một bản có độ chính xác cao.",
-            "3ce3e8c892": "14 đạt, 1 bỏ qua (1,8 giây)",
-            "1d448b69f7": "ĐẠT",
-            "a6e7cdc688": "pnpm test --filter mobile (lệnh)",
-            "d6d1041a1c": "⎿ Thay thế slide quét cặp bằng phiên terminal",
-            "336c0e070e": "mobile/Orca-mobile-sidebar-mock-v3.html",
-            "6d4ebd5833": "Sửa",
-            "fc83e0d5ef": "⎿ Đọc 2103 dòng",
-            "80cc356591": "Đọc",
-            "2c10d43745": "Claude",
             "606aa93192": "Tệp",
             "94febb0976": "Quản lý mã nguồn",
             "8d6516312d": "2 terminal · claude đang hoạt động",
@@ -15237,8 +14913,7 @@
           "FloatingTerminalToggleButton": {
             "3b04b065b5": "Hiển thị workspace nổi",
             "4cb418b991": "Hiển thị workspace nổi, hoạt động mới",
-            "5785dd9148": "Giảm thiểu workspace nổi",
-            "bfe7809a70": "{{value0}} workspace nổi ({{value1}})"
+            "5785dd9148": "Giảm thiểu workspace nổi"
           },
           "FloatingTerminalWindowControls": {
             "2f6054342c": "Thu nhỏ",
@@ -15757,7 +15432,6 @@
           "820ec01f24": "Các tệp xung đột được xem xét riêng biệt",
           "fd8892b120": "Không có thay đổi",
           "eb5f40e49c": "Xem khác biệt này loại trừ các xung đột chưa được giải quyết vì quy trình diff hai chiều thông thường không an toàn cho xung đột.",
-          "45cf23b418": "Không thể xóa ghi chú.",
           "ec5053c7f5": "Bên cạnh nhau",
           "f786fd54e1": "Nội tuyến",
           "ea08dae15b": "Thu gọn tất cả",
@@ -15778,9 +15452,6 @@
           "changedFilesIn_other": "{{count}} tệp thay đổi trong {{compareRef}}",
           "changedFiles_one": "{{count}} tệp thay đổi",
           "changedFiles_other": "{{count}} tệp thay đổi",
-          "showAiNotes_one": "Hiện {{count}} ghi chú AI",
-          "showAiNotes_other": "Hiện {{count}} ghi chú AI",
-          "send": "Gửi",
           "openDiff": "Mở diff",
           "openInEditor": "Mở trong trình soạn thảo",
           "skippedConflictsExcluded": "Đã loại {{count}} xung đột chưa giải quyết khỏi diff."
@@ -15855,7 +15526,6 @@
           "resolveConflictGuidance": "Giải quyết xung đột trong Git hoặc khôi phục một phía trước khi mở lại."
         },
         "EditorPanelHeader": {
-          "fb8331694e": "Mở Xem trước bên cạnh",
           "4157f3cbf3": "Xem trước Markdown",
           "269ce4842b": "Sao chép đường dẫn tương đối",
           "7c08a1f990": "Sao chép đường dẫn",
@@ -15918,7 +15588,6 @@
           "b1bfc04034": "Văn bản được chọn",
           "f37b98999e": "Ghi chú này",
           "2b2b31382c": "Phần đầu tài liệu",
-          "bb629de58a": "Sao chép ghi chú cho Agent",
           "322afab6ff": "Ghi chú đánh giá",
           "0f9969a159": "Chuyển đến ghi chú đánh giá đầu tiên",
           "12052c639c": "Đóng tìm kiếm",
@@ -15990,7 +15659,6 @@
         },
         "NotesSendMenu": {
           "44dc5e60a6": "Gửi ghi chú",
-          "433928cd9f": "Gửi {{value0}} cho một Agent",
           "thisNote": "Ghi chú này",
           "noteAlreadySent": "Đã gửi ghi chú",
           "sendNotesToAgent": "Gửi ghi chú cho Agent",
@@ -16062,8 +15730,6 @@
           "3ababd949d": "Ghi chú đánh giá"
         },
         "RichMarkdownReviewRailActions": {
-          "636394af72": "Sao chép ghi chú cho Agent",
-          "a807596997": "Đã sao chép ghi chú",
           "8aaf2c4c69": "Hiện ghi chú review",
           "af02dc2456": "Ẩn ghi chú đánh giá"
         },
@@ -16898,8 +16564,6 @@
             "fa6ea61de3": "Hủy",
             "c2ef0359b9": "Sao chép nội dung",
             "f2d0c22d67": "Xóa chú thích {{value0}}",
-            "11c5084aa2": "Xóa chú thích",
-            "734e4343ec": "Xóa chú thích trình duyệt",
             "95af781091": "Gửi phản hồi cho một Agent",
             "ac39b9366b": "Gửi",
             "366bf5d62c": "Tab mới",
@@ -16920,7 +16584,6 @@
             "8ce4f6b12e": "Mở Liên kết trong trình duyệt mặc định",
             "b5b87d6cbb": "Mở Liên kết trong Trình duyệt Orca",
             "87eb75f7d2": "Nhập một http(s) hoặc URL localhost hợp lệ.",
-            "27d863542c": "Chú thích trình duyệt",
             "e48569ac6d": "Trang web này không thể truy cập được.",
             "bbe8f15e83": "Ô này do máy chạy hiện tại hiển thị.",
             "90d021f2ad": "Thêm",
@@ -16931,23 +16594,14 @@
             "b5ba6085de": "Câu hỏi",
             "143204e423": "Thay đổi",
             "b71dc3d930": "Kết nối lại",
-            "d51ef37351": "Sao chép",
-            "6f4ab3592b": "Đã sao chép",
-            "499b31b84e": "Sao chép tất cả",
             "168350ae6a": "Nhấp hoặc di chuột vào một phần tử, sau đó nhấn C để sao chép hoặc S để chụp màn hình.",
-            "e852e20cea": "Đã sao chép — nhấn S để chụp màn hình, hoặc chọn một phần tử khác",
             "777b5bc4ec": "Nhấp vào phần tử để gửi phản hồi cho Agent.",
             "b733a91bd9": "Thêm phản hồi cho yếu tố được chọn.",
             "4328a0a062": "Không lấy được: {{value0}}",
             "759f32af29": "Tải xuống",
             "4300f38145": "Tải xuống từ {{value0}}{{value1}}",
-            "cc4a071d3a": "Chú thích phần tử trang ({{value0}})",
             "572046436a": "Trình duyệt từ xa",
             "b313a7275b": "Mở trình duyệt từ xa",
-            "ea6af700da": "{{value0}} chú thích",
-            "c13693fe27": "{{value0}} chú thích",
-            "074f0ed10b": "{{value0}} chú thích đã sẵn sàng. Chọn một phần tử khác hoặc sao chép tất cả phản hồi.",
-            "a2164a6e5a": "{{value0}} chú thích đã sẵn sàng. Chọn một phần tử khác hoặc sao chép tất cả phản hồi.",
             "9f6f2e8c19": "Đường dẫn tệp đã tải xuống không khả dụng.",
             "0c79b7634d": "Không thể mở tệp đã tải xuống. Có thể nó đã bị di chuyển hoặc xóa.",
             "397d9dc923": "Không thể hiển thị tệp đã tải xuống. Có thể nó đã bị di chuyển hoặc xóa.",
@@ -16976,7 +16630,10 @@
             "devToolsDockRight": "Gắn sang phải",
             "devToolsDockBottom": "Gắn xuống dưới",
             "devToolsUndock": "Mở trong cửa sổ riêng",
-            "devToolsClose": "Đóng DevTools"
+            "devToolsClose": "Đóng DevTools",
+            "e852e20cea": "Đã sao chép — nhấn S để chụp màn hình, hoặc chọn một phần tử khác",
+            "074f0ed10b": "{{value0}} chú thích đã sẵn sàng. Chọn một phần tử khác hoặc sao chép tất cả phản hồi.",
+            "a2164a6e5a": "{{value0}} chú thích đã sẵn sàng. Chọn một phần tử khác hoặc sao chép tất cả phản hồi."
           },
           "BrowserToolbarMenu": {
             "429ef481f9": "Hủy",
@@ -16989,8 +16646,6 @@
             "ed8f54509d": "Mặc định",
             "e5d31de1a9": "Kích thước vùng xem",
             "56f94f4ffa": "Từ tệp…",
-            "eb280bfb11": "Từ {{value0}}",
-            "2293adf620": "Nhập cookie",
             "cf7cdc67ef": "Hồ sơ mới…",
             "7b838540c7": "Menu trình duyệt",
             "a7a86702b3": "Đã tạo và chuyển sang hồ sơ {{value0}}",
@@ -17061,8 +16716,6 @@
                     "c16f932cb3": "Lưu",
                     "024467ceac": "Hủy",
                     "449d2c2629": "Ý định chú thích",
-                    "38d320108c": "Thu gọn chú thích",
-                    "9f209891a7": "Mở rộng chú thích",
                     "includePageDetails": "Kèm thông tin trang",
                     "copyFeedback": "Sao chép góp ý",
                     "copyFeedbackWithPageDetails": "Sao chép góp ý kèm thông tin trang"
@@ -17409,7 +17062,6 @@
           "failed": "Thất bại",
           "succeeded": "Thành công",
           "neverRan": "Chưa chạy",
-          "filters": "Bộ lọc",
           "all": "Tất cả",
           "clear": "Xóa bộ lọc",
           "lastRun": "Lượt chạy cuối"
@@ -17497,9 +17149,8 @@
           "failed": "Thao tác tự động hóa chưa hoàn tất."
         },
         "externalScope": {
-          "uncheckedHost": "Quản lý tự động hóa bên ngoài trên {{hostLabel}} không thể được kiểm tra.",
-          "uncheckedHostCount_other": "Quản lý tự động hóa bên ngoài trên {{count}} máy chủ không thể được kiểm tra.",
-          "uncheckedHostCount_one": "Không kiểm tra được trình quản lý tự động hóa bên ngoài trên {{count}} máy."
+          "uncheckedHostCount_one": "Không kiểm tra được trình quản lý tự động hóa bên ngoài trên {{count}} máy.",
+          "uncheckedHostCount_other": "Quản lý tự động hóa bên ngoài trên {{count}} máy chủ không thể được kiểm tra."
         },
         "enablement": {
           "paused": "Đã tạm dừng"
@@ -18045,7 +17696,6 @@
       "linear-issue-attribute-filter-dropdowns": {
         "removeFilter": "Xóa bộ lọc {{value0}}",
         "teamRequired": "Chọn một nhóm để tải trạng thái, người được giao và nhãn cho workspace này.",
-        "filters": "Bộ lọc",
         "allWorkspacesTitle": "Chọn một workspace",
         "allWorkspacesBody": "Các bộ lọc trạng thái, người nhận và nhãn sử dụng các id từ một workspace Linear duy nhất. Chọn một workspace để lọc theo các thuộc tính đó.",
         "clearAll": "Xóa mọi bộ lọc",
@@ -18203,8 +17853,7 @@
           "more": "Thao tác artifact khác"
         },
         "ArtifactCollection": {
-          "loadMore": "Tải thêm",
-          "noMatches": "Không có kết quả"
+          "loadMore": "Tải thêm"
         },
         "ArtifactDetailHeader": {
           "publicLink": "Bất kỳ ai có liên kết này đều có thể xem nó",
@@ -18274,9 +17923,7 @@
         "expiredCompact": "Đã hết hạn"
       },
       "BrowserCookieImportMachineNotice": {
-        "clientLabel": "Trình duyệt trên thiết bị này",
         "remoteLabel": "Trình duyệt trên {{value0}}",
-        "clientNoteLocalStorage": "Thao tác nhập đọc trình duyệt trên thiết bị này. Cookie được lưu tại đây.",
         "remoteNoteRemoteStorage": "Thao tác nhập đọc trình duyệt trên {{value0}}. Cookie được lưu trên máy đó; màn hình máy có thể hiện yêu cầu cấp quyền."
       },
       "native": {
@@ -18289,9 +17936,6 @@
         }
       },
       "ComposerParentWorktreePicker": {
-        "label": "Worktree cha",
-        "noParent": "Không chọn cha",
-        "description": "Đặt workspace này dưới workspace khác trong thanh bên. Branch gốc không đổi.",
         "searchPlaceholder": "Tìm workspace…",
         "noMatches": "Không có kết quả."
       },
@@ -18370,14 +18014,6 @@
             "claudeWslDefaultUnavailable": "Chỉ ứng dụng máy tính có thể chuyển lane WSL về mặc định hệ thống."
           }
         }
-      },
-      "OrcaSignInProgress": {
-        "waiting": "Đang chờ đăng nhập trên trình duyệt",
-        "copyLink": "Sao chép liên kết đăng nhập",
-        "copied": "Đã sao chép liên kết đăng nhập",
-        "copyFailed": "Không thể sao chép liên kết.",
-        "signingIn": "Đang đăng nhập…",
-        "cancel": "Hủy"
       },
       "plainSshTerminal": {
         "open": "Terminal SSH thường",
@@ -18527,18 +18163,8 @@
         "create": "Tạo"
       },
       "NativeChatResumeToast": {
-        "resumingOn_one": "Đang tiếp tục {{count}} Agent trên {{machine}}…",
-        "resumingOn_other": "Đang tiếp tục {{count}} Agent trên {{machine}}…",
         "resuming_one": "Đang tiếp tục {{count}} Agent…",
         "resuming_other": "Đang tiếp tục {{count}} Agent…",
-        "resumedOn_one": "Đã tiếp tục {{count}} Agent trên {{machine}}.",
-        "resumedOn_other": "Đã tiếp tục {{count}} Agent trên {{machine}}.",
-        "resumedUpdate_one": "Đã tiếp tục {{count}} Agent sau khi cập nhật.",
-        "resumedUpdate_other": "Đã tiếp tục {{count}} Agent sau khi cập nhật.",
-        "resumedRestart_one": "Đã tiếp tục {{count}} Agent sau khi khởi động lại.",
-        "resumedRestart_other": "Đã tiếp tục {{count}} Agent sau khi khởi động lại.",
-        "partial_one": "Đã tiếp tục {{resumed}}/{{total}} Agent. {{count}} Agent cần bạn xử lý.",
-        "partial_other": "Đã tiếp tục {{resumed}}/{{total}} Agent. {{count}} Agent cần bạn xử lý.",
         "stoppedOn_one": "{{count}} Agent đã dừng trên {{machine}}.",
         "stoppedOn_other": "{{count}} Agent đã dừng trên {{machine}}.",
         "stoppedUpdate_one": "{{count}} Agent đã dừng khi Orca cập nhật.",
@@ -18551,8 +18177,6 @@
         "close": "Đóng",
         "listLabel": "Agent",
         "untitled": "Agent chưa đặt tên",
-        "willAsk": "Orca sẽ yêu cầu các Agent làm tiếp. Tin nhắn trong hàng đợi có thể được gửi.",
-        "asked": "Orca đã yêu cầu các Agent làm tiếp. Tin nhắn trong hàng đợi có thể được gửi.",
         "resumedAutomatically": "Đã tự động tiếp tục.",
         "changeInSettings": "Thay đổi trong Cài đặt",
         "dismissAll": "Bỏ qua tất cả",
@@ -19215,10 +18839,6 @@
         "attachmentOwnerChanged": "Workspace đổi máy chủ khi đang đính kèm — hãy thả tệp lại.",
         "attachmentUnreadable": "Không đọc được tệp đã thả.",
         "tooManyAttachments": "Mỗi lần đính kèm tối đa {{value0}} tệp.",
-        "permissionAgentSettings": "Cài đặt {{agent}}",
-        "permissionAgentSettingsUsedHint": "Dùng cài đặt quyền của {{agent}}.",
-        "permissionAgentSettingsUnnamedHint": "Dùng cài đặt quyền của {{agent}}. Orca không hiển thị được chế độ này.",
-        "permissionFromAgentSettings": "{{mode}}, theo cài đặt {{agent}}",
         "pasteFailed": "Dán thất bại.",
         "tooManySkills": "Tin nhắn chưa được gửi tới {{agent}}. Chỉ giữ tối đa {{limit}} tệp kỹ năng đã chọn rồi thử lại.",
         "commandAttachmentsUnsupported": "Gỡ tệp đính kèm trước khi dùng lệnh trong phiên trò chuyện.",
@@ -19227,7 +18847,6 @@
           "xhigh": "Rất cao"
         },
         "imageUnavailable": "Xem trước không khả dụng",
-        "botFor": "Cho: {{detail}}",
         "agents": "Agent",
         "recent": "Gần đây",
         "bots": "Bot",
@@ -19244,7 +18863,6 @@
         "noMatchingChats": "Không có chat nào khớp",
         "noOtherChats": "Không có chat khác",
         "retryChats": "Thử lại",
-        "permissionAppliesNextMessage": "{{saved}} áp dụng cho tin nhắn tiếp theo; hiện đang dùng {{active}}",
         "modelAndEffort": "Mô hình và effort"
       },
       "tool": {
@@ -19416,11 +19034,7 @@
         "stateUnverifiableCount": "{{value0}} không rõ trạng thái",
         "stateWaitingCount": "{{value0}} chờ phản hồi",
         "stateWorkingCount": "{{value0}} đang làm việc",
-        "openAgent": "Mở {{value0}}",
-        "needsAttention_one": "{{count}} cần chú ý",
-        "needsAttention_other": "{{count}} cần chú ý",
-        "subagentBadge": "Agent phụ",
-        "nameInMessage": "Thêm {{name}} vào tin nhắn"
+        "openAgent": "Mở {{value0}}"
       },
       "jumpToLatest": "Đến tin mới nhất",
       "newRowsAnnouncement": "Có tin nhắn mới khi bạn rời đi",
@@ -19480,7 +19094,6 @@
       "railImageMessage": "Tệp đính kèm hình ảnh",
       "railEmptyMessage": "Tin nhắn",
       "question": {
-        "step": "Bước {{value0}}",
         "otherPlaceholder": "Nhập câu trả lời",
         "cancel": "Hủy",
         "send": "Gửi",
@@ -19489,15 +19102,12 @@
         "sending": "Đang gửi…",
         "terminalRequired": "Trả lời câu hỏi OMP này trong terminal.",
         "recommended": "Nên dùng",
-        "stepAnswered": "{{value0}}, đã trả lời",
         "stepOf": "{{value0}}/{{value1}}",
         "answered": "Đã trả lời",
-        "title": "Câu hỏi",
         "previous": "Câu hỏi trước",
         "nextQuestion": "Câu hỏi tiếp",
         "back": "Quay lại",
-        "skipAndSubmit": "Bỏ qua và gửi",
-        "stepLabel": "{{value0}}, {{value1}}/{{value2}}: {{value3}}"
+        "skipAndSubmit": "Bỏ qua và gửi"
       },
       "ask": {
         "awaiting": "Đang chờ bạn trả lời:",
@@ -19553,10 +19163,7 @@
         "started_other": "Đã khởi động {{count}} Agent phụ",
         "ran_one": "Đã chạy {{count}} Agent phụ",
         "ran_other": "Đã chạy {{count}} Agent phụ",
-        "backToMain": "Quay lại Agent chính",
         "mainAgent": "Agent chính",
-        "promptFromMain": "Prompt từ Agent chính",
-        "backTo": "Quay lại {{value0}}",
         "path": "Đường dẫn Agent phụ",
         "stateHeading": {
           "completed": "Đã hoàn tất",
@@ -19569,7 +19176,8 @@
         "noSteps": "Chưa có bước nào",
         "beforeClear": "Agent phụ này đã chạy trước khi chat bị xóa",
         "stoppedBeforeReply": "Đã dừng trước khi trả lời",
-        "noReply": "Đã kết thúc mà không trả lời"
+        "noReply": "Đã kết thúc mà không trả lời",
+        "backTo": "Quay lại {{value0}}"
       },
       "rewind": {
         "unsupported": "Không thể quay lại tin trước trong cuộc trò chuyện này.",
@@ -19672,7 +19280,6 @@
       "editDeliveryNotice": "Sửa",
       "addSelectionToChat": "Thêm vào chat",
       "messageNotSent": "Chưa gửi tin nhắn",
-      "messageSending": "Đang gửi…",
       "userMessage": {
         "showFull": "Hiện toàn bộ tin nhắn",
         "showLess": "Thu gọn"
@@ -20019,17 +19626,7 @@
         "statusCanContinueAtAuto": "Có thể tiếp tục lúc {{time}}. Orca sẽ tiếp tục chat này lúc {{autoTime}}.",
         "statusCanContinueAtNoAuto": "Có thể tiếp tục lúc {{time}}. Orca sẽ không tự tiếp tục chat này.",
         "statusCanContinueAt": "Có thể tiếp tục lúc {{time}}.",
-        "resetUnknown": "Không rõ thời gian đặt lại",
-        "continuesAt": "Tiếp tục lúc {{time}}",
-        "autoContinuesAt": "Tự tiếp tục lúc {{time}}",
-        "canContinueAt": "Có thể tiếp tục lúc {{time}}",
-        "titleWeeklyReached": "{{agent}} đã chạm hạn mức tuần",
-        "titleExtraUsageReached": "{{agent}} đã chạm hạn mức dùng thêm",
-        "titleUsageReached": "{{agent}} đã chạm hạn mức sử dụng",
-        "statusHasUsageAuto": "{{agent}} đã có lại hạn mức. Orca sẽ tiếp tục chat này lúc {{time}}.",
         "statusHasUsage": "{{agent}} đã có lại hạn mức.",
-        "titleHasUsage": "{{agent}} đã có lại hạn mức",
-        "statusCanContinueNowAuto": "{{agent}} có thể tiếp tục ngay. Orca sẽ tiếp tục chat này lúc {{time}}.",
         "statusCanContinueNow": "{{agent}} có thể tiếp tục ngay.",
         "titleCanContinueNow": "{{agent}} có thể tiếp tục ngay",
         "turnOnAutoContinue": "Tự tiếp tục khi đặt lại hạn mức"
@@ -20165,7 +19762,6 @@
         "close": "Đóng",
         "loading": "Đang tải…",
         "notRunning": "Kết nối khi gửi tin nhắn tiếp theo",
-        "unsupported": "Cập nhật Orca trên máy của chat này để quản lý ở đây",
         "readFailed": "Không tải được",
         "retry": "Thử lại",
         "empty": "Chưa thiết lập cho chat này",
@@ -20448,11 +20044,8 @@
         "otherWays": "Có thể đăng nhập bằng khóa API hoặc gcloud thay thế.",
         "moreOptions": "Tùy chọn khác…",
         "useApiKey": "Dùng khóa API Gemini",
-        "useGcloud": "Dùng gcloud ({{project}})",
         "useGoogle": "Dùng đăng nhập Google",
-        "apiKeyFromEnvironment": "Đã thấy GEMINI_API_KEY trong môi trường",
         "apiKeySaved": "Đã lưu trong Orca",
-        "gcloudFound": "Đã thấy đăng nhập gcloud (Application Default Credentials)",
         "googleFound": "Trước đây bạn đã đăng nhập Google trên máy này",
         "askApiKeyEnvironment": "Dùng khóa API Gemini có trong môi trường?",
         "askApiKeySaved": "Dùng khóa API Gemini đã lưu trong Orca?",
@@ -20463,27 +20056,16 @@
         "signedOut": "Antigravity chưa đăng nhập.",
         "refused": "Google đã từ chối thông tin đăng nhập của chat này.",
         "usageLimit": "Tài khoản đăng nhập này đã chạm hạn mức sử dụng.",
-        "foundLead": "Orca tìm thấy thông tin đăng nhập trên máy này có thể dùng thay thế:",
         "signInGoogle": "Đăng nhập bằng Google",
-        "useKeyOrGcloud": "Khóa API hoặc gcloud",
-        "yourAgy": "Bản agy của bạn",
         "yourAgyVersion": "Bản agy của bạn · v{{version}}",
-        "orcaCopy": "Bản của Orca",
-        "orcaCopyVersion": "Bản của Orca · v{{version}}",
-        "orcasAgy": "Bản agy của Orca",
-        "orcasAgyVersion": "Bản agy của Orca · v{{version}}",
-        "runsOn": "Chạy trên: {{program}}",
-        "agyItem": "Đăng nhập riêng của agy",
-        "agyHint": "Chat này chạy Antigravity CLI trên máy này. Cách khác áp dụng cho chat mới.",
-        "confirmSignIn": "Đăng nhập bằng Google?"
+        "runsOn": "Chạy trên: {{program}}"
       },
       "pairedServerAsk": {
         "always": "Luôn cho phép {{server}}",
         "deny": "Từ chối",
         "once": "Cho phép một lần",
         "thisServer": "máy chủ này",
-        "title": "{{from}} muốn nhắn cho {{to}} trên máy này",
-        "titlePills": "<from>{{from}}</from> muốn nhắn cho <to>{{to}}</to> trên máy này"
+        "title": "{{from}} muốn nhắn cho {{to}} trên máy này"
       },
       "clientAsk": {
         "declined": "Đã từ chối",
@@ -20497,7 +20079,6 @@
       },
       "googleOffer": {
         "useAccount": "Dùng {{email}} cho Google.",
-        "useAnother": "Dùng tài khoản khác",
         "reconnect": "Kết nối lại {{email}}",
         "use": "Dùng {{email}}",
         "staysDefault": "{{email}} vẫn là mặc định"
@@ -20506,24 +20087,12 @@
         "commandOutputPending": "Chưa có kết quả lệnh.",
         "retry": "Thử lại",
         "dismiss": "Bỏ qua",
-        "openWorker": "Mở worker",
         "remoteOwner": "Dừng hoặc xóa mục này từ máy đang chạy nó",
-        "restore": "Hiện lại trong dock",
-        "unavailable": "Không có trạng thái worker",
-        "empty": "0 worker",
         "clearAllLabel_one": "Xóa worker lỗi",
         "clearAllLabel_other": "Xóa {{count}} worker lỗi",
-        "clearAll": "Xóa tất cả",
-        "attention": "Cần chú ý",
-        "openWork": "Mở việc",
-        "orderHeld": "Đã giữ thứ tự",
-        "statusChanged": "Trạng thái đã đổi",
         "loadingWorker": "Đang tải worker…",
         "resultUnavailable": "Không có kết quả worker",
-        "showLatest": "Hiện mới nhất",
         "workersRegion": "Worker",
-        "timeUnavailable": "Không có thời điểm trạng thái",
-        "doneResult": "Xong · mở kết quả",
         "clearName": "Xóa {{name}}",
         "stopUnavailable": "Không dừng được {{name}} · {{title}} · {{reason}}",
         "stopName": "Dừng {{name}} · {{title}}",
@@ -20542,26 +20111,12 @@
         "command": "Lệnh",
         "monitor": "Trình theo dõi",
         "task": "Tác vụ",
-        "taskCount_one": "{{count}} tác vụ",
-        "taskCount_other": "{{count}} tác vụ",
         "workerCount_other": "{{count}} worker",
-        "commandCount_one": "{{count}} lệnh",
-        "commandCount_other": "{{count}} lệnh",
-        "workflowCount_other": "{{count}} workflow",
-        "monitorCount_one": "{{count}} trình theo dõi",
-        "monitorCount_other": "{{count}} trình theo dõi",
-        "agentCount_one": "{{count}} Agent",
-        "agentCount_other": "{{count}} Agent",
-        "stoppedByYou": "Bạn đã dừng",
-        "finished": "Đã hoàn tất",
         "failedCount": "{{count}} thất bại",
         "needsYouCount": "{{count}} cần phản hồi",
-        "showName": "Hiện {{name}}",
-        "startedAt": " · Bắt đầu {{time}} · đã chạy {{elapsed}}",
-        "contactUnavailable": " · Không có lần liên lạc xác nhận gần nhất",
         "runningCount": "{{count}} đang chạy",
-        "cleared_one": "Đã xóa 1 worker",
-        "cleared_other": "Đã xóa {{count}} worker"
+        "commandCount_one": "{{count}} lệnh",
+        "commandCount_other": "{{count}} lệnh"
       },
       "webhookSetup": {
         "heading": "Thiết lập webhook",
@@ -20615,8 +20170,6 @@
           "noSizes": "Chưa đo dung lượng workspace.",
           "noSizesDescription": "Dung lượng hiện sau khi đo mức sử dụng ổ đĩa.",
           "measureSizesTitle": "Quét dung lượng workspace",
-          "sizeOnDisk": "Dung lượng ổ: {{value0}}",
-          "checkingGitRow": "Đang kiểm tra Git",
           "searchPlaceholder": "Tìm tên, kho mã, branch, đường dẫn, máy chủ",
           "searchLabel": "Tìm workspace",
           "filters": "Bộ lọc",
@@ -20671,7 +20224,6 @@
           "noMatches": "Không có workspace khớp bộ lọc này.",
           "noMatchesDescription": "Mọi workspace nằm trong một danh sách — mở rộng bộ lọc hoặc xóa bộ lọc.",
           "sortBy": "Sắp xếp theo",
-          "sortByField": "Sắp xếp theo {{value0}}",
           "sort": {
             "lastActivity": "Hoạt động gần nhất",
             "lastVisited": "Mở gần nhất",
@@ -20721,18 +20273,11 @@
             "none": "Không có"
           },
           "idleSignalField": "Dấu hiệu chờ",
-          "updatedAgo": "Đã cập nhật {{value0}}",
-          "refreshing": "Đang làm mới…",
-          "refreshingProgress": "Làm mới {{value0}}/{{value1}}",
-          "notMeasured": "Chưa đo",
           "openWorkspaceNamed": "Mở {{value0}}",
           "openWorkspace": "Mở workspace",
-          "workspaceStatus": "Trạng thái workspace: {{value0}}",
           "measuringSizesProgress": "Đang quét {{value0}}/{{value1}}",
           "measuringSizes": "Đang quét dung lượng",
           "measureSizesFailed": "Không quét được dung lượng workspace",
-          "selectedCount": "Đã chọn {{value0}}",
-          "deleteAnyway": "Vẫn xóa",
           "appliedFilters": "Bộ lọc đang dùng",
           "removeFilter": "Xóa bộ lọc {{value0}}",
           "chip": {
@@ -20775,18 +20320,14 @@
           "selectionVanishedCount_other": "{{count}} workspace đã chọn không còn tồn tại.",
           "selectionWithheldCount_one": "{{count}} workspace đã chọn bị bộ lọc hiện tại ẩn đi nên đã bỏ chọn.",
           "selectionWithheldCount_other": "{{count}} workspace đã chọn bị bộ lọc hiện tại ẩn đi nên đã bỏ chọn.",
-          "selectAllSafetyChecked_one": "Chọn {{count}} workspace đã kiểm tra an toàn",
-          "selectAllSafetyChecked_other": "Chọn cả {{count}} workspace đã kiểm tra an toàn",
           "lastActive": "Hoạt động lần cuối {{value0}}",
-          "moreFlags": "Hiện thêm {{value0}} cờ",
           "pathLabel": "Đường dẫn",
           "copyPath": "Sao chép đường dẫn",
           "gitNotChecked": "Chưa kiểm tra",
           "restoreFailed": "Không hủy bỏ qua được {{value0}}",
           "ignoreTooltip": "Bỏ qua: không xóa khi xóa hàng loạt",
           "stopIgnoring": "Thôi bỏ qua",
-          "stopIgnoringNamed": "Thôi bỏ qua {{value0}}",
-          "clearSelection": "Bỏ chọn"
+          "stopIgnoringNamed": "Thôi bỏ qua {{value0}}"
         },
         "scan": {
           "progress": "Đang quét workspace ({{value0}}/{{value1}})",
@@ -20970,7 +20511,6 @@
         "turnDiffsSearchChangedFiles": "tệp đã sửa",
         "turnDiffsSearchEdits": "chỉnh sửa",
         "promptSuggestionsTitle": "Gợi ý prompt",
-        "promptSuggestionsCopy": "Sau khi Claude trả lời, dự đoán tin nhắn tiếp theo sẽ hiện trong ô tin nhắn trống. Nhấn Tab để dùng. Mỗi dự đoán là một yêu cầu thêm, tính vào mức sử dụng Claude.",
         "promptSuggestionsSearchNext": "prompt tiếp theo",
         "promptSuggestionsSearchGhost": "chữ gợi ý mờ"
       },
@@ -21241,6 +20781,7 @@
           "unsavedEditorChanges": "Thay đổi chưa lưu",
           "uncommittedChanges": "Thay đổi chưa commit",
           "unpushedCommits": "Commit chưa push",
+          "ignoredFiles": "Tệp Git bỏ qua",
           "gitUnknown": "Không đọc được trạng thái Git",
           "archiveUnavailable": "Không lưu trữ được",
           "archiveScript": "Có script lưu trữ",
@@ -21319,7 +20860,6 @@
           "dialog": {
             "createToken": "Tạo mới",
             "environmentManagedLine": "Được đặt bởi biến môi trường ORCA_BITBUCKET_*. Bỏ đặt các biến đó để lưu ở đây.",
-            "savedLocallyOnly": "Chỉ lưu trên máy này.",
             "accessTokenNeeds": "Cần quyền đọc Pull Request.",
             "atlassianEmail": "Email Atlassian",
             "requiredScopes": "Phạm vi bắt buộc",
@@ -21435,7 +20975,6 @@
       "failed": "Cài đặt thất bại. Thử lại.",
       "cancelFailed": "Không hủy cài đặt được. Thử lại.",
       "install": "Cài đặt {{agent}}",
-      "installManaged": "Cài bản Orca",
       "installedByOrca": "Do Orca cài · {{version}}",
       "notInstalled": "Chưa cài đặt.",
       "progress": "Đang tải {{agent}}",
@@ -21449,7 +20988,7 @@
       "unavailable": "{{agent}} không khả dụng trên máy chủ này.",
       "update": "Cập nhật",
       "updateTo": "Cập nhật lên {{version}}",
-      "verifying": "Đang kiểm tra runtime đã tải.",
+      "verifying": "Đang xác minh…",
       "installTitle": "Cài đặt {{agent}} để bắt đầu trò chuyện",
       "continueTitle": "Cài đặt {{agent}} để tiếp tục",
       "heroBody": "Chỉ tải {{size}} MB một lần, dùng chung cho các cuộc trò chuyện {{agent}} trên máy này.",
@@ -21467,53 +21006,18 @@
       "checkingTitle": "Đang kiểm tra tệp tải",
       "progressOf": "{{done}}/{{total}} MB",
       "unpackingDetail": "Đang giải nén runtime",
-      "checkingDetail": "Đang kiểm tra runtime đã tải",
       "stepDownload": "Tải xuống",
       "stepUnpack": "Giải nén",
       "stepCheck": "Kiểm tra"
     },
     "orchestrationCrew": {
-      "mentionAll": "Nhắc đến tất cả",
-      "mentionAgent": "Nhắc đến {{name}}:",
-      "mentionInMessage": "Nhắc đến trong tin nhắn",
-      "mentionRejected": "Terminal không nhận tham chiếu Agent. Thử lại.",
-      "title": "Điều phối",
-      "sendingUnavailable": "Không gửi được",
-      "workers_other": "{{count}} worker",
-      "managedBy": "Quản lý bởi",
-      "managing": "Đang quản lý",
-      "talkingWith": "Đang trao đổi với",
-      "collapse": "Thu gọn bảng điều phối",
-      "show": "Hiện điều phối: {{counts}}",
-      "summary": "Điều phối: {{counts}}",
-      "needsYou_one": "{{count}} cần phản hồi",
-      "needsYou_other": "{{count}} cần phản hồi",
-      "waitingPrefix": "Đang chờ phản hồi · ",
-      "noTask": "Không có tác vụ chung",
-      "open": "Mở {{name}}",
-      "more": "Tùy chọn khác cho {{name}}",
-      "openChat": "Mở chat của Agent",
-      "copiedAddress": "Đã sao chép địa chỉ của {{name}}",
-      "copyAddress": "Sao chép địa chỉ",
-      "showDetails": "Hiện tác vụ và câu trả lời của {{name}}",
-      "task": "Tác vụ",
-      "chatUnavailable": "Máy này không mở được chat. Thử lại.",
       "terminalExited": "Terminal này đã thoát.",
       "openOnHost": "Mở Agent này trên {{host}}.",
-      "cannotLocate": "Máy này không tìm thấy Agent này. Thử lại.",
-      "reply": "Trả lời",
-      "noReply": "Chưa có trả lời",
-      "taskFailed": "Thất bại",
-      "youPreview": "Bạn: {{preview}}",
-      "composerUnavailable": "Ô tin nhắn chưa nhận nhắc tên lúc này",
-      "mentionTip": "Nhắc {{name}}"
+      "cannotLocate": "Máy này không tìm thấy Agent này. Thử lại."
     },
     "orchestration": {
       "workerAutoClose": {
-        "running": "Worker điều phối tạm thời · Đóng 2 phút sau khi xong",
-        "finished": "Worker điều phối tạm thời đã xong · Đóng sau {{countdown}}",
         "keepOpen": "Giữ mở",
-        "bannerRunning": "Worker điều phối · Đóng 2 phút sau khi xong",
         "bannerFinished": "Worker điều phối đã xong · Đóng sau {{countdown}}",
         "boundRunning": "Đóng cùng {{worker}}",
         "boundFinished": "{{worker}} đã xong · Đóng sau {{countdown}}",
@@ -22303,8 +21807,6 @@
       "checking": "Đang kiểm tra…",
       "error": "Không kiểm tra được trạng thái. Đang thử lại…",
       "unavailable": "Hiện không thể tìm kiếm trên máy này.",
-      "unreadable": "Không đọc được {{failed}} phiên; sẽ thử lại.",
-      "roots": "Không kiểm tra được {{roots}} thư mục phiên.",
       "searchable": "Tìm được {{sessions}} phiên · {{messages}} tin nhắn",
       "searchableSessions": "{{sessions}} phiên có thể tìm",
       "catchingUp": "Đã lập chỉ mục {{indexed}}/{{total}} phiên · tìm được {{messages}} tin nhắn",
@@ -22389,7 +21891,6 @@
   },
   "common": {
     "retry": "Thử lại",
-    "cancel": "Hủy",
     "unassigned": "Chưa giao",
     "copy": "Sao chép"
   },
@@ -22495,13 +21996,10 @@
       "label": "Gốc trình duyệt tệp",
       "full": "Gốc kho mã",
       "back": "Quay lại {{path}}",
-      "searchScope": "Phạm vi tìm: tệp workspace",
       "retry": "Thử lại",
       "sparseStatus": "Checkout một phần",
       "scopeDetails": "Về phạm vi sparse checkout",
       "scopeExplanation": "Trình chọn thư mục chỉ đổi nội dung hiển thị, không đổi tệp đã checkout. Gốc kho mã gồm thư mục gốc và tệp ở các thư mục cha.",
-      "searchExplanation": "Tìm tên trong thư mục đang xem; tìm nội dung trong toàn workspace. Tệp không có trong sparse checkout sẽ không được tìm.",
-      "findInFolder": "Tìm trong {{path}}",
       "folderLoadError": "Không thể tải thư mục này:",
       "emptyFolder": "Không có tệp trong thư mục này"
     }
@@ -22548,29 +22046,20 @@
       "description": "Agent tại đó dùng tài khoản Claude và Codex mặc định của bản phân phối cho đến khi Orca trong WSL được cập nhật."
     },
     "antigravity": {
-      "chatSignIn": "Đăng nhập",
-      "chatChangeAccount": "Đổi tài khoản",
-      "chatRetry": "Đăng nhập lại",
       "chatCancel": "Hủy",
       "chatCopyLink": "Sao chép liên kết đăng nhập",
       "chatCopyFailed": "Không thể sao chép liên kết.",
       "chatStarting": "Đang bắt đầu đăng nhập…",
-      "chatWaiting": "Hoàn tất đăng nhập trên trình duyệt.",
       "chatOpenFailed": "Sao chép liên kết rồi mở trong trình duyệt.",
       "chatVerifying": "Đang hoàn tất đăng nhập…",
-      "chatPasteHelp": "Nếu trang cuối sau khi đăng nhập không tải, sao chép toàn bộ địa chỉ trên trình duyệt rồi dán vào đây.",
       "chatContinue": "Tiếp tục",
       "chatCancelled": "Đã hủy đăng nhập.",
       "chatExpired": "Hết thời gian đăng nhập. Thử lại.",
       "chatFailed": "Đăng nhập thất bại. Thử lại.",
-      "chatOtherClient": "Đang đăng nhập ở một client khác.",
       "chatReadFailed": "Không kiểm tra được đăng nhập trên {{host}}.",
       "retry": "Thử lại",
       "changed": "Tài khoản hệ thống đã đổi. Chọn lại tài khoản đã lưu trước khi chạy agy.",
       "refresh": "Làm mới tài khoản",
-      "usage": "Làm mới mức sử dụng",
-      "usageWithReading": "Làm mới mức sử dụng ({{reading}})",
-      "usageReading": "Phiên: {{session}} · Hàng tuần: {{weekly}}",
       "saved": "Tài khoản Google đã lưu",
       "remove": "Xóa",
       "searchDescription": "Lưu và chọn tài khoản Google của agy trên máy chạy.",
@@ -22585,16 +22074,6 @@
       "settingsIncomplete": "Chọn loại tài khoản Antigravity, rồi nhập dự án và vị trí Google Cloud.",
       "settingsLoadFailed": "Orca không tải được cài đặt đăng nhập Antigravity. Thử lại.",
       "settingsSaveFailed": "Orca không lưu được cài đặt đăng nhập Antigravity. Thử lại.",
-      "lastReading": "{{reading}} · Đã đọc {{time}}",
-      "noReading": "Chưa rõ mức sử dụng: chưa đọc",
-      "chatSeparate": "Tách biệt với tài khoản agy trong terminal.",
-      "chatBadgeSigningIn": "Đang đăng nhập",
-      "chatBadgeSignedIn": "Đã đăng nhập",
-      "chatBadgeSignedOut": "Chưa đăng nhập",
-      "chatSignInWith": "Đăng nhập bằng {{method}}",
-      "chatPasteOpen": "Trang trình duyệt không tải?",
-      "chatSwitchMethod": "Đăng nhập lại để chuyển sang {{method}}.",
-      "enterpriseFieldsNeeded": "Nhập dự án và vị trí Google Cloud.",
       "fd47b5a5dd": "Tài khoản Antigravity",
       "personalOption": "Gói Google AI cá nhân",
       "enterpriseOption": "Giấy phép của tổ chức",
@@ -22613,8 +22092,6 @@
       "apiKeyRemove": "Xóa",
       "apiKeyGet": "Lấy khóa API",
       "location": "Vị trí",
-      "enterpriseFieldsShort": "Nhập dự án và vị trí.",
-      "chatUseMethod": "Đăng nhập lại để dùng {{method}}",
       "signInEllipsis": "Đăng nhập…",
       "loadFailed": "Không tải được tài khoản agy",
       "loading": "Đang tải tài khoản…",
@@ -22625,33 +22102,10 @@
       "currentNotSaved": "Đăng nhập agy hiện tại · chưa lưu",
       "noEmailNotSaved": "agy không báo email · chưa lưu",
       "saveShort": "Lưu",
-      "readAt": "Đã đọc {{time}}",
-      "active": "Đang hoạt động",
-      "account": "Tài khoản",
       "chatTitle": "Chat Antigravity",
-      "chatDescription": "Đăng nhập qua trình duyệt, nên Chat vẫn chạy khi chưa cài agy.",
-      "chatDescriptionAgy": "agy đã đăng nhập trên máy này, nên chat mới dùng tài khoản agy bên dưới. Đăng nhập này chỉ dùng khi agy chưa đăng nhập.",
-      "chatDescriptionAgyVersion": "Chat mới chạy trên agy của bạn (v{{version}}) và tài khoản của nó bên dưới. Đăng nhập này được dùng khi không có agy.",
-      "chatDescriptionManagedVersion": "Chat mới chạy trên bản của Orca (v{{version}}), nên Chat dùng được mà không cần cài agy.",
-      "chatDescriptionAgySignedOut": "Chat mới dùng agy, nhưng agy chưa đăng nhập. Chạy agy trên máy này để đăng nhập.",
-      "chatDescriptionOrcaAgy": "Chat chạy trên bản agy của Orca và dùng đăng nhập riêng của agy.",
-      "chatDescriptionAgyOwnSignIn": "Chat chạy trên agy và dùng đăng nhập riêng của agy.",
-      "chatDescriptionInstallAgy": "Cài agy bên dưới để dùng Chat. agy đăng nhập bằng tài khoản riêng.",
-      "chatDescriptionOrcaAgyVersion": "Chat chạy trên agy của Orca (v{{version}}) và dùng đăng nhập riêng của agy.",
-      "chatDescriptionAgyOwnSignInVersion": "Chat chạy trên agy của bạn (v{{version}}) và dùng đăng nhập riêng của agy.",
       "terminalTitle": "agy trong terminal",
-      "terminalDescriptionWindows": "Dùng tài khoản agy tự lưu. Đổi tài khoản áp dụng cho thông tin đăng nhập agy mặc định của máy.",
       "terminalDescription": "Dùng tài khoản agy tự lưu. Đổi tài khoản áp dụng cho phiên agy mới.",
-      "terminalDescriptionChats": "Dùng tài khoản agy tự lưu. Đổi tài khoản áp dụng cho phiên agy mới và chat Antigravity.",
-      "terminalDescriptionNoChats": "Dùng tài khoản agy tự lưu. Đổi tài khoản áp dụng cho phiên agy mới, không áp dụng cho chat Antigravity.",
-      "addAccountHelp": "Để thêm tài khoản, chạy /logout trong agy, đăng nhập lại, rồi Lưu ở đây.",
-      "googleSignIn": "Đăng nhập tài khoản Google",
-      "googleSignInAgy": "Đăng nhập riêng của agy",
-      "googleSignInAgyOption": "Đăng nhập bằng cách chạy agy",
-      "googleSignInOrca": "Đăng nhập tích hợp của Orca",
-      "googleSignInOrcaOption": "Đăng nhập qua trình duyệt ngay tại đây; không cần agy",
-      "googleSignInUpdateFailed": "Không đổi được cách Antigravity đăng nhập Google.",
-      "chatDescriptionKeyOnAgy": "Chat mới chạy trên agy với đăng nhập bên dưới, tách riêng khỏi agy trong terminal."
+      "addAccountHelp": "Để thêm tài khoản, chạy /logout trong agy, đăng nhập lại, rồi Lưu ở đây."
     },
     "claude": {
       "added": "Đã thêm tài khoản. Chọn tài khoản này cho lần chạy Claude tiếp theo.",
@@ -22771,8 +22225,7 @@
     "filters": {
       "toggle": "Bật/tắt chi tiết tìm kiếm",
       "active": "{{count}} đang bật"
-    },
-    "noResults": "Không có kết quả. Thử tìm khác hoặc chỉnh bộ lọc."
+    }
   },
   "worktree": {
     "setupTrust": {
@@ -23038,9 +22491,7 @@
       "instanceLabel": "Phiên Orca khác",
       "preparingTitle": "Đang chuẩn bị bản cập nhật",
       "preparingSummary": "Đang kiểm tra phiên Orca đang chạy trước khi khởi động lại.",
-      "waitingAriaLabel": "Bản cập nhật đang chờ phiên Orca khác. Nhấp để mở chi tiết.",
-      "preparingLabel": "Đang chuẩn bị cập nhật",
-      "preparingAriaLabel": "Đang chuẩn bị cập nhật. Nhấp để mở chi tiết."
+      "preparingLabel": "Đang chuẩn bị cập nhật"
     },
     "wslMoveInstallHeld": "Một dự án đang chuyển sang máy WSL. Hãy cài bản cập nhật sau khi chuyển xong.",
     "wslMoveUndoInstallHeld": "Một dự án đang chuyển về từ máy WSL. Hãy cài bản cập nhật sau khi chuyển xong.",
@@ -23436,21 +22887,14 @@
       "observationTime": "Thời điểm quan sát",
       "idCopied": "Đã sao chép ID phiên Orca",
       "copyFailed": "Không sao chép được ID phiên Orca",
-      "detailsNamed": "Chi tiết của {{terminal}}",
       "goToTerminal": "Tới terminal",
       "copyId": "Sao chép ID phiên Orca",
       "refreshBeforeEnd": "Chưa dừng được cho tới khi làm mới PTY.",
       "endUnsupported": "Không dừng được terminal này vì máy chứa nó không hỗ trợ bước kiểm tra an toàn cần thiết. Đóng từ tab hoặc trên máy đó.",
       "checkingTabs": "Đang kiểm tra tab…",
-      "lastProcess": "Tiến trình thấy lần cuối: {{process}}",
       "ending": "Đang dừng…",
       "unassigned": "Chưa gán",
-      "thisComputer": "Máy tính này",
-      "localOwnedCount_one": "{{count}} PTY Orca trên máy này",
-      "localOwnedCount_other": "{{count}} PTY Orca trên máy này",
-      "withoutTab": "{{count}} không có tab",
       "observedTime": "Quan sát lần cuối {{time}}",
-      "failed": "Chưa xác minh: không làm mới được terminal cục bộ. Đang hiện terminal quan sát được lần cuối.",
       "retry": "Thử lại",
       "loading": "Đang tải terminal…",
       "noLocalOrcaPtys": "Không có PTY Orca cục bộ",
@@ -23460,18 +22904,11 @@
       "endHint": "Dừng terminal này và các tiến trình con.",
       "claimed": "Một Agent vừa nhận terminal này. Làm mới trước khi thử lại.",
       "attached": "Đã có client gắn vào terminal này. Làm mới trước khi thử lại.",
-      "unverifiableEnd": "Chưa xác minh: máy không xác nhận được kết quả. Terminal có thể vẫn đang chạy.",
-      "selectAll": "Chọn mọi terminal",
-      "selectAllShort": "Chọn tất cả",
-      "endSelected": "Kết thúc mục đã chọn ({{count}})",
-      "selectNamed": "Chọn {{terminal}}"
+      "unverifiableEnd": "Chưa xác minh: máy không xác nhận được kết quả. Terminal có thể vẫn đang chạy."
     },
-    "resources": "Tài nguyên",
     "countUnavailable": "không đếm được terminal",
     "openToObserve": "Mở Tài nguyên để theo dõi phiên terminal.",
     "refresh": "Làm mới",
-    "restartLocal": "Khởi động lại daemon cục bộ",
-    "killAllLocal": "Dừng mọi phiên cục bộ",
     "killFailed": "Không dừng được terminal. Vẫn giữ các phiên quan sát được lần cuối.",
     "owner": {
       "agents": "Agent",
@@ -24440,9 +23877,9 @@
       "waitingForUntil": "Đang chờ {{label}} · tới {{time}}",
       "waitingCount": "Đang chờ {{count}} sự kiện",
       "settings": "Cài đặt bot…",
-      "hostDisconnected": "{{host}} mất kết nối",
       "disconnected": "Mất kết nối",
-      "runsOn": "Chạy trên {{host}}"
+      "runsOn": "Chạy trên {{host}}",
+      "permissionNeeded": "Cần cấp quyền"
     },
     "new": {
       "hostUnreachable": "Không kết nối được {{host}}",
@@ -24484,23 +23921,15 @@
       "colorSlate": "Xám đá",
       "colorGraphite": "Than chì",
       "colorInk": "Mực",
-      "runsOn": "Chạy trên <host/> với <agent/>",
-      "runsOnAs": "Chạy trên <host/>, bằng <account/>, với <agent/>",
-      "noChatAgents": "Máy này không có Agent chat nào.",
-      "change": "Thay đổi",
-      "computer": "Máy",
-      "computerHint": "Nơi bot chạy.",
+      "computer": "Máy chủ",
       "computerAccountHint": "Nơi bot chạy, đăng nhập Orca bằng {{account}}.",
-      "folder": "Thư mục: {{path}}",
       "cancel": "Hủy",
-      "creating": "Đang tạo…",
       "openFailed": "Đã tạo {{name}} nhưng chưa mở được.",
       "watches": "Theo dõi",
       "does": "Nhiệm vụ",
       "reports": "Báo cáo",
       "takesOver": "Tiếp quản",
       "agentsKeepRunning": "Các Agent vẫn tiếp tục chạy.",
-      "uploadDropOrPaste": "<upload>Tải lên</upload>, thả hoặc dán ảnh",
       "purposeLabel": "Danh tính",
       "purposePlaceholder": "Bot là ai và làm gì",
       "uploadPasteOrDrop": "hoặc tải lên, dán hay thả ảnh riêng",
@@ -24539,12 +23968,9 @@
       "newBot": "Bot mới",
       "startFromScratch": "Bắt đầu từ đầu",
       "emptyCardTitle": "Đồng đội AI",
-      "emptyTemplates": "Mẫu",
       "expand": "Mở rộng Bot",
       "collapse": "Thu gọn Bot",
       "summary": "{{action}}, {{total}} bot, {{attention}} cần bạn, {{unread}} chưa đọc, {{working}} đang làm",
-      "showMore_one": "Hiện thêm {{count}} bot",
-      "showMore_other": "Hiện thêm {{count}} bot",
       "new": "Bot hoặc nhóm mới",
       "expandAll": "Mở rộng mọi bot",
       "collapseAll": "Thu gọn mọi bot"
@@ -24564,7 +23990,6 @@
         "unfinished": "Thiết lập Slack chưa xong.",
         "finish": "Hoàn tất thiết lập",
         "removeConfirm": "Xóa",
-        "update": "Cập nhật trong Slack",
         "removeFromTitle": "Xóa {{name}} khỏi {{place}}?",
         "signIn": "Đăng nhập",
         "updatePermissions": "Cập nhật quyền Slack…"
@@ -24730,7 +24155,6 @@
         "cancel": "Hủy",
         "cancelRunning": "Hủy tạo ảnh",
         "edit": "Sửa mô tả",
-        "realPerson": "Ảnh đại diện không được hiển thị người thật. Hãy mô tả một nhân vật.",
         "signedOut": "{{agent}} chưa đăng nhập. Đăng nhập rồi thử lại.",
         "usageLimit": "{{agent}} đã chạm hạn mức sử dụng. Thử lại sau.",
         "noImage": "{{agent}} không tạo ra ảnh. Thử viết lại mô tả.",
@@ -24885,9 +24309,7 @@
       "decideFailed": "Không lưu được câu trả lời. Thử lại."
     },
     "connect": {
-      "cancel": "Hủy",
-      "signedInAs": "Đã đăng nhập: {{who}}",
-      "notYou": "Không phải bạn?"
+      "cancel": "Hủy"
     },
     "connector": {
       "howToAsk": "Cách hỏi",
@@ -25212,22 +24634,11 @@
       "newThreadHint": "bắt đầu từ đầu",
       "newThreadTab": "Luồng mới",
       "items": {
-        "thisGroup": "Nhóm này",
-        "thread": "Luồng",
-        "all": "Mọi việc của các bot",
         "orNames": "{{names}} hoặc {{last}}",
         "emptyBotsNeedsYou": "Không có gì từ {{names}} cần bạn xử lý",
         "emptyBots": "Không có mục nào từ {{names}}",
         "emptyTitle": "Chưa có mục nào từ nhóm này",
-        "emptyBody": "Khi {{names}} nhận việc trong nhóm này, việc đó sẽ hiện ở đây.",
-        "showAll": "Hiện mọi việc của các bot",
-        "filterNamed": "Lọc mục, đang lọc theo {{filter}}",
-        "outside_one": "Thêm {{count}} mục ngoài nhóm này",
-        "outside_other": "Thêm {{count}} mục ngoài nhóm này",
-        "outsideRoom_one": "Thêm {{count}} mục ngoài phòng này",
-        "outsideRoom_other": "Thêm {{count}} mục ngoài phòng này",
-        "outsideThread_one": "Thêm {{count}} mục ngoài luồng này",
-        "outsideThread_other": "Thêm {{count}} mục ngoài luồng này"
+        "filterNamed": "Lọc mục, đang lọc theo {{filter}}"
       },
       "panel": {
         "membersMore": "Thành viên: {{names}} và {{count}} khác",
@@ -25256,9 +24667,7 @@
         "promotes": "{{email}} sẽ thành mặc định.",
         "removeOneNote": "Bot ngừng dùng tài khoản này ở đây."
       },
-      "reconnect": "Kết nối lại",
       "thisComputer": "máy tính này",
-      "thisServer": "máy chủ này",
       "description": "Cho bot dùng Gmail, Calendar và Drive thay mặt bạn. Thông tin đăng nhập Google nằm trên {{host}}.",
       "updateServer": "Cập nhật máy chủ này để kết nối Google.",
       "retry": "Thử lại",
@@ -25282,13 +24691,8 @@
       "hostChoice": {
         "description": "Chọn cách {{bot}} đăng nhập Gmail, Calendar và Drive.",
         "orca": "Orca vận hành",
-        "comingSoon": "Sắp ra mắt",
         "orcaNote": "Đăng nhập bằng Google. Không cần thiết lập gì.",
         "self": "Tự vận hành",
-        "selfNote": "Bạn tự tạo ứng dụng Google Cloud, nên thông tin đăng nhập nằm trên máy của bạn. Không có gì đi qua máy chủ của Orca.",
-        "stepApp": "{{bot}} mở Google Cloud và thiết lập ứng dụng",
-        "stepSignIn": "Bạn đánh dấu ô điều khoản của Google và đăng nhập",
-        "stepCheck": "{{bot}} kiểm tra Gmail, Calendar và Drive hoạt động",
         "continue": "Tiếp tục"
       },
       "connectDescription": "Cho bot truy cập Gmail, Calendar và Drive. Thông tin đăng nhập nằm trên {{host}}.",
@@ -25303,9 +24707,6 @@
       "setUpOpens": "Mở chat của {{bot}}",
       "createBotToSetUp": "Bot mới",
       "defaultBadge": "Mặc định",
-      "row": {
-        "signedOut": "Đã bị Google đăng xuất"
-      },
       "setDefault": "Đặt làm mặc định",
       "accountActions": "Thao tác với {{email}}",
       "addServiceMenu": "Thêm dịch vụ…",
@@ -25424,10 +24825,7 @@
       "description": "Bot mới sẽ đọc bot cũ và tự thiết lập.",
       "exportDescription": "Nhờ bot cũ tạo bản sao của chính nó, rồi đưa bản sao cho bot mới.",
       "importedBefore": "{{bot}} được tạo từ bot này",
-      "neverCopied": "Khóa, token và thông tin đăng nhập không bao giờ được sao chép; bạn kết nối lại ở đây.",
-      "back": "Quay lại",
       "update": "Cập nhật {{bot}}",
-      "create": "Tạo {{name}}",
       "copyMessage": "Sao chép tin nhắn",
       "dropHint": "Thả vào đây, hoặc",
       "chooseFolder": "chọn thư mục…",
@@ -25436,32 +24834,21 @@
       "defaultProfile": "hồ sơ mặc định",
       "profile": "hồ sơ",
       "agent": "Agent",
-      "looking": "Đang tìm trên máy này…",
       "noneFoundNote": "Không tìm thấy bot nào trong OpenClaw (~/.openclaw), Hermes (~/.hermes) hay OpenBot.",
-      "otherApp": "Ứng dụng khác…",
-      "otherAppNote": "Bot cũ tự sao chép tệp cho bạn",
       "menu": "Nhập từ ứng dụng khác…",
-      "addFolder": "Thêm thư mục của bot",
       "exportNotOnServer": "Chưa chuyển được thư mục xuất trên máy này sang {{host}}. Chép thư mục sang {{host}}, hoặc tạo bot ở đây.",
-      "nameIt": "Đặt tên bot",
-      "oldBot": "Bot cũ",
       "nameAnother": "Đặt tên bot mới",
-      "keysStay": "Khóa và thông tin đăng nhập không được chuyển",
       "removePath": "Xóa {{name}}",
       "sendStep": "Gửi tin nhắn này cho bot cũ",
       "copied": "Đã sao chép",
       "seeMessage": "Xem tin nhắn",
       "addStep": "Thêm thư mục bot đã tạo",
       "replyLabel": "Bot trả lời",
-      "newBotLabel": "Bot mới",
-      "changePicture": "Đổi ảnh",
-      "bringOver": "Chuyển sang",
-      "found": "Tìm thấy {{count}}"
+      "back": "Quay lại"
     },
     "composio": {
       "connectedAs": "Đã kết nối: {{label}}",
       "connected": "Đã kết nối",
-      "group": "Thêm ứng dụng qua Composio",
       "key": {
         "label": "Khóa API Composio",
         "placeholder": "Dán khóa",
@@ -26030,11 +25417,9 @@
       "sortName": "Tên",
       "sortManualDescription": "Kéo bot để sắp xếp. Bot mới nằm trên cùng.",
       "sortSmartDescription": "Bot cần bạn trước, sau đó theo hoạt động gần nhất.",
-      "filters": "Bộ lọc",
       "hidePaused": "Ẩn bot đang tạm dừng",
       "hideSleepingWorkers": "Ẩn worker đang ngủ",
-      "hideSleepingWorkersAria": "Ẩn workspace worker của bot không có gì đang chạy",
-      "allHidden": "Mọi bot đều đang tạm dừng và bị ẩn."
+      "hideSleepingWorkersAria": "Ẩn workspace worker của bot không có gì đang chạy"
     },
     "share": {
       "shareBot": "Chia sẻ bot…",
@@ -26080,7 +25465,6 @@
       "notShared": "Chưa chia sẻ",
       "includeMemory": "Kèm bộ nhớ",
       "countOf": "{{picked}}/{{all}}",
-      "oneLine": "1 dòng",
       "add": "Thêm",
       "isShared": "Đã chia sẻ {{name}}",
       "updatedJustNow": "Vừa cập nhật",
@@ -26112,12 +25496,9 @@
       "duplicateSkill": "Trùng tên, trong {{folder}} · không chia sẻ"
     },
     "apps": {
-      "title": "Thêm vào {{bot}}",
       "close": "Đóng",
       "signingIn": "Đang đăng nhập",
-      "add": "Thêm",
       "composio": {
-        "note": "Các ứng dụng này kết nối qua tài khoản Composio.",
         "browseAll": "Xem ứng dụng Composio",
         "searchCaption": "Ứng dụng Composio",
         "allCaption": "Mọi ứng dụng Composio",
@@ -26129,7 +25510,6 @@
         "addKey": "Thêm khóa và tiếp tục",
         "keyStoredOnHost": "Lưu trên {{host}}; bot không bao giờ thấy khóa. Composio giữ thông tin đăng nhập ứng dụng."
       },
-      "allApps": "Mọi ứng dụng",
       "closeKeepsSigningIn": "Vẫn tiếp tục đăng nhập trong trình duyệt",
       "openPageAgain": "Mở lại trang",
       "webhooks": {
@@ -26154,10 +25534,8 @@
       },
       "signInAllow": "Đăng nhập {{app}} và cấp quyền truy cập.",
       "viaComposio": "qua Composio",
-      "onBot": "Trên {{bot}}",
       "appsCaption": "Ứng dụng",
       "searchComposio": "Tìm ứng dụng Composio",
-      "searchMine": "Tìm trên {{bot}}",
       "search": "Tìm ứng dụng",
       "categories": "Danh mục",
       "addByUrl": "Thêm bằng URL",
@@ -26178,7 +25556,6 @@
         "github": "Lượt nhắc tới và sự kiện trên issue, PR",
         "slack": "Tin nhắn và lượt nhắc tới",
         "linear": "Issue được giao và lượt nhắc tới",
-        "google": "Gmail, Calendar và Drive, thay mặt bạn",
         "vercel": "Kiểm tra lần triển khai và đọc log",
         "sentry": "Xem lỗi và sự kiện đằng sau",
         "datadog": "Tìm log, số liệu và monitor",
@@ -26191,7 +25568,13 @@
         "context7": "Tài liệu và ví dụ mới nhất cho thư viện mã",
         "atlassian": "Issue Jira và trang Confluence",
         "notion": "Tìm, đọc và sửa trang",
-        "stripe": "Tra cứu thanh toán, khách hàng và gói đăng ký"
+        "stripe": "Tra cứu thanh toán, khách hàng và gói đăng ký",
+        "clickup": "Quản lý tác vụ, danh sách và tài liệu",
+        "airtable": "Truy vấn và sửa base, bảng và bản ghi",
+        "todoist": "Thêm, sắp xếp và hoàn tất tác vụ",
+        "zapier": "Chạy thao tác trong các ứng dụng đã thiết lập ở Zapier",
+        "granola": "Tìm ghi chú và bản ghi lời cuộc họp",
+        "intercom": "Tìm cuộc trò chuyện, liên hệ và bài viết"
       },
       "mcp": {
         "adding": "Đang thêm {{app}}…",
@@ -26276,15 +25659,14 @@
       "fixConnector": "Mở {{name}}",
       "open": "Mở",
       "openRun": "Mở lượt chạy",
-      "permission": "Cần quyền truy cập",
+      "permission": "Cần cấp quyền",
       "runSignIn": "Chưa chạy được cho tới khi bạn đăng nhập.",
       "waiting": "Đang chờ bạn",
       "signIn": "{{name}} cần bạn đăng nhập.",
       "signInAgain": "{{name}} cần bạn đăng nhập lại.",
       "permissionTool": "Quyền · {{tool}}",
       "whereItRuns": "{{need}} · mở ở nơi đang chạy",
-      "pairedAsk": "{{from}} muốn nhắn cho {{name}}",
-      "pairedAskDetail": "Quyền · Nhắn cho {{name}}"
+      "pairedAsk": "{{from}} muốn nhắn cho {{name}}"
     },
     "upcoming": {
       "empty": "Nhờ {{name}} trong chat để chạy việc gì đó theo lịch hoặc khi có sự kiện.",
@@ -26361,7 +25743,6 @@
       "section": "Bot",
       "upNext_one": "{{count}} đề xuất mới",
       "upNext_other": "{{count}} đề xuất mới",
-      "placeholder": "Tìm bot, chat, terminal, workspace, tác vụ, cài đặt và thao tác…",
       "description": "Tìm bot, chat, terminal, workspace, tác vụ, cài đặt và thao tác",
       "scopedPlaceholder": "Tìm bot…",
       "scopedLabel": "Tìm bot",
@@ -26464,7 +25845,6 @@
       "cantReachHost": "Không kết nối được {{host}}",
       "statusUnknown": "Không rõ trạng thái",
       "onHost": "trên {{host}}",
-      "new": "Chat mới",
       "title": "Chat",
       "search": "Tìm chat và worker",
       "empty": "Chat phụ, luồng Slack và Linear, lượt chạy tự động hóa hiện ở đây, kèm các worker mà mỗi mục khởi chạy.",
@@ -26478,7 +25858,6 @@
       "moreMatches_other": "Còn {{count}} kết quả khớp. Gõ thêm tên để thu hẹp.",
       "searchFailed": "Không tìm được trong chat của bot này.",
       "searchRetry": "Thử lại",
-      "showEightMoreWorkers": "Hiện thêm 8 worker",
       "showMoreWorkers_one": "Hiện thêm {{count}} worker",
       "showMoreWorkers_other": "Hiện thêm {{count}} worker",
       "runningCount": "{{count}} đang chạy",
@@ -26587,7 +25966,6 @@
         "notSent": "Chưa gửi.",
         "retry": "Thử lại",
         "discard": "Bỏ",
-        "reopened": "đã mở lại mục này",
         "workerFailed": "Worker đã dừng:",
         "workerFinished": "Worker đã xong:",
         "anotherAgent": "Agent khác",
@@ -26597,16 +25975,18 @@
         "snoozedBare": "đã tạm hoãn mục này",
         "unsnoozed": "đã bỏ tạm hoãn mục này",
         "snoozeEnded": "Hết tạm hoãn sớm",
-        "waitingOn": "Đang chờ"
+        "waitingOn": "Đang chờ",
+        "setWait": "đã đặt lượt chờ {{name}}",
+        "waitWokeOn": "Lượt chờ {{name}} đã đánh thức khi {{event}}",
+        "waitWoke": "Lượt chờ {{name}} đã đánh thức",
+        "waitWokeAtDeadline": "Lượt chờ {{name}} đã đánh thức khi đến hạn",
+        "waitExpired": "Lượt chờ {{name}} hết hạn mà không đánh thức",
+        "waitCancelled": "Lượt chờ {{name}} đã bị hủy",
+        "onPr": "trên PR #{{number}}"
       },
       "cancel": {
         "confirmMany": "Hủy {{count}} mục",
-        "confirmOne": "Hủy mục",
-        "keep": "Giữ",
-        "placeholder": "Lý do",
-        "titleMany": "Hủy {{count}} mục?",
-        "titleOne": "Hủy {{title}}?",
-        "why": "Bot sẽ thấy lý do. Không có gì bị xóa."
+        "keep": "Giữ"
       },
       "chat": {
         "added": "Đã thêm {{items}}",
@@ -26680,7 +26060,8 @@
         "clearAll": "Xóa bộ lọc",
         "label": "Lọc mục",
         "needsYou": "Chỉ mục chờ bạn",
-        "remove": "Bỏ bộ lọc {{name}}"
+        "remove": "Bỏ bộ lọc {{name}}",
+        "owner": "Chủ sở hữu"
       },
       "group": {
         "closed": "Đã đóng",
@@ -26697,12 +26078,9 @@
         "serverPr": "Chưa hiện PR cho việc trên máy chủ",
         "automation": "Tự động hóa",
         "automationOn": "Sẽ đánh thức Agent cho mục này",
-        "automationEnded": "Đã kết thúc"
+        "watchingPr": "Đang theo dõi PR #{{number}}"
       },
       "menu": {
-        "cancel": "Hủy…",
-        "canceled": "Đã hủy…",
-        "done": "Hoàn tất",
         "waiting": "Đang chờ…"
       },
       "pill": {
@@ -26777,15 +26155,10 @@
         "pickCustom": "Giờ tùy chọn"
       },
       "ask": {
-        "heldCount_one": "{{count}} câu trả lời chưa gửi, <send>vẫn gửi</send>",
-        "heldCount_other": "{{count}} câu trả lời chưa gửi, <send>vẫn gửi</send>",
-        "next": "Câu hỏi tiếp",
         "notSentYet": "chưa gửi",
-        "previous": "Câu hỏi trước",
         "recommended": "Nên dùng",
-        "step": "{{n}}/{{total}}",
-        "typeAnswer": "Nhập câu trả lời",
-        "replaced": "Agent đã hỏi câu mới. Đọc rồi trả lời."
+        "replaced": "Agent đã hỏi câu mới. Đọc rồi trả lời.",
+        "skipped": "Đã bỏ qua"
       },
       "readMoreClosedFailed": "Không đọc thêm được mục Đã đóng",
       "wait": {
@@ -26835,18 +26208,8 @@
       "review": "Xem xét",
       "openHome": "Mở trang chính của {{name}}"
     },
-    "pairedServers": {
-      "add": "Thêm máy chủ đã ghép nối",
-      "allAdded": "Đã thêm mọi máy chủ đã ghép nối",
-      "heading": "Máy chủ đã ghép nối",
-      "info": "Về máy chủ đã ghép nối",
-      "none": "Chưa có máy chủ đã ghép nối",
-      "remove": "Xóa",
-      "search": "Tìm máy chủ đã ghép nối",
-      "tooltip": "Bot và Agent trên các máy chủ này có thể hỏi {{name}} mà không cần hỏi bạn mỗi lần.",
-      "removeServer": "Xóa {{server}}"
-    },
     "failures": {
+      "itemsReadOnly": "Bản Orca này cũ hơn bản đã sửa các mục lần cuối. Cập nhật Orca để sửa.",
       "lookUnfinished": "Lần rà soát trước chưa xong.",
       "lookTimedOut": "Lần rà soát trước bị dừng sau {{minutes}} phút.",
       "lookInterrupted": "Orca dừng giữa lần rà soát trước.",
@@ -26880,6 +26243,7 @@
       "toolCredentialsRaced": "Thông tin đăng nhập công cụ của bot đã đổi ở một Orca khác. Thử lại.",
       "toolSourceManaged": "Orca quản lý công cụ này. Đổi ở nơi bạn đã thiết lập.",
       "toolValuesUnmoved": "Một công cụ vẫn giữ giá trị đã lưu. Mở lại công cụ của bot để chuyển chúng.",
+      "googleAccountsChanged": "Tài khoản Google của bot đã thay đổi từ lúc mở. Kiểm tra rồi lưu lại.",
       "toolCodexCheckFailed": "Codex không kiểm tra hoặc kết nối được công cụ. Kiểm tra thiết lập của Codex rồi thử lại.",
       "toolCodexNoThread": "Codex không mở luồng nào để kiểm tra công cụ.",
       "toolSignInFolderFailed": "Không chuẩn bị được thư mục đăng nhập: {{detail}}",
@@ -26935,7 +26299,10 @@
       "groupReplierNotMember": "Chọn một thành viên hiện tại của phòng ở mục Trả lời.",
       "groupMailNeverStarted": "Tin nhắn này chưa từng bắt đầu lượt nào.",
       "groupRemoteUnreachable": "Không kết nối được {{host}}. {{detail}}",
-      "groupRemoteUnreachableRetry": "Không kết nối được {{host}}. {{detail}} Đăng lại để thử lại."
+      "groupRemoteUnreachableRetry": "Không kết nối được {{host}}. {{detail}} Đăng lại để thử lại.",
+      "composioKeyCantCreateSessions": "Khóa Composio này không tạo được phiên. Cần {{permission}}.",
+      "composioKeyNeedsPermission": "Khóa Composio này thiếu một quyền. Cần {{permission}}.",
+      "composioKeyMissingPermission": "Khóa Composio này thiếu một quyền Orca cần."
     },
     "lookAroundEvery": {
       "every4h": "4 giờ một lần, từ 8 giờ sáng đến 8 giờ tối",
@@ -27042,13 +26409,10 @@
     "historyChanged": "Lịch sử lại thay đổi. Làm mới Git Graph để thử lại.",
     "loadFailed": "Không tải được lịch sử Git",
     "updateHost": "Cập nhật Orca trên {{host}} để mở Git Graph",
-    "revertConflicts": "Xung đột khi revert",
-    "revertInProgress": "Đang revert",
     "abortOperationTitle": "Hủy {{operation}}?",
     "abortOperationDescription": "Thao tác này hủy thao tác đang chạy và có thể bỏ các xử lý xung đột đã thực hiện trong lúc đó.",
     "abortOperation": "Hủy {{operation}}",
     "recoveryFailed": "Không hoàn tất được thao tác. Làm mới Quản lý mã nguồn rồi thử lại.",
-    "continueOperation": "Tiếp tục {{operation}}",
     "reverting": "Đang revert",
     "updateActionsHost": "Cập nhật Orca trên {{host}} để thao tác với commit",
     "thisHost": "máy chủ này",
@@ -27262,24 +26626,21 @@
     "copyCommand": "Sao chép",
     "manualHint": "Chạy trong terminal:",
     "noOutput": "Lệnh không in ra gì.",
-    "heading_one": "Có {{count}} bản cập nhật CLI",
-    "heading_other": "Có {{count}} bản cập nhật CLI",
     "updateAll": "Cập nhật tất cả",
     "thisComputer": "Máy tính này",
     "statusUpdating": "Đang cập nhật CLI",
-    "statusUpdatingTooltip": "Đang cập nhật CLI Agent",
-    "statusFailed": "Cập nhật CLI thất bại",
-    "statusFailedTooltip": "Mở để xem lỗi",
     "statusCount_one": "{{count}} bản cập nhật CLI",
     "statusCount_other": "{{count}} bản cập nhật CLI",
-    "statusTooltip": "Đã có phiên bản CLI Agent mới hơn",
     "failedButton": "Cập nhật thất bại",
     "failedChip": "cập nhật thất bại",
     "failedChipLabel": "Cập nhật thất bại: xem lỗi",
     "failedChipTooltip": "Cập nhật thất bại. Nhấn để xem chi tiết.",
     "failedTitle": "Không cập nhật được {{product}}",
     "failedDescription": "Orca đã chạy <code>{{command}}</code> trên <strong>{{host}}</strong> để cập nhật {{product}} từ <strong>{{installedVersion}}</strong> lên <strong>{{latestVersion}}</strong>, nhưng thất bại.",
-    "failedDescriptionNoCommand": "Orca không cập nhật được {{product}} trên <strong>{{host}}</strong>."
+    "failedDescriptionNoCommand": "Orca không cập nhật được {{product}} trên <strong>{{host}}</strong>.",
+    "unreadAfterUpdate": "Orca không đọc được phiên bản của {{location}} sau khi cập nhật.",
+    "readsVersion": "Orca đọc được {{agent}} {{version}} từ {{location}}.",
+    "readsBehindLatest": "Orca đọc được {{agent}} {{version}} từ {{location}}; bản mới nhất là {{latest}}."
   },
   "backgroundWorkerPaused": {
     "title": "Một số tác vụ nền đã tạm dừng sau nhiều lần bị lỗi",
@@ -27339,5 +26700,14 @@
     "moveLeft": "Sang trái",
     "moveRight": "Sang phải",
     "reset": "Đặt lại thứ tự tab"
+  },
+  "mcpServers": {
+    "paste": {
+      "badCommand": "Ghi thẳng giá trị vào lệnh mcp add: Orca không điền được $VARIABLES hay biểu thức shell khác.",
+      "unsupported": "Orca không thêm được máy chủ này như đã viết: máy chủ dùng SSE, OAuth client riêng hoặc giá trị đọc từ môi trường.",
+      "badAddCommand": "Kiểm tra lệnh mcp add: cần tên và URL hoặc lệnh.",
+      "badJson": "Kiểm tra JSON đã dán: không phân tích được.",
+      "none": "Orca không tìm thấy máy chủ nào thêm được. Không hỗ trợ máy chủ SSE, máy chủ có OAuth client riêng hoặc bộ lọc công cụ, và giá trị đọc từ môi trường (${VAR})."
+    }
   }
 }

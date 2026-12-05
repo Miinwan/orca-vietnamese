@@ -3558,7 +3558,7 @@
   },
   "settings.bots.memoryHistory.chat": {
    "group": "tech-term",
-   "en": "Chat \"{{title}}\""
+   "en": "Chat “{{title}}”"
   },
   "settings.bots.tools.details.commandPlaceholder": {
    "group": "code-command",
