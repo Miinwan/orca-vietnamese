@@ -16,6 +16,10 @@
    "group": "proper-name",
    "en": "Google Agent Platform"
   },
+  "accounts.antigravity.agyCli": {
+   "group": "proper-name",
+   "en": "agy CLI"
+  },
   "accounts.antigravity.enterprise": {
    "group": "proper-name",
    "en": "Gemini Enterprise"
@@ -48,6 +52,10 @@
    "group": "proper-name",
    "en": "Antigravity"
   },
+  "agentCliUpdate.antigravityProduct": {
+   "group": "proper-name",
+   "en": "Antigravity CLI"
+  },
   "agentCliUpdate.auggieProduct": {
    "group": "proper-name",
    "en": "Auggie"
@@ -79,6 +87,10 @@
   "agentCliUpdate.devinProduct": {
    "group": "proper-name",
    "en": "Devin CLI"
+  },
+  "agentCliUpdate.dshProduct": {
+   "group": "proper-name",
+   "en": "DeepSeek Harness"
   },
   "agentCliUpdate.gooseProduct": {
    "group": "proper-name",
@@ -196,9 +208,17 @@
    "group": "format-only",
    "en": "{{value0}} · {{value1}}"
   },
+  "auto.components.NewWorkspaceComposerCard.branch": {
+   "group": "tech-term",
+   "en": "Branch"
+  },
   "auto.components.NewWorkspaceComposerCard.branchNamePlaceholder": {
    "group": "url-path-example",
    "en": "feature/my-branch"
+  },
+  "auto.components.NewWorkspaceComposerCard.checkout": {
+   "group": "tech-term",
+   "en": "Checkout"
   },
   "auto.components.PullRequestPage.34b9f7c264": {
    "group": "format-only",
@@ -307,6 +327,10 @@
   "auto.components.automations.AutomationListFilterMenu.agent": {
    "group": "tech-term",
    "en": "Agent"
+  },
+  "auto.components.automations.AutomationListFilterMenu.bot": {
+   "group": "tech-term",
+   "en": "Bot"
   },
   "auto.components.automations.AutomationRunHistory.149c0b49c7": {
    "group": "tech-term",
@@ -628,6 +652,18 @@
    "group": "tech-term",
    "en": "Workspace"
   },
+  "auto.components.mobile.DesktopPairingNotificationToast.cliBadge": {
+   "group": "tech-term",
+   "en": "CLI"
+  },
+  "auto.components.mobile.DesktopPairingNotificationToast.relayBadge": {
+   "group": "proper-name",
+   "en": "Relay"
+  },
+  "auto.components.mobile.DesktopPairingNotificationToast.tailnetBadge": {
+   "group": "proper-name",
+   "en": "Tailnet"
+  },
   "auto.components.mobile.MobileHero.5410d55d79": {
    "group": "proper-name",
    "en": "Orca Mobile"
@@ -852,6 +888,10 @@
    "group": "format-only",
    "en": "{{value0}} → {{value1}}"
   },
+  "auto.components.right.sidebar.SourceControl.scopeCommitCount_one": {
+   "group": "tech-term",
+   "en": "{{count}} commit"
+  },
   "auto.components.right.sidebar.SourceControlAgentActionDialogForm.15c5d85706": {
    "group": "tech-term",
    "en": "Agent"
@@ -1007,6 +1047,18 @@
   "auto.components.settings.CommitMessageAiPane.ca433708cb": {
    "group": "tech-term",
    "en": "commit"
+  },
+  "auto.components.settings.CopilotAccountsSection.source.ghCli": {
+   "group": "proper-name",
+   "en": "GitHub CLI"
+  },
+  "auto.components.settings.CopilotAccountsSection.title": {
+   "group": "proper-name",
+   "en": "GitHub Copilot"
+  },
+  "auto.components.settings.DeepSeekAccountsSection.title": {
+   "group": "proper-name",
+   "en": "DeepSeek API"
   },
   "auto.components.settings.DefaultWindowsProjectRuntimeSetting.windows": {
    "group": "proper-name",
@@ -1296,6 +1348,18 @@
    "group": "search-keyword",
    "en": "xai"
   },
+  "auto.components.settings.accounts.search.copilot.kw.aic": {
+   "group": "search-keyword",
+   "en": "aic"
+  },
+  "auto.components.settings.accounts.search.copilot.kw.copilot": {
+   "group": "search-keyword",
+   "en": "copilot"
+  },
+  "auto.components.settings.accounts.search.copilot.kw.github": {
+   "group": "search-keyword",
+   "en": "github"
+  },
   "auto.components.settings.accounts.search.cursor.kw.cursor": {
    "group": "search-keyword",
    "en": "cursor"
@@ -1307,6 +1371,18 @@
   "auto.components.settings.accounts.search.d2c6a0e8f1": {
    "group": "search-keyword",
    "en": "grok"
+  },
+  "auto.components.settings.accounts.search.deepseek.kw.deepseek": {
+   "group": "search-keyword",
+   "en": "deepseek"
+  },
+  "auto.components.settings.accounts.search.deepseek.kw.dsh": {
+   "group": "search-keyword",
+   "en": "dsh"
+  },
+  "auto.components.settings.accounts.search.deepseek.title": {
+   "group": "proper-name",
+   "en": "DeepSeek API"
   },
   "auto.components.settings.accounts.search.e8e1ff3887": {
    "group": "search-keyword",
@@ -1424,6 +1500,14 @@
    "group": "search-keyword",
    "en": "xai"
   },
+  "auto.components.settings.appearance.search.copilot.kw.copilot": {
+   "group": "search-keyword",
+   "en": "copilot"
+  },
+  "auto.components.settings.appearance.search.copilot.kw.github": {
+   "group": "search-keyword",
+   "en": "github"
+  },
   "auto.components.settings.appearance.search.d16378a88f": {
    "group": "search-keyword",
    "en": "minimax"
@@ -1439,6 +1523,10 @@
   "auto.components.settings.appearance.search.dc02c8759d": {
    "group": "search-keyword",
    "en": "workspace"
+  },
+  "auto.components.settings.appearance.search.deepseek": {
+   "group": "search-keyword",
+   "en": "deepseek"
   },
   "auto.components.settings.appearance.search.glm": {
    "group": "search-keyword",
@@ -2075,6 +2163,10 @@
   "auto.components.settings.serverList.sshTunnelChip": {
    "group": "tech-term",
    "en": "SSH tunnel"
+  },
+  "auto.components.settings.serverList.updateArrow": {
+   "group": "format-only",
+   "en": "→ {{version}}"
   },
   "auto.components.settings.serverList.version": {
    "group": "format-only",
@@ -2816,6 +2908,10 @@
    "group": "proper-name",
    "en": "Ante"
   },
+  "auto.lib.agent.catalog.dsh_label": {
+   "group": "proper-name",
+   "en": "DeepSeek Harness"
+  },
   "auto.lib.agent.catalog.e0247254f2": {
    "group": "proper-name",
    "en": "Kiro"
@@ -2839,6 +2935,10 @@
   "auto.lib.agent.catalog.qoder_label": {
    "group": "proper-name",
    "en": "Qoder CLI"
+  },
+  "auto.lib.agent.catalog.reasonix_label": {
+   "group": "proper-name",
+   "en": "Reasonix"
   },
   "auto.lib.local.file.manager.label.eb052ab0f6": {
    "group": "proper-name",
@@ -2899,6 +2999,10 @@
   "bots.activity.workspace": {
    "group": "tech-term",
    "en": "Workspace"
+  },
+  "bots.apps.chip.composio": {
+   "group": "proper-name",
+   "en": "Composio"
   },
   "bots.chat.mentionStateTitle": {
    "group": "format-only",
@@ -2988,6 +3092,10 @@
    "group": "proper-name",
    "en": "Claude Code"
   },
+  "bots.search.announcement": {
+   "group": "format-only",
+   "en": "{{matches}}. {{paused}}"
+  },
   "bots.share.receive.linkPlaceholder": {
    "group": "url-path-example",
    "en": "https://app.orca.dev/bots/share/…"
@@ -3068,6 +3176,10 @@
    "group": "tech-term",
    "en": "Bot"
   },
+  "browser.annotatePalette.positionValueBothAxes": {
+   "group": "format-only",
+   "en": "{{side}} {{percent}}%, {{vertical}} {{verticalPercent}}%"
+  },
   "browser.history.enterKey": {
    "group": "code-command",
    "en": "Enter"
@@ -3075,6 +3187,10 @@
   "browser.history.escKey": {
    "group": "code-command",
    "en": "Esc"
+  },
+  "browser.profileCookieClear.sshHostOption": {
+   "group": "format-only",
+   "en": "{{host}} (SSH)"
   },
   "browser.viewport.laptop": {
    "group": "tech-term",
@@ -3115,6 +3231,10 @@
   "components.cmd-j.paletteSessionAge.underOneMinute": {
    "group": "format-only",
    "en": "<1m"
+  },
+  "components.native-chat.agentMessage.recipientName": {
+   "group": "format-only",
+   "en": "{{name}}"
   },
   "components.native-chat.approval.answerFailed": {
    "group": "format-only",
@@ -3220,6 +3340,10 @@
    "group": "tech-term",
    "en": "{{count}} byte"
   },
+  "components.native-chat.reply.agentFallback": {
+   "group": "tech-term",
+   "en": "Agent"
+  },
   "components.native-chat.sideChat.argumentHint": {
    "group": "code-command",
    "en": "<question>"
@@ -3236,9 +3360,13 @@
    "group": "format-only",
    "en": "{{sentence}} {{status}}"
   },
-  "components.native-chat.workerDock.agent": {
-   "group": "tech-term",
-   "en": "Agent"
+  "components.native-chat.workerDock.mixedCount": {
+   "group": "format-only",
+   "en": "{{workers}} · {{commands}}"
+  },
+  "components.native-chat.workerDock.mixedCountSpoken": {
+   "group": "format-only",
+   "en": "{{workers}}, {{commands}}"
   },
   "components.native-chat.workerDock.worker": {
    "group": "tech-term",
@@ -3255,6 +3383,10 @@
   "components.native-chat.workerDock.workflowCount_one": {
    "group": "tech-term",
    "en": "{{count}} workflow"
+  },
+  "components.onboarding.agentSurface.chat.shortLabel": {
+   "group": "tech-term",
+   "en": "Chat"
   },
   "components.onboarding.agentSurface.terminal.label": {
    "group": "tech-term",
@@ -3284,6 +3416,10 @@
    "group": "tech-term",
    "en": "PR"
   },
+  "components.settings.nativeChat.composerDetailsSearchBranch": {
+   "group": "search-keyword",
+   "en": "branch"
+  },
   "components.settings.nativeChat.openedPullRequestsSearchPr": {
    "group": "tech-term",
    "en": "PR"
@@ -3291,6 +3427,10 @@
   "components.settings.terminal.claudeCodeThemeSync.claude": {
    "group": "search-keyword",
    "en": "claude"
+  },
+  "components.settings.terminal.search.ansi": {
+   "group": "search-keyword",
+   "en": "ansi"
   },
   "components.settings.voice.openAiCompatible.baseUrlPlaceholder": {
    "group": "url-path-example",
@@ -3311,6 +3451,10 @@
   "components.settings.workspaceCleanup.keep.withDetail": {
    "group": "format-only",
    "en": "{{cause}} · {{detail}}"
+  },
+  "components.settings.workspaceCleanup.listSeparator": {
+   "group": "format-only",
+   "en": ", "
   },
   "components.tabGroup.splitPaneLanding.markdown": {
    "group": "tech-term",
@@ -3395,6 +3539,18 @@
   "components.workspace.cleanup.presentation.gitlabMergeRequestNumber": {
    "group": "tech-term",
    "en": "MR #{{value0}}"
+  },
+  "components.workspace.cleanup.row.projectOnHost": {
+   "group": "format-only",
+   "en": "{{project}} · {{host}}"
+  },
+  "components.workspace.cleanup.row.reviewLabel": {
+   "group": "tech-term",
+   "en": "Review"
+  },
+  "components.workspace.cleanup.runCard.progress": {
+   "group": "format-only",
+   "en": "{{done}}/{{total}}"
   },
   "editor.gitBlame.statusAriaLabel": {
    "group": "tech-term",
@@ -3484,6 +3640,10 @@
    "group": "tech-term",
    "en": "Tab"
   },
+  "resourceManager.pty.count_one": {
+   "group": "tech-term",
+   "en": "{{count}} PTY"
+  },
   "resourceManager.pty.pid": {
    "group": "tech-term",
    "en": "PID"
@@ -3496,9 +3656,17 @@
    "group": "tech-term",
    "en": "PTYs"
   },
+  "resourceManager.teammateTerminal": {
+   "group": "tech-term",
+   "en": "Terminal"
+  },
   "sessionHistory.settings.serverVersion": {
    "group": "proper-name",
    "en": "Orca v{{version}}"
+  },
+  "settings.agents.cliUpdateCheck.keywordCli": {
+   "group": "search-keyword",
+   "en": "cli"
   },
   "settings.agents.defaultOpensAsCli": {
    "group": "tech-term",
@@ -3596,6 +3764,10 @@
    "group": "tech-term",
    "en": "terminal"
   },
+  "settings.deleteAccount.keywords.gdpr": {
+   "group": "search-keyword",
+   "en": "GDPR"
+  },
   "settings.editorEndOfLine.crlf": {
    "group": "code-command",
    "en": "CRLF"
@@ -3607,6 +3779,22 @@
   "settings.general.about.version": {
    "group": "proper-name",
    "en": "Orca {{version}}"
+  },
+  "settings.general.diffEncodingKeywordCharset": {
+   "group": "search-keyword",
+   "en": "charset"
+  },
+  "settings.general.diffEncodingKeywordDiff": {
+   "group": "search-keyword",
+   "en": "diff"
+  },
+  "settings.general.diffEncodingKeywordGb18030": {
+   "group": "search-keyword",
+   "en": "GB18030"
+  },
+  "settings.general.diffEncodingKeywordGbk": {
+   "group": "search-keyword",
+   "en": "GBK"
   },
   "settings.general.editorGroups.markdown": {
    "group": "tech-term",
@@ -3652,9 +3840,25 @@
    "group": "tech-term",
    "en": "markdown"
   },
+  "settings.integrations.gitea.serverUrlPlaceholder": {
+   "group": "url-path-example",
+   "en": "https://git.company.com"
+  },
   "settings.mcp.workspace": {
    "group": "tech-term",
    "en": "Workspace"
+  },
+  "settings.mcpServers.connection.url": {
+   "group": "tech-term",
+   "en": "URL"
+  },
+  "settings.mcpServers.custom.foundUrl": {
+   "group": "format-only",
+   "en": "URL · {{line}}"
+  },
+  "settings.mcpServers.toast.workspaces": {
+   "group": "format-only",
+   "en": "{{name}}: {{workspaces}}"
   },
   "settings.openInApp.preset.antigravityIde": {
    "group": "proper-name",
@@ -3663,6 +3867,10 @@
   "settings.openInApp.preset.devinDesktop": {
    "group": "proper-name",
    "en": "Devin Desktop"
+  },
+  "settings.projects.checkouts": {
+   "group": "tech-term",
+   "en": "Checkouts"
   },
   "settings.repositoryFormatter.placeholder": {
    "group": "code-command",
@@ -3684,6 +3892,10 @@
    "group": "search-keyword",
    "en": "acrylic"
   },
+  "sidebar.agentMarkStack.summary": {
+   "group": "format-only",
+   "en": "{{agents}} · {{status}}"
+  },
   "sidebar.agentSummary.agentIdentityState": {
    "group": "format-only",
    "en": "{{agent}} {{status}}"
@@ -3691,6 +3903,26 @@
   "sidebar.agentSummary.mixedStates": {
    "group": "format-only",
    "en": "{{subject}}: {{states}}"
+  },
+  "sidebar.worktreeCardsIntroNotice.elements.branch": {
+   "group": "tech-term",
+   "en": "Branch"
+  },
+  "sidebar.worktreeCardsIntroNotice.elements.pr": {
+   "group": "tech-term",
+   "en": "PR / MR"
+  },
+  "statusBar.attention.actionFor": {
+   "group": "format-only",
+   "en": "{{action}}, {{name}}"
+  },
+  "statusBar.attention.orca": {
+   "group": "proper-name",
+   "en": "Orca"
+  },
+  "statusBar.attention.updatesWithAttention": {
+   "group": "format-only",
+   "en": "{{updates}}, {{attention}}"
   },
   "tabHoverCard.terminal": {
    "group": "tech-term",

@@ -1453,7 +1453,6 @@
  "auto.components.sidebar.AddRepoCreateStep.fe1e616c5b": "Cần có Git để tạo dự án.",
  "auto.components.sidebar.AddRepoHostSelector.addRemoteHostDetailWithWsl": "Máy SSH, máy chủ Orca hoặc bản phân phối WSL",
  "auto.components.sidebar.AddRepoHostSelector.addRemoteHostTooltip": "Chọn SSH cho máy có thể đăng nhập, hoặc máy chủ từ xa cho máy chủ Orca.",
- "auto.components.sidebar.AddRepoHostSelector.addRemoteServerDetail": "Ghép nối với Orca đang chạy trên máy khác.",
  "auto.components.sidebar.AddRepoHostSelector.addSshHostDetail": "Dùng máy có sẵn qua SSH.",
  "auto.components.sidebar.AddRepoHostSelector.addWslHost": "Thêm bản phân phối WSL",
  "auto.components.sidebar.AddRepoHostSelector.addWslHostDetail": "Chạy máy chủ Orca trong bản phân phối WSL 2. Tính năng thử nghiệm.",

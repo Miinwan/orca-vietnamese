@@ -2266,7 +2266,6 @@
  "components.settings.nativeChat.composerSpellcheckCopy": "Gạch chân từ sai chính tả và áp dụng thay thế văn bản của hệ thống trong ô tin nhắn. Tắt để ngừng cả hai ở đây mà không đổi cài đặt toàn hệ thống.",
  "components.settings.nativeChat.composerSpellcheckSearchAutocorrect": "tự sửa",
  "components.settings.nativeChat.composerSpellcheckTitle": "Kiểm tra chính tả và tự sửa",
- "components.settings.nativeChat.promptSuggestionsCopy": "Sau khi Claude trả lời, dự đoán tin nhắn tiếp theo sẽ hiện trong ô tin nhắn trống. Nhấn Tab để dùng. Mỗi dự đoán là một yêu cầu thêm, tính vào mức sử dụng Claude.",
  "components.settings.nativeChat.promptSuggestionsSearchGhost": "chữ gợi ý mờ",
  "components.settings.nativeChat.promptSuggestionsSearchNext": "prompt tiếp theo",
  "components.settings.nativeChat.promptSuggestionsTitle": "Gợi ý prompt",

@@ -449,5 +449,19 @@
  "accounts.claude.oauthUsage.about": "Về kiểm tra mức sử dụng Claude",
  "auto.components.settings.voice.pane.search.cleanupDescription": "Dùng Agent sửa dấu câu, số và từ sửa khi nói trước khi chèn văn bản.",
  "components.settings.voice.cleanup.description": "Sửa dấu câu, số và từ sửa khi nói trước khi chèn văn bản. Chỉ gửi văn bản cho {{agent}}, không gửi âm thanh.",
- "auto.components.settings.RepositoryPane.499a437335": "Danh tính"
+ "auto.components.settings.RepositoryPane.499a437335": "Danh tính",
+ "settings.appearance.chat.lineHeightKeywordLeading": "giãn dòng",
+ "settings.appearance.worktreeCardStyle.minimal": "Tối giản",
+ "auto.components.PullRequestPage.review": "Duyệt",
+ "auto.components.repo.ProjectPeek.fetchIcon": "Tải về",
+ "browser.grabToast.cutElements_one": "Đã cắt",
+ "settings.mcpServers.move.confirm": "Chuyển",
+ "auto.components.artifacts.ArtifactListSelectionBar.clear": "Bỏ chọn",
+ "resourceManager.pty.clearSelection": "Bỏ chọn",
+ "components.native-chat.agentMessage.unnamedRecipient": "một Agent",
+ "components.native-chat.botFold.count": "{{count}} cập nhật",
+ "bots.apps.chip.more": "Khác",
+ "activityInbox.pickRead": "Đã đọc",
+ "activityInbox.rowRead": "Đã đọc",
+ "resourceManager.pty.workStarted": "Đã có việc bắt đầu. Dùng lại End all để xem lại."
 }
