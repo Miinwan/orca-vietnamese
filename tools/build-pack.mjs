@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { isProtectedKey } from './protected-keys.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const enPath = path.join(root, 'sources', 'en-1.4.272.json')
+const enPath = path.join(root, 'sources', 'en-1.4.291.json')
 const missingPath = path.join(root, 'sources', path.basename(enPath).replace(/^en-/, 'missing-').replace(/\.json$/, '.txt'))
 const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
 const outPath = path.join(root, 'locales', 'vi.json')
