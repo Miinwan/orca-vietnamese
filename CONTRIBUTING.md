@@ -4,7 +4,7 @@ Bad translations and text that overflows are the most useful reports. Open an is
 
 ## Fixing a translation
 
-1. Find the key of the string in `locales/vi.json` or `sources/en-1.4.256.json`.
+1. Find the key of the string in `locales/vi.json` or `sources/en-1.4.291.json`.
 2. Add the translation to `tools/overrides.json` as a flat key, for example `menu.settings`. This file has the highest priority. To keep a string in English, add its key to `tools/keep-english.json` with a reason group.
 3. Follow [the glossary](docs/glossary.md).
 4. Rebuild and check:

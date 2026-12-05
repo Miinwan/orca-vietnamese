@@ -5,9 +5,9 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-da251d.svg)](LICENSE)
-[![Version 1.6.1](https://img.shields.io/badge/version-1.6.1-3a7bd5.svg)](CHANGELOG.md)
-[![Orca 1.4.272+](https://img.shields.io/badge/Orca-%E2%89%A51.4.272-1f1f1f.svg)](https://github.com/stablyai/orca)
-[![21,615 strings](https://img.shields.io/badge/translated-21%2C615%20strings-e6b800.svg)](#coverage)
+[![Version 1.7.0](https://img.shields.io/badge/version-1.7.0-3a7bd5.svg)](CHANGELOG.md)
+[![Orca 1.4.291+](https://img.shields.io/badge/Orca-%E2%89%A51.4.291-1f1f1f.svg)](https://github.com/stablyai/orca)
+[![22,730 strings](https://img.shields.io/badge/translated-22%2C730%20strings-e6b800.svg)](#coverage)
 
 **A Vietnamese language pack for [Orca](https://github.com/stablyai/orca), the app that runs several coding agents side by side.**
 
@@ -21,24 +21,24 @@ Tiếng Việt cho Orca puts the Orca interface into natural Vietnamese, in the 
 
 ## Coverage
 
-Built against the English catalog of Orca **1.4.272**, which has 24,700 strings.
+Built against the English catalog of Orca **1.4.291**, which has 26,135 strings.
 
 | Strings | Count | Share |
 | --- | ---: | ---: |
-| Translated | 21,615 | 87.51% |
-| Kept in English on purpose | 903 | 3.66% |
-| Protected by Orca | 2,182 | 8.83% |
+| Translated | 22,730 | 86.97% |
+| Kept in English on purpose | 931 | 3.56% |
+| Protected by Orca | 2,474 | 9.47% |
 | Missing | 0 | 0% |
 
 Strings kept in English are product names, glossary terms, URLs and examples, search keywords, commands and strings with nothing to translate. Each one has a reason in [`tools/keep-english.json`](tools/keep-english.json). Protected strings are trust prompts, security surfaces, destructive confirmations and native message boxes, which Orca does not let a language pack replace.
 
-Orca offers a language only when it covers at least 80% of the catalog its main process bundles, which holds the menus, native dialogs and the Bot templates. This pack covers 98% of it, and 95% of everything a pack may translate. Strings added in a later Orca release appear in English until the pack catches up.
+Orca offers a language only when it covers at least 80% of the catalog its main process bundles, which holds the menus, native dialogs and the Bot templates. This pack covers 98% of it, and 96% of everything a pack may translate. Strings added in a later Orca release appear in English until the pack catches up.
 
 ## Install
 
-Requires Orca 1.4.272 or newer.
+Requires Orca 1.4.291 or newer.
 
-1. Download `orca-vietnamese-1.6.1.zip` from the [latest release](https://github.com/Miinwan/orca-vietnamese/releases/latest) and unzip it, or clone the repository:
+1. Download `orca-vietnamese-1.7.0.zip` from the [latest release](https://github.com/Miinwan/orca-vietnamese/releases/latest) and unzip it, or clone the repository:
 
    ```sh
    git clone https://github.com/Miinwan/orca-vietnamese.git
@@ -56,7 +56,7 @@ Orca copies the plugin into its user data when you install it, so a new version 
 
 | Problem | What to do |
 | --- | --- |
-| **Tiếng Việt** is not in the Language list | Update Orca to 1.4.272 or newer. If an older version of the pack is installed, remove it and install this one. |
+| **Tiếng Việt** is not in the Language list | Update Orca to 1.4.291 or newer. If an older version of the pack is installed, remove it and install this one. |
 | The Language list shows **(unavailable)** after an Orca update | The new Orca has strings the installed pack does not cover yet, so it is under the 80% Orca needs. Install the latest version of the pack. |
 | Orca rejects the folder | Enter the full path to the folder that contains `orca-plugin.json`. |
 | Orca will not overwrite the plugin | Remove the old version under **Settings → Plugins**, then install again. |

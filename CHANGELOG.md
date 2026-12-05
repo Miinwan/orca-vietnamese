@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.7.0] - 2026-12-06
+
+### Added
+
+- Translations for 1,830 strings that Orca 1.4.291 added or changed, across the main process catalog, Bots, native chat, workspace cleanup, the resource manager, WSL hosts, settings and the status bar.
+
+### Changed
+
+- The pack now requires Orca 1.4.291 or newer.
+- Protected keys follow the protected copy list of Orca 1.4.291.
+- Coverage is 22,730 of 26,135 strings, with 931 kept in English on purpose, 2,474 protected by Orca and none missing. The main process catalog is 98% covered, and 96% of everything a pack may translate.
+- `tools/main-catalog-keys.mjs` reads the main process catalog from `app.asar`, where Orca 1.4.291 bundles it.
+
+### Fixed
+
+- DeepSeek Harness is shown by its product name instead of a literal translation.
+
 ## [1.6.1] - 2026-11-24
 
 ### Added
@@ -110,7 +127,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release of the language pack, built against Orca 1.4.230.
 
-[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.1...HEAD
+[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...HEAD
+[1.7.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.1...v1.7.0
 [1.6.1]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.5.1...v1.6.0
 [1.5.1]: https://github.com/Miinwan/orca-vietnamese/compare/v1.5.0...v1.5.1
