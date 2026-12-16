@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.0] - 2026-12-16
+
+### Added
+
+- Translations for 2,650 strings, nearly all added or changed in Orca 1.4.311, including native chat, project settings, Lark, Discord, Telegram and iMessage Bots, browser import, multi-repository source control, the account directory and moving WSL hosts.
+
+### Changed
+
+- The pack now requires Orca 1.4.311 or newer.
+- Protected keys follow the protected copy list and translatable plugin chrome of Orca 1.4.311.
+- Coverage is 24,717 of 28,568 strings, with 988 kept in English on purpose, 2,863 protected by Orca and none missing. Orca now measures coverage over everything a pack may translate, which is 96% covered.
+- `tools/main-catalog-keys.mjs` reads the English catalog from `out/main/chunks/en-*.json`, where Orca 1.4.311 ships it, and still reads the older layouts.
+
+### Fixed
+
+- Clearer wording for a Telegram polling conflict, retrying a diff, the workspace repository count and "Every 7 days" schedules.
+
 ## [1.7.0] - 2026-12-06
 
 ### Added
@@ -127,7 +144,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release of the language pack, built against Orca 1.4.230.
 
-[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...HEAD
+[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.8.0...HEAD
+[1.8.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.1...v1.7.0
 [1.6.1]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.5.1...v1.6.0
