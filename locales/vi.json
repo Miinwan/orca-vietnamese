@@ -2041,9 +2041,9 @@
         "undoAction": "Hoàn tác",
         "showAll": "Hiện tất cả ({{count}})",
         "everyDayAfterLine": "Mỗi ngày sau {{time}}",
-        "everySevenDaysAfterLine": "Mỗi 7 ngày sau {{time}}",
+        "everySevenDaysAfterLine": "Cứ 7 ngày một lần sau {{time}}",
         "everyDay": "Mỗi ngày",
-        "everySevenDays": "Mỗi 7 ngày",
+        "everySevenDays": "7 ngày một lần",
         "subtitle": "Dọn bộ nhớ khi có cuộc trò chuyện mới.",
         "schedule": "Lịch chạy",
         "usesComputerClock": "Dùng đồng hồ của máy tính.",
@@ -24584,7 +24584,7 @@
       "updateHost": "Cập nhật Orca trên {{host}} để đổi branch từ đây."
     },
     "multiRepo": {
-      "heading": "Kho mã của workspace ({{count}})",
+      "heading": "{{count}} kho mã trong workspace",
       "updateHost": "Cập nhật Orca trên {{host}} (và trên máy tính dùng để kết nối tới nó) để thấy mọi kho mã của Task Folder này ở đây",
       "statusReadFailed": "Không đọc được kho mã của Task Folder này. Commit và push bị tắt cho tới khi làm mới thành công.",
       "otherReposUnreadable": "Không đọc được các kho mã khác của Task Folder này: {{reason}}",
@@ -24628,7 +24628,7 @@
       "stagedCount_one": "{{count}} chỉ mới stage",
       "stagedCount": "{{count}} chỉ mới stage",
       "unavailableDiff": "Tệp hoặc checkout không khả dụng. Khôi phục nó hoặc làm mới danh sách kho mã.",
-      "retryDiff": "Tải lại diff"
+      "retryDiff": "Thử lại diff"
     },
     "projectSecrets": {
       "checkFailedTitle": "Không kiểm tra được bí mật bắt buộc trên máy này",
@@ -26835,8 +26835,7 @@
     "agents": "Agent",
     "openAsChat": "Mở dạng chat",
     "openAsTerminal": "Mở dạng terminal",
-    "openIn": "Mở trong",
-    "surfaceChat": "Cuộc trò chuyện"
+    "openIn": "Mở trong"
   },
   "automations": {
     "externalManagers": {
@@ -29405,7 +29404,7 @@
       "tidySettings": "Cài đặt dọn bộ nhớ",
       "needsSignIn": "Cần đăng nhập",
       "tidyEveryDayAfter": "Mỗi ngày sau {{time}}",
-      "tidyEveryWeekAfter": "Mỗi 7 ngày sau {{time}}"
+      "tidyEveryWeekAfter": "Cứ 7 ngày một lần sau {{time}}"
     },
     "toolApp": {
       "address": "Địa chỉ",
@@ -29681,7 +29680,7 @@
       },
       "tidyUpShort": {
         "day": "Mỗi ngày",
-        "sevenDays": "Mỗi 7 ngày"
+        "sevenDays": "7 ngày một lần"
       },
       "youAndOthers_one": "Bạn và {{count}} người khác",
       "youAndOthers_other": "Bạn và {{count}} người khác",
@@ -30308,7 +30307,7 @@
         "listensServer": "Lắng nghe khi {{host}} đang chạy.",
         "installedBy": "do {{owner}} cài",
         "disconnected": "Mất kết nối",
-        "conflict": "Xung đột nhận tin",
+        "conflict": "Xung đột polling",
         "tokenRejected": "Token bị từ chối",
         "privacyOn": "Chế độ riêng tư nhóm đang bật",
         "finishSetup": "Hoàn tất thiết lập",

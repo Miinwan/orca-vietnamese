@@ -144,6 +144,10 @@
    "group": "tech-term",
    "en": "(Chat)"
   },
+  "agentPicker.surfaceChat": {
+   "group": "tech-term",
+   "en": "Chat"
+  },
   "agentPicker.surfaceTerminal": {
    "group": "tech-term",
    "en": "Terminal"
