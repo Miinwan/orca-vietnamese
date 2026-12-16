@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url'
 import { isProtectedKey } from './protected-keys.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const enPath = path.join(root, 'sources', 'en-1.4.291.json')
+const enPath = path.join(root, 'sources', 'en-1.4.311.json')
 const missingPath = path.join(root, 'sources', path.basename(enPath).replace(/^en-/, 'missing-').replace(/\.json$/, '.txt'))
 const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
 const outPath = path.join(root, 'locales', 'vi.json')
@@ -133,7 +133,7 @@ const keepTerms = [
   /\brebase\b/i, /\borigin\b/i, /\bstag(?:e|ed|ing)\b/i,
   /\bcheckout\b/i
 ]
-// Orca 1.4.256 rejects control and bidi characters and text longer than 4x the English (at least 64)
+// Orca 1.4.256 to 1.4.311 reject control and bidi characters and text longer than 4x the English (at least 64)
 const forbidden = /[\x00-\x09\x0b-\x1f\x7f-\x9f\u2028\u2029\ufeff]|\p{Bidi_Control}/u
 const lengthLimit = english => Math.min(8192, Math.max(64, 4 * english.length))
 function lostTerm(source, target) {
