@@ -152,7 +152,7 @@
  "auto.components.settings.RemoteServerUpdateStatus.unpackedHelp": "Bản dựng phát triển phải được cập nhật từ checkout mã nguồn.",
  "auto.components.settings.BrowserTerminalLinkActionsSetting.plainClickDescription": "Chọn hành động khi nhấp chuột trái: hiện các thao tác, mở URL hoặc để terminal xử lý. Nhấp Cmd/Ctrl-click luôn mở trực tiếp.",
  "auto.components.settings.BrowserTerminalLinkActionsSetting.leaveToTerminalLabel": "Để terminal xử lý",
- "auto.components.settings.LinearAgentSkillGuide.setupSkillBody": "Cung cấp /orca-linear cho Agent lập trình để đọc, cập nhật, phân loại và đính kèm Pull Request hoặc Merge Request.",
+ "auto.components.settings.LinearAgentSkillGuide.setupSkillBody": "Agent dùng /orca-linear để phân loại issue, đăng cập nhật và liên kết Pull Request hoặc Merge Request.",
  "auto.components.settings.LinearAgentSkillGuide.noteSlashTitle": "Nhắc đến /orca-linear",
  "auto.components.settings.LinearAgentSkillGuide.noteSlashBody": "Trong cuộc trò chuyện, dùng /orca-linear (hoặc hỏi bằng ngôn ngữ thường) để Agent tải kỹ năng cho lượt này.",
  "auto.components.settings.TaskSourceLinearSetup.skillDescription": "Cung cấp /orca-linear cho Agent để đọc ticket, đăng cập nhật, chuyển trạng thái và đính kèm Pull Request hoặc Merge Request.",
@@ -166,7 +166,7 @@
  "auto.components.right.sidebar.SourceControl.bfe9011a0e": "Stage thư mục",
  "auto.components.right.sidebar.SourceControl.425f138269": "Hủy rebase",
  "auto.components.right.sidebar.SourceControl.04832d8047": "rebase",
- "auto.components.right.sidebar.SourceControl.48a003c1b1": "Thay đổi đã staged",
+ "auto.components.right.sidebar.SourceControl.48a003c1b1": "Đã stage",
  "auto.components.right.sidebar.SourceControl.24d2598eff": "Stage tất cả",
  "auto.components.right.sidebar.SourceControl.f62ce91ade": "origin",
  "auto.components.right.sidebar.SourceControl.f3a1b8c204": "upstream",
@@ -470,5 +470,13 @@
  "auto.components.feature.wall.FullDiskAccessSetupPrompt.0d6efe9cf4": "Nên bật trên macOS khi dự án hoặc worktree nằm trong thư mục được bảo vệ.",
  "bots.new.computer": "Máy",
  "auto.components.settings.SshPaneToolbar.hostCount_one": "{{count}} máy",
- "auto.components.settings.SshPaneToolbar.hostCount_other": "{{count}} máy"
+ "auto.components.settings.SshPaneToolbar.hostCount_other": "{{count}} máy",
+ "auto.components.status.bar.StatusBar.claudeResetKindFable_one": "lượt đặt lại Fable",
+ "bots.followUpsChangeDialog.queueTag": "Trước đây",
+ "components.native-chat.tool.row.scheduled": "Đã lên lịch",
+ "resourceManager.cleanup.orphanCount_one": "{{count}} terminal không có tab",
+ "resourceManager.cleanup.orphanCount_other": "{{count}} terminal không có tab",
+ "resourceManager.cleanup.orphanEmptySub": "Mọi terminal đều có tab",
+ "auto.components.status.bar.StatusBar.claudeResetKindSession_one": "lượt đặt lại 5 giờ",
+ "sidebar.cardDisplay.more": "Khác"
 }

@@ -20,6 +20,10 @@
    "group": "proper-name",
    "en": "agy CLI"
   },
+  "accounts.antigravity.chatBillingShort": {
+   "group": "proper-name",
+   "en": "GCP"
+  },
   "accounts.antigravity.enterprise": {
    "group": "proper-name",
    "en": "Gemini Enterprise"
@@ -139,6 +143,10 @@
   "agentPicker.chatTag": {
    "group": "tech-term",
    "en": "(Chat)"
+  },
+  "agentPicker.surfaceTerminal": {
+   "group": "tech-term",
+   "en": "Terminal"
   },
   "aiVault.antigravity2ToCli": {
    "group": "tech-term",
@@ -1015,6 +1023,10 @@
   "auto.components.settings.BrowserHomePageSetting.37a30c5bfd": {
    "group": "url-path-example",
    "en": "https://google.com"
+  },
+  "auto.components.settings.BrowserLinkPlacementSetting.tab": {
+   "group": "tech-term",
+   "en": "Tab"
   },
   "auto.components.settings.BrowserUseExamples.59722f31b4": {
    "group": "format-only",
@@ -2244,6 +2256,38 @@
    "group": "search-keyword",
    "en": "zellij"
   },
+  "auto.components.settings.terminal.history.search.bash": {
+   "group": "search-keyword",
+   "en": "bash"
+  },
+  "auto.components.settings.terminal.history.search.ctrlR": {
+   "group": "search-keyword",
+   "en": "Ctrl+R"
+  },
+  "auto.components.settings.terminal.history.search.fish": {
+   "group": "search-keyword",
+   "en": "fish"
+  },
+  "auto.components.settings.terminal.history.search.histfile": {
+   "group": "search-keyword",
+   "en": "HISTFILE"
+  },
+  "auto.components.settings.terminal.history.search.shell": {
+   "group": "search-keyword",
+   "en": "shell"
+  },
+  "auto.components.settings.terminal.history.search.workspace": {
+   "group": "search-keyword",
+   "en": "workspace"
+  },
+  "auto.components.settings.terminal.history.search.worktree": {
+   "group": "search-keyword",
+   "en": "worktree"
+  },
+  "auto.components.settings.terminal.history.search.zsh": {
+   "group": "search-keyword",
+   "en": "zsh"
+  },
   "auto.components.settings.terminal.search.11fd3fbcf2": {
    "group": "search-keyword",
    "en": "ansi"
@@ -2672,6 +2716,22 @@
    "group": "tech-term",
    "en": "CPU"
   },
+  "auto.components.status.bar.StatusBar.resetDaySuffix": {
+   "group": "format-only",
+   "en": "d"
+  },
+  "auto.components.status.bar.StatusBar.resetHourSuffix": {
+   "group": "format-only",
+   "en": "h"
+  },
+  "auto.components.status.bar.StatusBar.resetMinuteSuffix": {
+   "group": "format-only",
+   "en": "m"
+  },
+  "auto.components.status.bar.UsageRosterPanel.apiSpendTokens": {
+   "group": "format-only",
+   "en": "{{tokens}} tok"
+  },
   "auto.components.status.bar.WorkspaceSpaceCompactPanel.c361440dc0": {
    "group": "tech-term",
    "en": "Beta"
@@ -2699,6 +2759,14 @@
   "auto.components.status.bar.tooltip.zcode.mcp": {
    "group": "tech-term",
    "en": "MCP"
+  },
+  "auto.components.status.bar.usageChipTitle.apiKey": {
+   "group": "proper-name",
+   "en": "{{provider}} · API key"
+  },
+  "auto.components.status.bar.usageChipTitle.apiSpendTokens": {
+   "group": "format-only",
+   "en": "tok"
   },
   "auto.components.status.bar.usagePercentageLabel.bare": {
    "group": "format-only",
@@ -2928,6 +2996,10 @@
    "group": "proper-name",
    "en": "Jcode"
   },
+  "auto.lib.agent.catalog.minimax_code_label": {
+   "group": "proper-name",
+   "en": "MiniMax Code"
+  },
   "auto.lib.agent.catalog.opencode2_label": {
    "group": "proper-name",
    "en": "OpenCode 2"
@@ -3016,6 +3088,10 @@
    "group": "format-only",
    "en": " · "
   },
+  "bots.discord.account.title": {
+   "group": "proper-name",
+   "en": "Discord"
+  },
   "bots.github.account.title": {
    "group": "proper-name",
    "en": "GitHub"
@@ -3068,9 +3144,21 @@
    "group": "tech-term",
    "en": "PR #{{number}}"
   },
+  "bots.items.row.waitingOn.email": {
+   "group": "tech-term",
+   "en": "email"
+  },
+  "bots.items.row.waitingOn.webhook": {
+   "group": "tech-term",
+   "en": "webhook"
+  },
   "bots.items.view.place": {
    "group": "format-only",
    "en": "{{index}} / {{total}}"
+  },
+  "bots.lark.service.combined": {
+   "group": "proper-name",
+   "en": "Feishu / Lark"
   },
   "bots.linear.account.title": {
    "group": "proper-name",
@@ -3168,6 +3256,10 @@
    "group": "tech-term",
    "en": "{{count}} hook"
   },
+  "bots.webhooks.startsAutomation": {
+   "group": "format-only",
+   "en": "“{{automation}}” · {{results}}"
+  },
   "bots.webhooks.url": {
    "group": "tech-term",
    "en": "URL"
@@ -3180,6 +3272,10 @@
    "group": "format-only",
    "en": "{{side}} {{percent}}%, {{vertical}} {{verticalPercent}}%"
   },
+  "browser.cookieRefresh.rowSummary": {
+   "group": "format-only",
+   "en": "{{source}} · {{scope}} · {{when}}"
+  },
   "browser.history.enterKey": {
    "group": "code-command",
    "en": "Enter"
@@ -3187,6 +3283,10 @@
   "browser.history.escKey": {
    "group": "code-command",
    "en": "Esc"
+  },
+  "browser.import.sites.cookieCount_one": {
+   "group": "tech-term",
+   "en": "{{count}} cookie"
   },
   "browser.profileCookieClear.sshHostOption": {
    "group": "format-only",
@@ -3239,6 +3339,10 @@
   "components.native-chat.approval.answerFailed": {
    "group": "format-only",
    "en": "{{name}}: {{detail}}"
+  },
+  "components.native-chat.approval.escKey": {
+   "group": "code-command",
+   "en": "Esc"
   },
   "components.native-chat.automationRun.factsAt": {
    "group": "format-only",
@@ -3320,6 +3424,18 @@
    "group": "tech-term",
    "en": "Worktree"
   },
+  "components.native-chat.duration.hoursMinutesSeconds": {
+   "group": "format-only",
+   "en": "{{hours}}h {{minutes}}m {{seconds}}s"
+  },
+  "components.native-chat.duration.minutesSeconds": {
+   "group": "format-only",
+   "en": "{{minutes}}m {{seconds}}s"
+  },
+  "components.native-chat.duration.seconds": {
+   "group": "format-only",
+   "en": "{{seconds}}s"
+  },
   "components.native-chat.fork.accessibleName": {
    "group": "tech-term",
    "en": "Fork: {{name}}"
@@ -3336,6 +3452,18 @@
    "group": "url-path-example",
    "en": "http://localhost:…"
   },
+  "components.native-chat.memoryUpdated.summarySeparator": {
+   "group": "format-only",
+   "en": ", "
+  },
+  "components.native-chat.notes.imageIndex": {
+   "group": "format-only",
+   "en": "{{index}} / {{total}}"
+  },
+  "components.native-chat.notes.zoomToggleLabel": {
+   "group": "format-only",
+   "en": "{{current}} — {{action}}"
+  },
   "components.native-chat.providerFrame.byteCount_one": {
    "group": "tech-term",
    "en": "{{count}} byte"
@@ -3347,6 +3475,10 @@
   "components.native-chat.sideChat.argumentHint": {
    "group": "code-command",
    "en": "<question>"
+  },
+  "components.native-chat.subagents.summaryWithAlert": {
+   "group": "format-only",
+   "en": "{{verdict}} +{{alert}}"
   },
   "components.native-chat.tool.milliseconds": {
    "group": "format-only",
@@ -3367,6 +3499,10 @@
   "components.native-chat.workerDock.mixedCountSpoken": {
    "group": "format-only",
    "en": "{{workers}}, {{commands}}"
+  },
+  "components.native-chat.workerDock.unknownAgent": {
+   "group": "tech-term",
+   "en": "Agent"
   },
   "components.native-chat.workerDock.worker": {
    "group": "tech-term",
@@ -3404,6 +3540,10 @@
    "group": "proper-name",
    "en": "Orca Light"
   },
+  "components.orchestration.workerAutoClose.badge": {
+   "group": "tech-term",
+   "en": "Worker"
+  },
   "components.orchestrationCrew.openFailed": {
    "group": "format-only",
    "en": "{{name}}: {{detail}}"
@@ -3420,6 +3560,14 @@
    "group": "search-keyword",
    "en": "branch"
   },
+  "components.settings.nativeChat.composerMarkdownSearchMarkdown": {
+   "group": "search-keyword",
+   "en": "markdown"
+  },
+  "components.settings.nativeChat.continueInTerminalButtonSearchCli": {
+   "group": "search-keyword",
+   "en": "CLI"
+  },
   "components.settings.nativeChat.openedPullRequestsSearchPr": {
    "group": "tech-term",
    "en": "PR"
@@ -3431,6 +3579,14 @@
   "components.settings.terminal.search.ansi": {
    "group": "search-keyword",
    "en": "ansi"
+  },
+  "components.settings.terminal.search.echo": {
+   "group": "search-keyword",
+   "en": "echo"
+  },
+  "components.settings.terminal.search.ssh": {
+   "group": "search-keyword",
+   "en": "ssh"
   },
   "components.settings.voice.openAiCompatible.baseUrlPlaceholder": {
    "group": "url-path-example",
@@ -3455,6 +3611,18 @@
   "components.settings.workspaceCleanup.listSeparator": {
    "group": "format-only",
    "en": ", "
+  },
+  "components.settings.workspaceCleanup.reason.mergedNumber": {
+   "group": "format-only",
+   "en": "{{label}} · #{{number}}"
+  },
+  "components.settings.workspaceCleanup.rules.workspaceCountWithSize_one": {
+   "group": "tech-term",
+   "en": "1 workspace · {{size}}"
+  },
+  "components.settings.workspaceCleanup.rules.workspaceCount_one": {
+   "group": "tech-term",
+   "en": "1 workspace"
   },
   "components.tabGroup.splitPaneLanding.markdown": {
    "group": "tech-term",
@@ -3612,6 +3780,22 @@
    "group": "format-only",
    "en": "{{system}} ({{language}})"
   },
+  "menu.windowTitleFormat": {
+   "group": "format-only",
+   "en": "{{title}} — Orca"
+  },
+  "nativeChat.hiddenCharacters.listSeparator": {
+   "group": "format-only",
+   "en": ", "
+  },
+  "notifications.agentFallback": {
+   "group": "tech-term",
+   "en": "Agent"
+  },
+  "notifications.agentTaskComplete.fallbackBody": {
+   "group": "format-only",
+   "en": "{{agentLabel}} {{statusText}}."
+  },
   "notifications.workspaceFallback": {
    "group": "tech-term",
    "en": "workspace"
@@ -3631,6 +3815,10 @@
   "projectBoardCard.itemLabel": {
    "group": "format-only",
    "en": "{{number}} — {{title}}"
+  },
+  "pullRequestTab.title": {
+   "group": "tech-term",
+   "en": "Pull Request"
   },
   "resourceManager.owner.orca": {
    "group": "proper-name",
@@ -3768,6 +3956,10 @@
    "group": "search-keyword",
    "en": "GDPR"
   },
+  "settings.editor.remoteJsonSchemasKeywordSchema": {
+   "group": "search-keyword",
+   "en": "schema"
+  },
   "settings.editorEndOfLine.crlf": {
    "group": "code-command",
    "en": "CRLF"
@@ -3776,9 +3968,25 @@
    "group": "code-command",
    "en": "LF"
   },
+  "settings.editorKeybindings.vim": {
+   "group": "proper-name",
+   "en": "Vim"
+  },
+  "settings.experimental.bunAotRuntime.kw.aot": {
+   "group": "search-keyword",
+   "en": "aot"
+  },
+  "settings.experimental.bunAotRuntime.kw.bun": {
+   "group": "search-keyword",
+   "en": "bun"
+  },
   "settings.general.about.version": {
    "group": "proper-name",
    "en": "Orca {{version}}"
+  },
+  "settings.general.defaultWorktreeHost.keywordSsh": {
+   "group": "search-keyword",
+   "en": "ssh"
   },
   "settings.general.diffEncodingKeywordCharset": {
    "group": "search-keyword",
@@ -3832,6 +4040,10 @@
    "group": "search-keyword",
    "en": "diff"
   },
+  "settings.general.search.keywords.force_push": {
+   "group": "search-keyword",
+   "en": "force push"
+  },
   "settings.general.search.keywords.gsd": {
    "group": "proper-name",
    "en": "GSD"
@@ -3867,6 +4079,66 @@
   "settings.openInApp.preset.devinDesktop": {
    "group": "proper-name",
    "en": "Devin Desktop"
+  },
+  "settings.project.connectors.awsRegionPlaceholder": {
+   "group": "url-path-example",
+   "en": "us-east-1"
+  },
+  "settings.project.connectors.awsTitle": {
+   "group": "proper-name",
+   "en": "AWS Secrets Manager"
+  },
+  "settings.project.connectors.opAccountPlaceholder": {
+   "group": "url-path-example",
+   "en": "my.1password.com"
+  },
+  "settings.project.connectors.opTitle": {
+   "group": "proper-name",
+   "en": "1Password"
+  },
+  "settings.project.connectors.opVaultPlaceholder": {
+   "group": "url-path-example",
+   "en": "Engineering"
+  },
+  "settings.project.env.keyPlaceholder": {
+   "group": "url-path-example",
+   "en": "ENV_NAME"
+  },
+  "settings.project.members.badgeGit": {
+   "group": "tech-term",
+   "en": "Git"
+  },
+  "settings.project.members.defaultRemoteLabel": {
+   "group": "tech-term",
+   "en": "Remote"
+  },
+  "settings.project.members.defaultRemotePlaceholder": {
+   "group": "url-path-example",
+   "en": "origin"
+  },
+  "settings.project.secrets.addPlaceholder": {
+   "group": "url-path-example",
+   "en": "DATABASE_URL"
+  },
+  "settings.project.secrets.placeholderOnePassword": {
+   "group": "url-path-example",
+   "en": "op://vault/item/field"
+  },
+  "settings.project.secrets.placeholderOnePasswordVault": {
+   "group": "url-path-example",
+   "en": "op://{{vault}}/item/field"
+  },
+  "settings.project.secrets.providerAws": {
+   "group": "proper-name",
+   "en": "AWS Secrets Manager"
+  },
+  "settings.project.secrets.providerOnePassword": {
+   "group": "proper-name",
+   "en": "1Password"
+  },
+  "settings.project.secrets.yamlSourceBadge": {
+   "group": "url-path-example",
+   "en": "orca.yaml"
   },
   "settings.projects.checkouts": {
    "group": "tech-term",
@@ -3904,6 +4176,34 @@
    "group": "format-only",
    "en": "{{subject}}: {{states}}"
   },
+  "sidebar.cardDisplay.agents": {
+   "group": "tech-term",
+   "en": "Agents"
+  },
+  "sidebar.cardDisplay.branch": {
+   "group": "tech-term",
+   "en": "Branch"
+  },
+  "sidebar.cardDisplay.issues": {
+   "group": "tech-term",
+   "en": "Issues"
+  },
+  "sidebar.cardDisplay.pr": {
+   "group": "tech-term",
+   "en": "PR/MR"
+  },
+  "sidebar.cardDisplay.workspace": {
+   "group": "tech-term",
+   "en": "Workspace"
+  },
+  "sidebar.tabWindow.deletedBotFallback": {
+   "group": "tech-term",
+   "en": "Bot"
+  },
+  "sidebar.tabWindow.unavailableWorkspaceFallback": {
+   "group": "tech-term",
+   "en": "Workspace"
+  },
   "sidebar.worktreeCardsIntroNotice.elements.branch": {
    "group": "tech-term",
    "en": "Branch"
@@ -3911,6 +4211,22 @@
   "sidebar.worktreeCardsIntroNotice.elements.pr": {
    "group": "tech-term",
    "en": "PR / MR"
+  },
+  "sourceControl.multiRepo.batchCommit": {
+   "group": "tech-term",
+   "en": "Commit ({{count}})"
+  },
+  "sourceControl.multiRepo.batchPushPr": {
+   "group": "tech-term",
+   "en": "Push & PR ({{count}})"
+  },
+  "sourceControl.multiRepo.commit": {
+   "group": "tech-term",
+   "en": "Commit"
+  },
+  "sourceControl.multiRepo.pushPr": {
+   "group": "tech-term",
+   "en": "Push & PR"
   },
   "statusBar.attention.actionFor": {
    "group": "format-only",
@@ -3927,6 +4243,10 @@
   "tabHoverCard.terminal": {
    "group": "tech-term",
    "en": "Terminal"
+  },
+  "terminal.codexRestart.confirmWorkspaces_one": {
+   "group": "tech-term",
+   "en": "{{count}} workspace"
   },
   "updates.installBlock.processId": {
    "group": "tech-term",
@@ -3951,6 +4271,10 @@
   "workspace.links.terminal": {
    "group": "tech-term",
    "en": "Terminal"
+  },
+  "workspaceDeletion.branchRefusal.batchRow": {
+   "group": "format-only",
+   "en": "<branch/>: <reason/>"
   },
   "worktreeJumpPalette.filter.tabKey": {
    "group": "tech-term",

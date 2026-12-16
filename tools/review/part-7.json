@@ -14,7 +14,6 @@
   "auto.components.settings.AccountsPane.codexLoginLinkCopyFailed": "Không sao chép được liên kết.",
   "auto.components.settings.AccountsPane.credentialsNotSet": "Chưa đặt thông tin đăng nhập",
   "auto.components.settings.AccountsPane.e74831fb6b": "Đang dùng",
-  "auto.components.settings.AccountsPane.fcc4093fc1": "Dùng đăng nhập Codex {{value0}} hiện tại.",
   "auto.components.settings.AdvancedPane.6627e75c92": "Giải thích tương thích HTTP/1.1",
   "auto.components.settings.AgentRuntimeSetting.selectDistro": "Chọn distro",
   "auto.components.settings.AgentSkillSetupPanel.4c05b9d7cb": "Đang chuẩn bị terminal thiết lập.",
