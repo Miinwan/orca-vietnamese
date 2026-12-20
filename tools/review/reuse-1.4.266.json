@@ -109,7 +109,6 @@
  "auto.components.sidebar.workspaceBoardStatus.inReview": "Đang duyệt",
  "auto.components.sidebar.workspaceKanbanStatusLane.newWorkspaceInStatus": "Workspace mới trong {{status}}",
  "auto.components.status.bar.AccountSwitchList.accounts": "Tài khoản",
- "auto.components.status.bar.UsageRosterPanel.notChecked": "Chưa kiểm tra",
  "auto.components.task.project.source.combobox.hostCount": "{{value0}} máy chủ",
  "auto.hooks.useComposerState.dropPartiallyAttached": "Không đính kèm được {{failureCount}}/{{count}} mục.",
  "auto.hooks.useGlobalFileDrop.nativeDropTempCopyFailed": "Orca không sao chép được {{count}} tệp đã thả.",

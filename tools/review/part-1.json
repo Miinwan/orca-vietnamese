@@ -33,7 +33,6 @@
   "accounts.claude.usageSignInMessage": "Tài khoản Claude này cần đăng nhập lại. Mở Cài đặt > Tài khoản nhà cung cấp AI hoặc chọn Mặc định hệ thống.",
   "accounts.managedData.add": "Sao chép lệnh thêm tài khoản",
   "accounts.managedData.copied": "Đã sao chép",
-  "accounts.managedData.description": "Chạy lệnh này trong terminal trên máy Orca để thêm tài khoản. Lựa chọn chỉ áp dụng cho Agent khởi chạy trực tiếp trên máy đó. Kết nối SSH trực tiếp và WSL trên Windows dùng thông tin đăng nhập riêng.",
   "accounts.managedData.removeDescription": "Dừng các Agent đang dùng hồ sơ này trước. Xóa hồ sơ sẽ xóa thông tin đăng nhập và dữ liệu trò chuyện đã lưu. Tài khoản hệ thống không đổi.",
   "accounts.managedData.removeTitle": "Xóa tài khoản đã quản lý?",
   "accounts.wslAccountNotApplied.description": "Agent tại đó dùng tài khoản Claude và Codex mặc định của bản phân phối cho đến khi Orca trong WSL được cập nhật.",

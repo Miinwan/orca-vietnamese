@@ -932,6 +932,10 @@
    "group": "tech-term",
    "en": "Merge {{count}} PR"
   },
+  "auto.components.right.sidebar.index.vault": {
+   "group": "proper-name",
+   "en": "AI Vault"
+  },
   "auto.components.right.sidebar.pull.policy.notice.rebase": {
    "group": "tech-term",
    "en": "Rebase"
@@ -3480,6 +3484,10 @@
    "group": "code-command",
    "en": "<question>"
   },
+  "components.native-chat.slashCommandDescriptions.opencodeInit": {
+   "group": "checker-limit",
+   "en": "create/update AGENTS.md"
+  },
   "components.native-chat.subagents.summaryWithAlert": {
    "group": "format-only",
    "en": "{{verdict}} +{{alert}}"
@@ -3559,6 +3567,10 @@
   "components.settings.nativeChat.ciResultLinesSearchPr": {
    "group": "tech-term",
    "en": "PR"
+  },
+  "components.settings.nativeChat.claudeArtifactToolTitle": {
+   "group": "proper-name",
+   "en": "Claude Artifacts"
   },
   "components.settings.nativeChat.composerDetailsSearchBranch": {
    "group": "search-keyword",
@@ -3731,6 +3743,10 @@
   "editor.gitBlame.statusBarItem": {
    "group": "tech-term",
    "en": "Git Blame"
+  },
+  "emulator.clipboard.keywordAndroid": {
+   "group": "proper-name",
+   "en": "android"
   },
   "featureTips.botsTeammate.product": {
    "group": "proper-name",
@@ -3984,6 +4000,10 @@
    "group": "search-keyword",
    "en": "bun"
   },
+  "settings.experimental.slackQuestionCards.kw.slack": {
+   "group": "search-keyword",
+   "en": "slack"
+  },
   "settings.general.about.version": {
    "group": "proper-name",
    "en": "Orca {{version}}"
@@ -4083,6 +4103,14 @@
   "settings.openInApp.preset.devinDesktop": {
    "group": "proper-name",
    "en": "Devin Desktop"
+  },
+  "settings.pages.groups.workspace": {
+   "group": "tech-term",
+   "en": "Workspace"
+  },
+  "settings.pages.terminal": {
+   "group": "tech-term",
+   "en": "Terminal"
   },
   "settings.project.connectors.awsRegionPlaceholder": {
    "group": "url-path-example",
@@ -4247,6 +4275,10 @@
   "tabHoverCard.terminal": {
    "group": "tech-term",
    "en": "Terminal"
+  },
+  "terminal.close.chat": {
+   "group": "tech-term",
+   "en": "Chat"
   },
   "terminal.codexRestart.confirmWorkspaces_one": {
    "group": "tech-term",

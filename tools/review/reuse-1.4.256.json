@@ -138,7 +138,6 @@
  "components.native-chat.receipt.thisComputer": "máy tính này",
  "components.native-chat.turnDiff.hide": "Ẩn",
  "components.native-chat.turnDiff.showMoreFiles": "Hiện thêm {{count}}",
- "components.native-chat.usage.retry": "Thử lại",
  "components.onboarding.agentSurface.chat.label": "Giao diện chat",
  "components.onboarding.theme.looks.activeNow": "vừa xong",
  "components.onboarding.theme.looks.browsePlugins": "Duyệt tiện ích",
