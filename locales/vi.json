@@ -1130,19 +1130,19 @@
         "codexToggleDescription": "Token và chi phí của workspace hiện tại.",
         "geminiToggleDescription": "Token và chi phí của workspace hiện tại.",
         "opencodeGoToggleDescription": "Token và chi phí của workspace hiện tại.",
-        "kimiToggleDescription": "Mức dùng gói của workspace hiện tại.",
-        "minimaxToggleDescription": "Mức dùng gói của workspace hiện tại.",
+        "kimiToggleDescription": "Mức sử dụng gói của workspace hiện tại.",
+        "minimaxToggleDescription": "Mức sử dụng gói của workspace hiện tại.",
         "sshToggleDescription": "Trạng thái kết nối của máy SSH và máy Orca từ xa.",
         "resourceUsageToggleDescription": "Mở Quản lý tài nguyên để xem CPU, bộ nhớ, phiên, điều khiển daemon và quét đĩa.",
         "portsToggleDescription": "Xem cổng workspace và tiến trình lắng nghe bên ngoài.",
         "grokToggleDescription": "Tín dụng tuần đã dùng qua tài khoản Grok CLI.",
-        "cursorToggleDescription": "Mức dùng gói từ đăng nhập cursor-agent hoặc Cursor IDE.",
+        "cursorToggleDescription": "Mức sử dụng gói từ đăng nhập cursor-agent hoặc Cursor IDE.",
         "zcodeToggleDescription": "Hạn mức Coding Plan đã dùng.",
         "museToggleDescription": "Hạn mức gói từ Muse CLI.",
         "gitBlameDescription": "Hiện người sửa dòng có con trỏ gần nhất trên thanh trạng thái.",
         "gitBlameKeywordAuthor": "tác giả",
         "gitBlameToggleDescription": "Xem ai sửa dòng hiện tại lần cuối và khi nào. Nhấp để mở commit.",
-        "antigravityToggleDescription": "Mức dùng gói của workspace hiện tại.",
+        "antigravityToggleDescription": "Mức sử dụng gói của workspace hiện tại.",
         "deepseekToggleDescription": "Số dư API trả trước.",
         "copilotToggleDescription": "Tín dụng AI còn lại của tài khoản Copilot CLI."
       },
@@ -1281,7 +1281,7 @@
         "rowTitle": "Workspace SSH",
         "rowDescription": "Định tuyến lưu lượng qua máy SSH hoặc thiết bị này.",
         "deviceAgentControlPausedNote": "Đã tạm dừng quyền điều khiển trình duyệt của Agent SSH khi dùng thiết bị này.",
-        "agentControlPausedBadge": "Đã dừng điều khiển Agent",
+        "agentControlPausedBadge": "Đã tạm dừng Agent điều khiển",
         "useHost": "Dùng máy chủ SSH"
       },
       "remoteBrowsing": {
@@ -2207,7 +2207,7 @@
       "keywordSkills": "kỹ năng",
       "keywordShare": "chia sẻ",
       "botsOff": "Bật bot để xem các liên kết bot đã đăng.",
-      "openBots": "Mở Bots"
+      "openBots": "Mở Bot"
     },
     "breadcrumb": {
       "back": "Quay lại {{label}}",
@@ -2405,7 +2405,7 @@
       "description": "Màn hình luôn sáng khi Orca giữ máy tính thức. Khi tắt, màn hình có thể tắt và khóa.",
       "descriptionRequired": "Máy tính này có thể ngủ khi màn hình tắt, nên Orca giữ màn hình sáng mỗi khi giữ máy thức.",
       "menuDescription": "Không cho màn hình tắt",
-      "menuRequired": "Máy tính này cần bật để giữ thức",
+      "menuRequired": "Cần bật để máy tính này không ngủ",
       "keywordScreen": "màn hình",
       "keywordLock": "khóa"
     },
@@ -2422,7 +2422,7 @@
       "browse": "Duyệt cài đặt",
       "skip": "Chuyển tới nội dung cài đặt",
       "accounts": {
-        "description": "Chuyển tài khoản AI và theo dõi mức dùng của nhà cung cấp."
+        "description": "Chuyển tài khoản AI và theo dõi mức sử dụng của nhà cung cấp."
       }
     },
     "mcpServers": {
@@ -2986,7 +2986,7 @@
       "notifications": "Thông báo",
       "keyboardShortcuts": "Phím tắt",
       "privacySecurity": "Quyền riêng tư và bảo mật",
-      "usageAccounts": "Mức dùng và tài khoản"
+      "usageAccounts": "Mức sử dụng và tài khoản"
     },
     "openIn": {
       "labelRequired": "Nhập nhãn menu để lưu ứng dụng này.",
@@ -4191,9 +4191,9 @@
           "antigravityNoQuotaReportedExit": "Không có mức sử dụng Antigravity. Antigravity CLI không báo hạn mức (mã thoát {{code}}).",
           "antigravitySignedOut": "Không có mức sử dụng Antigravity. Đăng nhập bằng `agy` để báo hạn mức của tài khoản này.",
           "antigravityRefreshCancelled": "Đã hủy làm mới mức sử dụng Antigravity.",
-          "antigravityCliTooOld": "Mức dùng Antigravity cần agy {{minVersion}} trở lên (đang có {{detectedVersion}}). Cập nhật agy CLI để hiện hạn mức trên thanh trạng thái.",
-          "antigravityCliVersionUnreadable": "Không có mức dùng Antigravity vì không đọc được phiên bản agy CLI. Cập nhật agy lên {{minVersion}} trở lên.",
-          "antigravityUnifiedSessionCliTooOld": "Mức dùng Antigravity cần agy {{minVersion}} trở lên cho phiên hợp nhất đang dùng (đang có {{detectedVersion}}). Chạy `agy update` để hiện đúng hạn mức.",
+          "antigravityCliTooOld": "Mức sử dụng Antigravity cần agy {{minVersion}} trở lên (đang có {{detectedVersion}}). Cập nhật agy CLI để hiện hạn mức trên thanh trạng thái.",
+          "antigravityCliVersionUnreadable": "Không có mức sử dụng Antigravity vì không đọc được phiên bản agy CLI. Cập nhật agy lên {{minVersion}} trở lên.",
+          "antigravityUnifiedSessionCliTooOld": "Mức sử dụng Antigravity cần agy {{minVersion}} trở lên cho phiên hợp nhất đang dùng (đang có {{detectedVersion}}). Chạy `agy update` để hiện đúng hạn mức.",
           "zcodeAccountChanged": "Tài khoản ZCode Coding Plan đã đổi trong lúc làm mới"
         }
       },
@@ -9585,7 +9585,7 @@
           "f38b9cc4bd": "Thay thế",
           "590a3130f9": "Lưu",
           "9dd50d3f75": "Nâng cao",
-          "174fb408f9": "Chỉ đổi khi MiniMax báo mức dùng sai workspace hoặc mô hình.",
+          "174fb408f9": "Chỉ đổi khi MiniMax báo mức sử dụng sai workspace hoặc mô hình.",
           "bf160bb6c0": "Ghi đè ID nhóm",
           "b1e2743313": "Tùy chọn. Để trống để sử dụng minimax_group_id_v2 từ cookie.",
           "0747d6391a": "Dùng ID nhóm từ cookie",
@@ -9642,7 +9642,7 @@
               "description": "Ghi đè tùy chọn. Orca kiểm tra khóa do /connect lưu trước, rồi đến OPENCODE_API_KEY.",
               "label": "Khóa API OpenCode Go",
               "placeholder": "Để trống để dùng khóa đã lưu khi chạy /connect hoặc OPENCODE_API_KEY",
-              "help": "Hiện mức dùng OpenCode Go trên thanh trạng thái. Chỉ tài khoản OpenCode Black cũ mới cần cookie phiên.",
+              "help": "Hiện mức sử dụng OpenCode Go trên thanh trạng thái. Chỉ tài khoản OpenCode Black cũ mới cần cookie phiên.",
               "checking": "Đang kiểm tra…",
               "unavailable": "Không có trạng thái",
               "9447604f08": "Khóa API OpenCode Go"
@@ -10024,7 +10024,7 @@
             "idleMinutesDescription": "Thời gian chờ sau khi Agent nền xong việc.",
             "idleMinutesLabel": "Ngủ sau",
             "idleMinutesSuffix": "phút",
-            "title": "Cho Agent đang chờ ngủ",
+            "title": "Cho Agent đang chờ vào chế độ ngủ",
             "toggleLabel": "Bật/tắt Agent ngủ"
           },
           "ca2219fe5e": "Hiện thú cưng ở góc dưới bên phải. Dùng menu thú cưng trên thanh trạng thái để đổi, tải ảnh lên hoặc ẩn.",
@@ -11542,7 +11542,7 @@
             "5d8f1a3b7c": "Trung Quốc",
             "7e2a4b8c1d": "nước ngoài",
             "cursor": {
-              "description": "Kiểm tra mức dùng gói bằng tài khoản Cursor trên máy (cursor-agent login).",
+              "description": "Kiểm tra mức sử dụng gói bằng tài khoản Cursor trên máy (cursor-agent login).",
               "kw": {
                 "usage": "sử dụng",
                 "spend": "chi tiêu",
@@ -11771,7 +11771,7 @@
             },
             "e7d1b0f3a5": "Hiện tín dụng Grok dùng trong tuần qua Grok CLI OAuth.",
             "usagePercentageDisplayTitle": "Phần trăm sử dụng",
-            "usagePercentageDisplayDescription": "Hiện mức dùng theo phần trăm đã dùng hoặc còn lại.",
+            "usagePercentageDisplayDescription": "Hiện mức sử dụng theo phần trăm đã dùng hoặc còn lại.",
             "zcodeUsageDescription": "Hiện mức sử dụng gói ZCode Coding Plan trên thanh trạng thái.",
             "zcode": "ZCode",
             "tray": {
@@ -11793,7 +11793,7 @@
             "museUsageDescription": "Hiện hạn mức gói Muse trên thanh trạng thái.",
             "statusBarUsageFormat": {
               "title": "Định dạng mức sử dụng",
-              "description": "Dùng chỗ trống để định dạng mức dùng của từng nhà cung cấp trên thanh trạng thái.",
+              "description": "Dùng chỗ trống để định dạng mức sử dụng của từng nhà cung cấp trên thanh trạng thái.",
               "format": "định dạng",
               "template": "mẫu",
               "placeholder": "chỗ trống"
@@ -12069,7 +12069,7 @@
               "description": "Dừng terminal Agent nền đang chờ. Phiên được hỗ trợ tiếp tục khi mở lại. Agent mở thủ công có thể dùng mặc định hiện tại.",
               "minutes": "phút",
               "sleep": "ngủ",
-              "title": "Cho Agent đang chờ ngủ"
+              "title": "Cho Agent đang chờ vào chế độ ngủ"
             },
             "newWorktreeCardStyle": {
               "card": "thẻ",
@@ -13087,7 +13087,7 @@
               "shortcutKeyword": "bàn phím",
               "keepLoadedTitle": "Giữ mô hình đã nạp",
               "gpuKeyword": "card đồ họa",
-              "cleanupDescription": "Cho Agent sửa dấu câu, số và từ sửa khi nói trước khi chèn.",
+              "cleanupDescription": "Cho Agent sửa dấu câu, số và lời tự đính chính khi nói trước khi chèn.",
               "cleanupKeyword": "từ sửa"
             }
           }
@@ -14125,7 +14125,7 @@
             "desktop": "Trình soạn thảo IDE con trỏ"
           },
           "title": "Con trỏ",
-          "subtitle": "Orca đọc mức dùng gói từ tài khoản Cursor trên máy mà không thay đổi nó.",
+          "subtitle": "Orca đọc mức sử dụng gói từ tài khoản Cursor trên máy mà không thay đổi nó.",
           "dashboardLink": "Bảng tổng quan Cursor",
           "loading": "Đang tải…",
           "signedIn": "Đã đăng nhập",
@@ -14322,7 +14322,7 @@
         },
         "ZcodeCliSetupSection": {
           "title": "Dùng GLM với ZCode",
-          "description": "Đăng nhập ZCode để dùng GLM. Khóa hạn mức chỉ theo dõi mức dùng.",
+          "description": "Đăng nhập ZCode để dùng GLM. Khóa hạn mức chỉ theo dõi mức sử dụng.",
           "help": "Đăng nhập qua trình duyệt hoặc ô nhập khóa API ẩn của ZCode. Chạy /model trong ZCode để chọn mô hình GLM.",
           "zai": "Đăng nhập trình duyệt Z.AI",
           "bigmodel": "Đăng nhập trình duyệt BigModel",
@@ -14344,7 +14344,7 @@
           "keySaved": "Đã lưu khóa API GLM Coding Plan.",
           "keySaveFailed": "Không cập nhật được thông tin đăng nhập GLM Coding Plan.",
           "title": "Gói GLM Coding",
-          "subtitle": "Hiện mức dùng GLM Coding Plan trên thanh trạng thái bằng khóa API Z.AI hoặc Zhipu. Không cần ZCode CLI.",
+          "subtitle": "Hiện mức sử dụng GLM Coding Plan trên thanh trạng thái bằng khóa API Z.AI hoặc Zhipu. Không cần ZCode CLI.",
           "consoleLink": "Lấy khóa API",
           "keyStored": "Khóa API đã lưu · {{value0}}",
           "keyStoredHelp": "Lưu trên máy và chỉ gửi đến trang đã chọn để cập nhật mức sử dụng. Khóa này được ưu tiên hơn đăng nhập ZCode CLI.",
@@ -15076,7 +15076,7 @@
           },
           "FileExplorerToolbar": {
             "d238264654": "Hiện tệp bị Git bỏ qua",
-            "compactFolders": "Thu gọn thư mục",
+            "compactFolders": "Gộp thư mục lồng nhau",
             "78f133232c": "Hiện tệp ẩn",
             "31b4c3195d": "Thao tác tệp khác",
             "d95e30fe28": "Làm mới danh sách tệp",
@@ -21268,7 +21268,7 @@
         "uploadMissing": "Không tìm thấy {{name}}",
         "uploadUnreadable": "Không đọc được {{name}}",
         "uploadOldHost": "{{host}} không nhận được tệp. Hãy cập nhật Orca trên máy đó.",
-        "uploadMoreNotAttached": "Còn {{count}} tệp chưa được đính kèm",
+        "uploadMoreNotAttached": "{{count}} tệp khác không được đính kèm",
         "uploadingLabel": "Đang tải lên",
         "waitingForUpload": "Đang chờ tải lên xong…",
         "pasteSaving": "Đang lưu văn bản đã dán…",
@@ -22350,12 +22350,12 @@
         "recover": "Kiểm tra việc tạo"
       },
       "usage": {
-        "description": "Hiện tài khoản và mức dùng của chat này",
-        "loading": "Đang tải mức dùng {{provider}}…",
-        "failed": "Không tải được mức dùng {{provider}}.",
+        "description": "Hiện tài khoản và mức sử dụng của chat này",
+        "loading": "Đang tải mức sử dụng {{provider}}…",
+        "failed": "Không tải được mức sử dụng {{provider}}.",
         "codexVersion": "Phiên bản Codex này không báo mức sử dụng. Cập nhật Codex.",
         "apiKeyAuth": "Không xem được mức sử dụng Codex khi dùng khóa API. Đăng nhập Codex bằng tài khoản ChatGPT để xem.",
-        "title": "Mức dùng {{provider}}",
+        "title": "Mức sử dụng {{provider}}",
         "account": "Tài khoản chat này đang dùng",
         "retry": "Thử lại",
         "resetFailed": "Không đặt lại được hạn mức Codex. Thử lại.",
@@ -23307,7 +23307,7 @@
         "idleCompactionSearchCache": "bộ nhớ đệm",
         "idleCompactionSearchUsage": "sử dụng",
         "idleCompactionToggleLabel": "Bật/tắt nén chat Claude đang rảnh",
-        "claudeArtifactToolCopy": "Cho Claude đăng lên claude.ai. Thêm ngữ cảnh và mức dùng vào mọi yêu cầu, từ lần khởi động Agent tiếp theo.",
+        "claudeArtifactToolCopy": "Cho Claude đăng lên claude.ai. Thêm ngữ cảnh và mức sử dụng vào mọi yêu cầu, từ lần khởi động Agent tiếp theo.",
         "claudeArtifactToolSearchArtifacts": "artifact",
         "claudeArtifactToolSearchPublish": "đăng",
         "claudeArtifactToolSearchTokens": "token",
@@ -23337,7 +23337,7 @@
         "composerMarkdownSearchRichText": "văn bản định dạng",
         "backgroundCompactionToggleLabel": "Bật/tắt thu gọn nền",
         "backgroundCompactionTitle": "Thu gọn nền",
-        "backgroundCompactionCopy": "Chuẩn bị bản tóm tắt ngữ cảnh khi Agent làm việc trong Codex, Claude, Pi và OpenCode 2.3.1+. Bản tóm tắt tính trước vẫn tính vào mức dùng kể cả khi chat kết thúc trước lúc thu gọn.",
+        "backgroundCompactionCopy": "Chuẩn bị bản tóm tắt ngữ cảnh khi Agent làm việc trong Codex, Claude, Pi và OpenCode 2.3.1+. Bản tóm tắt tính trước vẫn tính vào mức sử dụng kể cả khi chat kết thúc trước lúc thu gọn.",
         "backgroundCompactionSearchCompact": "nén",
         "backgroundCompactionSearchBackground": "nền",
         "backgroundCompactionSearchContext": "ngữ cảnh"
@@ -23512,7 +23512,7 @@
           "noAgent": "Không có Agent nào chạy được chỉnh sửa bằng AI. Chọn một Agent bên dưới.",
           "title": "Dọn dẹp",
           "label": "Chỉnh sửa bằng AI",
-          "description": "Gửi văn bản, không bao giờ gửi âm thanh, cho {{agent}} để sửa dấu câu, số và từ sửa khi nói.",
+          "description": "Gửi văn bản, không bao giờ gửi âm thanh, cho {{agent}} để sửa dấu câu, số và lời tự đính chính khi nói.",
           "anAgent": "một AI Agent",
           "agent": "Agent và mô hình",
           "agentDescription": "Chạy trên máy này. Mô hình nhỏ, nhanh giúp chờ ít hơn.",
@@ -25544,8 +25544,8 @@
         "restartNowOther": "Khởi động lại {{count}}"
       },
       "oauthUsage": {
-        "title": "Kiểm tra mức dùng Claude",
-        "description": "Dùng đăng nhập Claude Code để kiểm tra mức dùng, tín dụng và tài khoản không hoạt động. Tắt để chỉ dùng số liệu từ terminal.",
+        "title": "Kiểm tra mức sử dụng Claude",
+        "description": "Dùng đăng nhập Claude Code để kiểm tra mức sử dụng, tín dụng và tài khoản không hoạt động. Tắt để chỉ dùng số liệu từ terminal.",
         "about": "Về kiểm tra mức sử dụng Claude"
       },
       "organizationSuffix": "Tổ chức ···{{suffix}}",
@@ -25614,7 +25614,7 @@
       "pause": "Tạm dừng tự chuyển sang tài khoản này",
       "resume": "Cho phép tự chuyển sang tài khoản này",
       "badge": "Đã tạm dừng",
-      "badgeTooltip": "Đã tạm dừng tự chuyển tài khoản"
+      "badgeTooltip": "Tạm loại khỏi tự chuyển tài khoản"
     },
     "rowMenu": {
       "moreActions": "Thao tác khác",
