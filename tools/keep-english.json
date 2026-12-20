@@ -236,6 +236,10 @@
    "group": "format-only",
    "en": ":L{{value0}}"
   },
+  "auto.components.TaskPage.0aa8525950": {
+   "group": "tech-term",
+   "en": "Model"
+  },
   "auto.components.TaskPage.11a828abf8": {
    "group": "proper-name",
    "en": "GitLab"
@@ -319,6 +323,14 @@
   "auto.components.automations.AutomationDetail.2df8970cd5": {
    "group": "tech-term",
    "en": "Agent"
+  },
+  "auto.components.automations.AutomationDetail.createdByPluginTitle": {
+   "group": "tech-term",
+   "en": "Plugin {{plugin}}"
+  },
+  "auto.components.automations.AutomationEditorDialog.058c23cb3f": {
+   "group": "tech-term",
+   "en": "Prompt"
   },
   "auto.components.automations.AutomationEditorDialog.57b722cbba": {
    "group": "tech-term",
@@ -864,6 +876,10 @@
    "group": "tech-term",
    "en": "Agent"
   },
+  "auto.components.right.sidebar.AiVaultSessionDetails.prompt": {
+   "group": "tech-term",
+   "en": "Prompt"
+  },
   "auto.components.right.sidebar.AiVaultSessionDetails.worktree": {
    "group": "tech-term",
    "en": "Worktree"
@@ -871,6 +887,10 @@
   "auto.components.right.sidebar.AiVaultSessionRow.agentRole": {
    "group": "tech-term",
    "en": "Agent"
+  },
+  "auto.components.right.sidebar.AiVaultSessionRow.subagentCountSingular": {
+   "group": "tech-term",
+   "en": "1 subagent"
   },
   "auto.components.right.sidebar.BulkActionBar.stageCount": {
    "group": "tech-term",
@@ -911,6 +931,10 @@
   "auto.components.right.sidebar.SourceControlTextGenerationDialogForm.9c14186dd2": {
    "group": "tech-term",
    "en": "Agent"
+  },
+  "auto.components.right.sidebar.checks.panel.content.2ba0a32bdd": {
+   "group": "tech-term",
+   "en": "bot"
   },
   "auto.components.right.sidebar.checks.panel.content.2dd5ddabc4": {
    "group": "tech-term",
@@ -1076,6 +1100,18 @@
    "group": "proper-name",
    "en": "GitHub Copilot"
   },
+  "auto.components.settings.CursorAccountsSection.source.desktop": {
+   "group": "proper-name",
+   "en": "Cursor IDE"
+  },
+  "auto.components.settings.CursorAccountsSection.title": {
+   "group": "proper-name",
+   "en": "Cursor"
+  },
+  "auto.components.settings.DeepSeekAccountsSection.keyTitle": {
+   "group": "tech-term",
+   "en": "API key"
+  },
   "auto.components.settings.DeepSeekAccountsSection.title": {
    "group": "proper-name",
    "en": "DeepSeek API"
@@ -1155,6 +1191,10 @@
   "auto.components.settings.OpenAiTranscriptionKeyDialog.c3380e4ca5": {
    "group": "url-path-example",
    "en": "sk-..."
+  },
+  "auto.components.settings.OpenAiTranscriptionKeyDialog.c3dfb3840e": {
+   "group": "tech-term",
+   "en": "API key"
   },
   "auto.components.settings.ProjectWindowsRuntimeSetting.windows": {
    "group": "proper-name",
@@ -1240,6 +1280,10 @@
    "group": "tech-term",
    "en": "commit"
   },
+  "auto.components.settings.SourceControlAiActionRecipeDefaults.eb7e8f3b39": {
+   "group": "tech-term",
+   "en": "model"
+  },
   "auto.components.settings.SshTargetForm.11bcb4507a": {
    "group": "url-path-example",
    "en": "bastion.example.com"
@@ -1324,6 +1368,10 @@
    "group": "format-only",
    "en": "{{value0}} MB"
   },
+  "auto.components.settings.ZcodePlanAccountsSection.keyTitle": {
+   "group": "tech-term",
+   "en": "API key"
+  },
   "auto.components.settings.ZcodePlanAccountsSection.site.bigmodel": {
    "group": "proper-name",
    "en": "Zhipu · BigModel (open.bigmodel.cn)"
@@ -1344,6 +1392,10 @@
    "group": "search-keyword",
    "en": "linux"
   },
+  "auto.components.settings.accounts.search.61f7d1fcbe": {
+   "group": "tech-term",
+   "en": "cookie"
+  },
   "auto.components.settings.accounts.search.8630464352": {
    "group": "search-keyword",
    "en": "cli"
@@ -1359,6 +1411,10 @@
   "auto.components.settings.accounts.search.b0a4e8c6d9": {
    "group": "search-keyword",
    "en": "oauth"
+  },
+  "auto.components.settings.accounts.search.b2c4e7f1a8": {
+   "group": "tech-term",
+   "en": "endpoint"
   },
   "auto.components.settings.accounts.search.be8b621bdc": {
    "group": "search-keyword",
@@ -1468,6 +1524,10 @@
    "group": "search-keyword",
    "en": "daemon"
   },
+  "auto.components.settings.agents.search.runtime": {
+   "group": "tech-term",
+   "en": "runtime"
+  },
   "auto.components.settings.agents.search.yolo": {
    "group": "search-keyword",
    "en": "yolo"
@@ -1539,6 +1599,10 @@
   "auto.components.settings.appearance.search.d77537b580": {
    "group": "search-keyword",
    "en": "opencode-go"
+  },
+  "auto.components.settings.appearance.search.d9e7cef86f": {
+   "group": "tech-term",
+   "en": "cookie"
   },
   "auto.components.settings.appearance.search.dc02c8759d": {
    "group": "search-keyword",
@@ -1656,9 +1720,17 @@
    "group": "search-keyword",
    "en": "terminal"
   },
+  "auto.components.settings.browser.use.search.a2d489263e": {
+   "group": "tech-term",
+   "en": "skill"
+  },
   "auto.components.settings.claudeSubagentNavigation.search.mod": {
    "group": "search-keyword",
    "en": "mod"
+  },
+  "auto.components.settings.claudeSubagentNavigation.search.plugin": {
+   "group": "tech-term",
+   "en": "plugin"
   },
   "auto.components.settings.cli.source.control.integration.cards.2a6b359e75": {
    "group": "proper-name",
@@ -1692,6 +1764,10 @@
    "group": "search-keyword",
    "en": "cli"
   },
+  "auto.components.settings.commit.message.ai.search.8e0bcc5d99": {
+   "group": "tech-term",
+   "en": "model"
+  },
   "auto.components.settings.commit.message.ai.search.b261c88609": {
    "group": "search-keyword",
    "en": "pr"
@@ -1699,6 +1775,10 @@
   "auto.components.settings.commit.message.ai.search.c33cb1b982": {
    "group": "search-keyword",
    "en": "ai"
+  },
+  "auto.components.settings.computer.use.search.6e88da3508": {
+   "group": "tech-term",
+   "en": "skill"
   },
   "auto.components.settings.developer.permissions.search.0c13b249e3": {
    "group": "search-keyword",
@@ -1756,6 +1836,10 @@
    "group": "search-keyword",
    "en": "terminal"
   },
+  "auto.components.settings.experimental.search.agentDashboard.dashboard": {
+   "group": "tech-term",
+   "en": "dashboard"
+  },
   "auto.components.settings.experimental.search.agentDashboard.kanban": {
    "group": "search-keyword",
    "en": "kanban"
@@ -1804,6 +1888,10 @@
    "group": "search-keyword",
    "en": "localhost"
   },
+  "auto.components.settings.general.search.3b5733573e": {
+   "group": "tech-term",
+   "en": "diff"
+  },
   "auto.components.settings.general.search.585beac3f8": {
    "group": "search-keyword",
    "en": "ttl"
@@ -1832,6 +1920,10 @@
    "group": "search-keyword",
    "en": "https_proxy"
   },
+  "auto.components.settings.general.search.bda108e66c": {
+   "group": "tech-term",
+   "en": "skill"
+  },
   "auto.components.settings.general.search.d05f629d2c": {
    "group": "search-keyword",
    "en": "markdown"
@@ -1855,6 +1947,10 @@
   "auto.components.settings.general.search.omp": {
    "group": "search-keyword",
    "en": "OMP"
+  },
+  "auto.components.settings.general.search.runtime": {
+   "group": "tech-term",
+   "en": "runtime"
   },
   "auto.components.settings.general.search.terminal": {
    "group": "search-keyword",
@@ -1964,6 +2060,10 @@
    "group": "search-keyword",
    "en": "azure repos"
   },
+  "auto.components.settings.linear.agent.skill.search.skill": {
+   "group": "tech-term",
+   "en": "skill"
+  },
   "auto.components.settings.linear.agent.skill.search.title": {
    "group": "search-keyword",
    "en": "Linear"
@@ -1987,6 +2087,10 @@
   "auto.components.settings.mobile.emulator.search.7c5a8a2bee": {
    "group": "search-keyword",
    "en": "xcode"
+  },
+  "auto.components.settings.mobile.emulator.search.8ef0f08d36": {
+   "group": "tech-term",
+   "en": "runtime"
   },
   "auto.components.settings.mobile.emulator.search.bec7231663": {
    "group": "search-keyword",
@@ -2152,6 +2256,10 @@
    "group": "search-keyword",
    "en": "worktree"
   },
+  "auto.components.settings.repository.search.fa3131f223": {
+   "group": "tech-term",
+   "en": "model"
+  },
   "auto.components.settings.repository.search.fff8834983": {
    "group": "search-keyword",
    "en": "prompt"
@@ -2163,6 +2271,10 @@
   "auto.components.settings.repository.search.origin": {
    "group": "search-keyword",
    "en": "origin"
+  },
+  "auto.components.settings.repository.search.runtime": {
+   "group": "tech-term",
+   "en": "runtime"
   },
   "auto.components.settings.repository.search.token": {
    "group": "search-keyword",
@@ -2179,6 +2291,10 @@
   "auto.components.settings.runtime.environments.search.772e3b4753": {
    "group": "search-keyword",
    "en": "vm"
+  },
+  "auto.components.settings.runtime.environments.search.d198440ce3": {
+   "group": "tech-term",
+   "en": "runtime"
   },
   "auto.components.settings.serverList.sshTunnelChip": {
    "group": "tech-term",
@@ -2223,6 +2339,10 @@
   "auto.components.settings.tasks.search.c10ac2125e": {
    "group": "search-keyword",
    "en": "github"
+  },
+  "auto.components.settings.tasks.search.skill": {
+   "group": "tech-term",
+   "en": "skill"
   },
   "auto.components.settings.terminal.clipboard.search.2061d8db1a": {
    "group": "search-keyword",
@@ -2472,6 +2592,10 @@
    "group": "search-keyword",
    "en": "openai"
   },
+  "auto.components.settings.voice.pane.search.080202facb": {
+   "group": "tech-term",
+   "en": "model"
+  },
   "auto.components.settings.voice.pane.search.cleanupScratchKeyword": {
    "group": "search-keyword",
    "en": "scratch that"
@@ -2628,25 +2752,49 @@
    "group": "tech-term",
    "en": "SHA-256"
   },
+  "auto.components.skills.count.skill_one": {
+   "group": "tech-term",
+   "en": "{{count}} skill"
+  },
   "auto.components.skills.managedInstall.titleMore": {
    "group": "format-only",
    "en": "{{name}} +{{count}}"
+  },
+  "auto.components.skills.share.fileScript": {
+   "group": "tech-term",
+   "en": "script"
   },
   "auto.components.skills.share.script_one": {
    "group": "tech-term",
    "en": "{{count}} script"
   },
+  "auto.components.skills.sourceKind.plugin": {
+   "group": "tech-term",
+   "en": "Plugin"
+  },
   "auto.components.skills.sourceKind.workspace": {
    "group": "tech-term",
    "en": "Workspace"
+  },
+  "auto.components.stats.ClaudeUsagePane.1afc25eb06": {
+   "group": "tech-term",
+   "en": "Model"
   },
   "auto.components.stats.ClaudeUsagePane.7765a4c3e1": {
    "group": "format-only",
    "en": "n/a"
   },
+  "auto.components.stats.CodexUsagePane.c2478bcc3c": {
+   "group": "tech-term",
+   "en": "Model"
+  },
   "auto.components.stats.GrokUsagePane.h9i0j1k2l3": {
    "group": "format-only",
    "en": " • {{value0}}"
+  },
+  "auto.components.stats.OpenCodeUsagePane.08c78441b7": {
+   "group": "tech-term",
+   "en": "Model"
   },
   "auto.components.stats.ShareUsageCard.0eb31e79ee": {
    "group": "tech-term",
@@ -2848,6 +2996,10 @@
    "group": "code-command",
    "en": "npm run dev"
   },
+  "auto.components.terminal.quick.commands.TerminalQuickCommandDialog.dc921c17ee": {
+   "group": "tech-term",
+   "en": "Prompt"
+  },
   "auto.components.terminal.quick.commands.TerminalQuickCommandDialog.size_count": {
    "group": "format-only",
    "en": "{{value0}} / {{value1}}"
@@ -2948,6 +3100,10 @@
    "group": "proper-name",
    "en": "Auggie"
   },
+  "auto.lib.agent.catalog.667c104cff": {
+   "group": "proper-name",
+   "en": "Cursor"
+  },
   "auto.lib.agent.catalog.691dd11789": {
    "group": "proper-name",
    "en": "Antigravity"
@@ -3008,6 +3164,10 @@
    "group": "proper-name",
    "en": "MiniMax Code"
   },
+  "auto.lib.agent.catalog.muse_label": {
+   "group": "proper-name",
+   "en": "Muse"
+  },
   "auto.lib.agent.catalog.opencode2_label": {
    "group": "proper-name",
    "en": "OpenCode 2"
@@ -3027,6 +3187,10 @@
   "auto.lib.open.in.app.catalog.173553f73a": {
    "group": "proper-name",
    "en": "VS Code"
+  },
+  "auto.lib.open.in.app.catalog.d62b12e98a": {
+   "group": "proper-name",
+   "en": "Cursor"
   },
   "auto.lib.open.in.app.catalog.f8b8ca2711": {
    "group": "proper-name",
@@ -3187,6 +3351,14 @@
   "bots.new.agentClaude": {
    "group": "proper-name",
    "en": "Claude Code"
+  },
+  "bots.new.parts.skillsKept_one": {
+   "group": "tech-term",
+   "en": "{{kept}}/{{count}} skill"
+  },
+  "bots.new.parts.skills_one": {
+   "group": "tech-term",
+   "en": "{{count}} skill"
   },
   "bots.search.announcement": {
    "group": "format-only",
@@ -3408,6 +3580,10 @@
    "group": "tech-term",
    "en": "{{count}} bot"
   },
+  "components.native-chat.composer.model": {
+   "group": "tech-term",
+   "en": "Model"
+  },
   "components.native-chat.composer.modelAndEffortValue": {
    "group": "format-only",
    "en": "{{model}} · {{effort}}"
@@ -3427,6 +3603,14 @@
   "components.native-chat.composer.planMode": {
    "group": "tech-term",
    "en": "Plan"
+  },
+  "components.native-chat.composer.skillPillLabel": {
+   "group": "tech-term",
+   "en": "Skill: {{name}}"
+  },
+  "components.native-chat.composer.skillScopePlugin": {
+   "group": "tech-term",
+   "en": "Plugin"
   },
   "components.native-chat.composerWorkspace.worktree": {
    "group": "tech-term",
@@ -3460,6 +3644,10 @@
    "group": "url-path-example",
    "en": "http://localhost:…"
   },
+  "components.native-chat.mcp.source.plugin": {
+   "group": "tech-term",
+   "en": "Plugin"
+  },
   "components.native-chat.memoryUpdated.summarySeparator": {
    "group": "format-only",
    "en": ", "
@@ -3488,13 +3676,25 @@
    "group": "checker-limit",
    "en": "create/update AGENTS.md"
   },
+  "components.native-chat.subagents.prompt": {
+   "group": "tech-term",
+   "en": "Prompt"
+  },
   "components.native-chat.subagents.summaryWithAlert": {
    "group": "format-only",
    "en": "{{verdict}} +{{alert}}"
   },
+  "components.native-chat.subagents.unnamed": {
+   "group": "tech-term",
+   "en": "Subagent"
+  },
   "components.native-chat.tool.milliseconds": {
    "group": "format-only",
    "en": "{{value0}}ms"
+  },
+  "components.native-chat.tool.row.subagent": {
+   "group": "tech-term",
+   "en": "Subagent"
   },
   "components.native-chat.tool.runListSeparator": {
    "group": "format-only",
@@ -3504,6 +3704,10 @@
    "group": "format-only",
    "en": "{{sentence}} {{status}}"
   },
+  "components.native-chat.workerDock.agent": {
+   "group": "tech-term",
+   "en": "Subagent"
+  },
   "components.native-chat.workerDock.mixedCount": {
    "group": "format-only",
    "en": "{{workers}} · {{commands}}"
@@ -3511,6 +3715,10 @@
   "components.native-chat.workerDock.mixedCountSpoken": {
    "group": "format-only",
    "en": "{{workers}}, {{commands}}"
+  },
+  "components.native-chat.workerDock.subagentCount_one": {
+   "group": "tech-term",
+   "en": "{{count}} subagent"
   },
   "components.native-chat.workerDock.unknownAgent": {
    "group": "tech-term",
@@ -3604,9 +3812,17 @@
    "group": "search-keyword",
    "en": "ssh"
   },
+  "components.settings.voice.models.columnModel": {
+   "group": "tech-term",
+   "en": "Model"
+  },
   "components.settings.voice.openAiCompatible.baseUrlPlaceholder": {
    "group": "url-path-example",
    "en": "https://api.groq.com/openai/v1"
+  },
+  "components.settings.voice.openAiCompatible.model": {
+   "group": "tech-term",
+   "en": "Model"
   },
   "components.settings.voice.openAiCompatible.modelPlaceholder": {
    "group": "proper-name",
@@ -3736,6 +3952,10 @@
    "group": "format-only",
    "en": "{{done}}/{{total}}"
   },
+  "dashboardPopout.card.subagents_one": {
+   "group": "tech-term",
+   "en": "{{count}} subagent"
+  },
   "editor.gitBlame.statusAriaLabel": {
    "group": "tech-term",
    "en": "Git blame: {{summary}}"
@@ -3763,6 +3983,10 @@
   "featureTips.botsTeammate.slackPerson": {
    "group": "url-path-example",
    "en": "Jordan Lee"
+  },
+  "featureTips.chatUiHere.demoCookie": {
+   "group": "tech-term",
+   "en": "cookie"
   },
   "featureTips.sessionSearch.ageMinutes": {
    "group": "format-only",
@@ -3936,6 +4160,10 @@
    "group": "tech-term",
    "en": "Chat “{{title}}”"
   },
+  "settings.bots.skills.count_one": {
+   "group": "tech-term",
+   "en": "{{count}} skill"
+  },
   "settings.bots.tools.details.commandPlaceholder": {
    "group": "code-command",
    "en": "npx"
@@ -3943,6 +4171,10 @@
   "settings.bots.tools.details.urlPlaceholder": {
    "group": "url-path-example",
    "en": "https://example.com/mcp"
+  },
+  "settings.bots.tools.plugin": {
+   "group": "tech-term",
+   "en": "Plugin"
   },
   "settings.browser.extensions.sourceWebStore": {
    "group": "proper-name",
@@ -3999,6 +4231,10 @@
   "settings.experimental.bunAotRuntime.kw.bun": {
    "group": "search-keyword",
    "en": "bun"
+  },
+  "settings.experimental.bunAotRuntime.kw.runtime": {
+   "group": "tech-term",
+   "en": "runtime"
   },
   "settings.experimental.slackQuestionCards.kw.slack": {
    "group": "search-keyword",
@@ -4180,6 +4416,10 @@
    "group": "code-command",
    "en": "npx --no-install prettier --stdin-filepath \"${file}\""
   },
+  "settings.sourceControl.actionModel.model": {
+   "group": "tech-term",
+   "en": "Model"
+  },
   "settings.terminal.limit.search.pty": {
    "group": "search-keyword",
    "en": "pty"
@@ -4219,6 +4459,10 @@
   "sidebar.cardDisplay.issues": {
    "group": "tech-term",
    "en": "Issues"
+  },
+  "sidebar.cardDisplay.model": {
+   "group": "tech-term",
+   "en": "Model"
   },
   "sidebar.cardDisplay.pr": {
    "group": "tech-term",

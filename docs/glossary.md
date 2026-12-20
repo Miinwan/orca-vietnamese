@@ -1,6 +1,6 @@
 # Orca interface glossary
 
-Applies to Orca 1.4.291. Keep proper names, commands, paths, variable names, shortcuts and placeholders such as `{{name}}` unchanged. Capitalize the first letter of a label, not the whole sentence.
+Applies to Orca 1.4.315. Keep proper names, commands, paths, variable names, shortcuts and placeholders such as `{{name}}` unchanged. Capitalize the first letter of a label, not the whole sentence.
 
 | English | Vietnamese |
 | --- | --- |
@@ -16,7 +16,7 @@ Applies to Orca 1.4.291. Keep proper names, commands, paths, variable names, sho
 | Chat | Cuộc trò chuyện |
 | Task | Tác vụ |
 | Automation | Tự động hóa |
-| Plugin | Tiện ích |
+| Plugin / plugins | plugin (at sentence start: Plugin) |
 | Install / uninstall | Cài đặt / gỡ cài đặt |
 | Enable / disable | Bật / tắt |
 | Add / remove | Thêm / xóa |
@@ -41,11 +41,20 @@ Applies to Orca 1.4.291. Keep proper names, commands, paths, variable names, sho
 | File / folder | Tệp / thư mục |
 | Download / upload | Tải xuống / tải lên |
 | Left sidebar / right sidebar | Thanh bên trái / thanh bên phải |
-| Dashboard | Bảng tổng quan |
+| Dashboard | dashboard (Agent Dashboard: Dashboard Agent) |
 | Context menu | Menu chuột phải |
 | Resume | Tiếp tục |
 | Run now | Chạy ngay |
 | Token / tokens | Token |
+| Model / models | model (at sentence start: Model) |
+| Prompt (AI input) | Prompt (a macOS permission prompt stays “lời nhắc”) |
+| Credit / credits | credit (a credit card stays “thẻ tín dụng”) |
+| API key | API key |
+| Runtime | runtime (the settings page “Runtime Environments” stays “Môi trường chạy”) |
+| Log / logs | log |
+| Script / scripts | script |
+| Diff | diff |
+| Cookie | cookie |
 | Upstream | Upstream |
 | Grace period | Thời gian gia hạn |
 | Assignee | Người được giao |
@@ -54,8 +63,9 @@ Applies to Orca 1.4.291. Keep proper names, commands, paths, variable names, sho
 | Merge Request | Merge Request |
 | Issue | issue |
 | Pipeline | pipeline |
-| Subagent | Agent phụ |
-| Skill / skills | Kỹ năng |
+| Subagent | subagent (at sentence start: Subagent) |
+| Child agent | Agent con |
+| Skill / skills | skill (at sentence start: Skill) |
 | Host (máy chạy Orca hoặc SSH) | máy (máy chủ khi là server) |
 | Source Control | Quản lý mã nguồn |
 | Push / pull / sync | Đẩy / kéo / đồng bộ (thông báo lỗi: Push thất bại, Pull bị chặn) |
@@ -72,7 +82,7 @@ Applies to Orca 1.4.291. Keep proper names, commands, paths, variable names, sho
 | Idle / waiting | Đang chờ / chờ phản hồi |
 | Later | Để sau |
 
-Keep these spellings in English: Orca, Claude, Codex, Gemini, Antigravity, Git, worktree, branch, commit, terminal, SSH, MCP. Also keep `CLI`, `API`, `URL`, `JSON`, `CSV`, `GitHub`, `GitLab`, `Jira`, `Linear`, model names and literal commands.
+Keep these spellings in English: Orca, Claude, Codex, Gemini, Antigravity, Git, worktree, branch, commit, terminal, SSH, MCP, AI. Product, agent, model and feature names are never translated: Muse, Codex, Claude, Gemini, Antigravity, Copilot, Cursor (the editor; the text cursor is “con trỏ”), Kimi, Qoder, Hermes, OpenCode, Grok, Fable, Opus, Sonnet, Haiku. Also keep `CLI`, `API`, `URL`, `JSON`, `CSV`, `GitHub`, `GitLab`, `Jira`, `Linear`, model names and literal commands.
 
 Context matters: “agent” is a product role, never “đại lý”; “worktree” is a Git concept, never “cây làm việc”; “Antigravity” is a name, never “chống trọng lực”.
 
@@ -84,6 +94,7 @@ Context matters: “agent” is a product role, never “đại lý”; “workt
 - Counts go before the noun: “50 tệp”, “3/32 phiên”, “{{count}} terminal đang chạy”. Not “Các tệp 50” or “3 của 32”.
 - “Search X” in a search box is “Tìm X…”, not “Các X tìm kiếm”.
 - Do not write “Bạn có chắc chắn muốn…”; use “Đóng tab đã ghim?”, “Xóa nhóm này?”.
+- Familiar English beats a literal translation. Vietnamese developers read AI, agent, prompt, token, model, worktree, branch, commit, terminal, plugin, workspace, skill, subagent, MCP, API key, credit, dashboard, runtime, log, script and diff in English every day, so keep them and write the rest of the sentence naturally around them (decided 20/12/2026 for 1.9.0). `tools/build-pack.mjs` turns the old literal forms in drafts back into these terms.
 - Keep programming terms in English when a translation would sound strange: hook, cell, notebook, worker, runtime, daemon, prompt, diff, log, script, pipeline. For example “Run hooks” is “Chạy hook”, “Run cell” is “Chạy cell”, “4 workers” is “4 worker”.
 - Capitalize the first letter of a label and keep the source punctuation (a period stays a period, “…” stays “…”).
 

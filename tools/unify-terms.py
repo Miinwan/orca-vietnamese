@@ -84,7 +84,7 @@ PREFERRED = {
     "Shortcuts in Terminal": "Phím tắt trong terminal",
     "Showing": "Đang hiện",
     "Signing in": "Đang đăng nhập",
-    "Skill setup": "Thiết lập kỹ năng",
+    "Skill setup": "Thiết lập skill",
     "Skipped": "Đã bỏ qua",
     "Source Control": "Quản lý mã nguồn",
     "Started": "Đã bắt đầu",
