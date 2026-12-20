@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-20
+
+### Added
+
+- Translations for 921 strings that Orca 1.4.315 added or changed, including the App rail introduction, bot folders, plugin catalog highlights, settings page groups, native chat usage and uploads, Antigravity account verification, built-in skill and slash command descriptions, and cookie import warnings.
+
+### Changed
+
+- The pack now requires Orca 1.4.315 or newer.
+- Protected keys follow the protected copy list and translatable plugin chrome of Orca 1.4.315.
+- Familiar English terms stay in English across the whole pack: model, plugin, skill, subagent, credit, API key, dashboard, runtime, log, script, diff, cookie and the Prompt label, as do the names Muse and Cursor. This changes 705 strings.
+- Coverage is 24,987 of 28,951 strings, with 1,056 kept in English on purpose, 2,908 protected by Orca and none missing. That is 96% of everything a pack may translate.
+- Translations of 470 strings whose English Orca 1.4.315 shortened or reworded now follow the new text.
+
 ## [1.8.0] - 2026-12-16
 
 ### Added
@@ -144,7 +158,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release of the language pack, built against Orca 1.4.230.
 
-[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.8.0...HEAD
+[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.9.0...HEAD
+[1.9.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.1...v1.7.0
 [1.6.1]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.0...v1.6.1
