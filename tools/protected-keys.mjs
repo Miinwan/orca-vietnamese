@@ -1,4 +1,4 @@
-// Protected keys in Orca 1.4.311: a language pack may not replace these strings.
+// Protected keys in Orca 1.4.315: a language pack may not replace these strings.
 // Mirrors shared/plugins/artifacts/plugin-language-pack-artifact.js,
 // shared/plugins/languages/plugin-protected-copy.js and
 // shared/plugins/languages/plugin-translatable-chrome.js in the Orca install.
@@ -58,6 +58,8 @@ export const TRANSLATABLE_PLUGIN_CHROME = new Set([
   'auto.components.settings.PluginManager.shownOf',
   'auto.components.settings.PluginManager.sources',
   'auto.components.settings.PluginManager.updatesTitle',
+  'auto.components.settings.PluginManager.results',
+  'auto.components.settings.PluginManager.allPlugins',
   'auto.components.settings.PluginFilterPopover.catalog',
   'auto.components.settings.PluginFilterPopover.catalogLabel',
   'auto.components.settings.PluginFilterPopover.clear',

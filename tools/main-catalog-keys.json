@@ -1,5 +1,5 @@
 {
- "_note": "Keys of the English catalog in Orca's main process bundle, or \"full\" when Orca uses the whole catalog of sources/en-1.4.311.json. Orca offers a language pack only when it covers at least 80% of these strings, protected keys excluded. Regenerate with node tools/main-catalog-keys.mjs for each Orca release.",
- "orca": "1.4.311",
+ "_note": "Keys of the English catalog in Orca's main process bundle, or \"full\" when Orca uses the whole catalog of sources/en-1.4.315.json. Orca offers a language pack only when it covers at least 80% of these strings, protected keys excluded. Regenerate with node tools/main-catalog-keys.mjs for each Orca release.",
+ "orca": "1.4.315",
  "keys": "full"
 }
