@@ -1,4 +1,13 @@
 // Shared by the build and check scripts: reading catalogs, and the rules a translation must meet.
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+export const readJson = (...parts) => JSON.parse(fs.readFileSync(path.join(root, ...parts), 'utf8'))
+
+// build-pack.mjs names the English catalog of the current Orca release; every other script follows it.
+export const englishFile = fs.readFileSync(path.join(root, 'tools', 'build-pack.mjs'), 'utf8').match(/'(en-[\d.]+\.json)'/)[1]
 export function flatten(o, prefix = '', out = {}) {
   for (const [key, value] of Object.entries(o)) {
     const name = prefix ? `${prefix}.${key}` : key

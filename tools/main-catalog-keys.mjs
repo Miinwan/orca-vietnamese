@@ -12,9 +12,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
 import { createRequire } from 'node:module'
-import { fileURLToPath } from 'node:url'
+import { englishFile, readJson, root } from './catalog.mjs'
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const app = path.resolve(process.argv[2] || '/Applications/Orca.app')
 const resources = [path.join(app, 'Contents', 'Resources'), app]
   .find(dir => fs.existsSync(path.join(dir, 'app.asar.unpacked', 'out', 'package.json')))
@@ -72,8 +71,7 @@ function inlineCatalogs(source) {
   return found
 }
 
-const enName = fs.readFileSync(path.join(root, 'tools', 'build-pack.mjs'), 'utf8').match(/'(en-[\d.]+\.json)'/)?.[1]
-const english = flatten(JSON.parse(fs.readFileSync(path.join(root, 'sources', enName), 'utf8')))
+const english = flatten(readJson('sources', englishFile))
 let chunk
 let catalog
 const chunks = path.join(out, 'main', 'chunks')
@@ -109,7 +107,7 @@ const target = path.join(root, 'tools', 'main-catalog-keys.json')
 // repeating every key; check-pack.mjs then counts all keys of the source.
 const full = keys.length === Object.keys(english).length && keys.every(key => english[key] === strings[key])
 const note = 'Keys of the English catalog in Orca\'s main process bundle, or "full" when Orca uses the whole ' +
-  `catalog of sources/${enName}. ` +
+  `catalog of sources/${englishFile}. ` +
   'Orca offers a language pack only when it covers at least 80% of these strings, protected keys excluded. ' +
   'Regenerate with node tools/main-catalog-keys.mjs for each Orca release.'
 fs.writeFileSync(target, JSON.stringify(full ? { _note: note, orca: version, keys: 'full' } : { _note: note, orca: version, keys }, null, 1) + '\n')

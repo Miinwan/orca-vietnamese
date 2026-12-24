@@ -1,16 +1,15 @@
 #!/usr/bin/env node
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { englishFile, flatten, hasForbiddenCharacter, lengthLimit, readJson, root, samePlaceholders } from './catalog.mjs'
 import { isProtectedKey } from './protected-keys.mjs'
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const en = JSON.parse(fs.readFileSync(path.join(root, 'sources/en-1.4.315.json')))
+const en = readJson('sources', englishFile)
 const catalogPath = path.join(root, 'locales/vi.json')
 const raw = fs.readFileSync(catalogPath)
 if (raw.byteLength > 5 * 1024 * 1024) throw new Error('Catalog is larger than 5 MB')
 const vi = JSON.parse(raw.toString('utf8'))
-const manifest = JSON.parse(fs.readFileSync(path.join(root, 'orca-plugin.json')))
+const manifest = readJson('orca-plugin.json')
 
 if (manifest.contributes?.languagePacks?.[0]?.locale !== 'vi' ||
     manifest.contributes.languagePacks[0].path !== 'locales/vi.json') {
@@ -24,10 +23,6 @@ if (displayName !== undefined &&
 
 let entries = 0
 let translated = 0
-const placeholder = /\{\{\s*[\w.]+\s*\}\}|\{[a-zA-Z][\w.]*\}/g
-// String rules from shared/plugins/languages/plugin-translation-string-policy.js in Orca 1.4.315 (unchanged since 1.4.256)
-const forbidden = /[\x00-\x09\x0b-\x1f\x7f-\x9f\u2028\u2029\ufeff]|\p{Bidi_Control}/u
-const lengthLimit = english => Math.min(8192, Math.max(64, 4 * english.length))
 function walk(current, source, prefix = '', depth = 0) {
   if (depth > 16) throw new Error(`Too deep: ${prefix}`)
   for (const [key, value] of Object.entries(current)) {
@@ -47,12 +42,10 @@ function walk(current, source, prefix = '', depth = 0) {
     if (isProtectedKey(location)) {
       throw new Error(`Protected key: ${location}`)
     }
-    if (forbidden.test(value)) throw new Error(`Control or bidi character: ${location}`)
+    if (hasForbiddenCharacter(value)) throw new Error(`Control or bidi character: ${location}`)
     if (value.includes('\n') && !english.includes('\n')) throw new Error(`Adds a line break: ${location}`)
     if (value.length > lengthLimit(english)) throw new Error(`Longer than ${lengthLimit(english)} characters: ${location}`)
-    const a = [...english.matchAll(placeholder)].map(x => x[0].replace(/\s+/g, '')).sort()
-    const b = [...value.matchAll(placeholder)].map(x => x[0].replace(/\s+/g, '')).sort()
-    if (JSON.stringify(a) !== JSON.stringify(b)) throw new Error(`Sai placeholder: ${location}`)
+    if (!samePlaceholders(english, value)) throw new Error(`Sai placeholder: ${location}`)
     translated++
   }
 }
@@ -61,14 +54,6 @@ walk(vi, en)
 if (entries > 50000) throw new Error(`More than 50,000 entries: ${entries}`)
 
 // Coverage the way Orca counts it: whole percent of the non-empty, unprotected English strings
-function flatten(o, prefix = '', out = {}) {
-  for (const [key, value] of Object.entries(o)) {
-    const name = prefix ? `${prefix}.${key}` : key
-    if (value && typeof value === 'object') flatten(value, name, out)
-    else out[name] = value
-  }
-  return out
-}
 const flatEn = flatten(en)
 const flatVi = flatten(vi)
 function coverage(keys) {
@@ -78,7 +63,7 @@ function coverage(keys) {
 }
 // Orca offers the pack only at 80% of the catalog its main process bundles (see tools/main-catalog-keys.mjs).
 // From Orca 1.4.311 that is the whole English catalog, recorded as "full".
-const mainCatalog = JSON.parse(fs.readFileSync(path.join(root, 'tools/main-catalog-keys.json'), 'utf8'))
+const mainCatalog = readJson('tools', 'main-catalog-keys.json')
 const mainKeys = mainCatalog.keys === 'full' ? Object.keys(flatEn) : mainCatalog.keys
 const unknown = mainKeys.filter(key => typeof flatEn[key] !== 'string')
 if (unknown.length) throw new Error(`Main catalog keys missing from the English source: ${unknown.slice(0, 5).join(', ')}`)

@@ -8,9 +8,9 @@ Run after build-pack.mjs, then rebuild.
 """
 import json
 from collections import Counter, defaultdict
-from pathlib import Path
 
-root = Path(__file__).resolve().parent.parent
+from catalog import en, overrides, root, vi
+
 out_path = root / "tools/review/part-9-unified.json"
 
 # Preferred translations for strings where the most common one is wrong
@@ -122,22 +122,6 @@ PHRASE_FIXES = {
     "công nhân": "worker",
     "Tuyến tính": "Linear",
 }
-
-
-def flatten(obj, prefix="", out=None):
-    out = {} if out is None else out
-    for key, value in obj.items():
-        name = f"{prefix}.{key}" if prefix else key
-        if isinstance(value, dict):
-            flatten(value, name, out)
-        else:
-            out[name] = value
-    return out
-
-
-en = flatten(json.loads((root / "sources/en-1.4.315.json").read_text()))
-vi = flatten(json.loads((root / "locales/vi.json").read_text()))
-overrides = json.loads((root / "tools/overrides.json").read_text())
 
 groups = defaultdict(dict)
 for key, text in vi.items():

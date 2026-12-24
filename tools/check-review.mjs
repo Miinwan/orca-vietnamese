@@ -4,20 +4,18 @@
 // With no arguments, checks every file in tools/review and tools/overrides.json.
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
-import { flatten, translationProblems } from './catalog.mjs'
+import { englishFile, flatten, readJson, root, translationProblems } from './catalog.mjs'
 import { isProtectedKey } from './protected-keys.mjs'
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const reviewDir = path.join(root, 'tools', 'review')
 const files = process.argv.length > 2
   ? process.argv.slice(2)
   : [...fs.readdirSync(reviewDir).filter(name => name.endsWith('.json')).sort().map(name => path.join(reviewDir, name)),
      path.join(root, 'tools', 'overrides.json')]
 
-const en = flatten(JSON.parse(fs.readFileSync(path.join(root, 'sources', 'en-1.4.315.json'), 'utf8')))
-const keepPath = path.join(root, 'tools', 'keep-english.json')
-const keepEnglish = fs.existsSync(keepPath) ? JSON.parse(fs.readFileSync(keepPath, 'utf8')).keys ?? {} : {}
+const en = flatten(readJson('sources', englishFile))
+const keepEnglish = readJson('tools', 'keep-english.json').keys
+
 let failed = false
 for (const file of files) {
   const review = JSON.parse(fs.readFileSync(path.resolve(file), 'utf8'))

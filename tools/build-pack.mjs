@@ -1,11 +1,9 @@
 #!/usr/bin/env node
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
-import { flatten, translationProblems } from './catalog.mjs'
+import { flatten, root, translationProblems } from './catalog.mjs'
 import { isProtectedKey } from './protected-keys.mjs'
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const enPath = path.join(root, 'sources', 'en-1.4.315.json')
 const missingPath = path.join(root, 'sources', path.basename(enPath).replace(/^en-/, 'missing-').replace(/\.json$/, '.txt'))
 const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
