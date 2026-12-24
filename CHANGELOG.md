@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- `tools/check-review.mjs` reports text that is too long or holds control or bidi characters, which the build drops.
+- `tools/unify-terms.py` keeps a name it restored to English when it runs again.
+- Every check follows the English catalog named in `tools/build-pack.mjs`.
+
 ## [1.9.0] - 2026-12-20
 
 ### Added
