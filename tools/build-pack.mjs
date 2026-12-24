@@ -2,6 +2,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { flatten, translationProblems } from './catalog.mjs'
 import { isProtectedKey } from './protected-keys.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -11,15 +12,6 @@ const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
 const outPath = path.join(root, 'locales', 'vi.json')
 const overridesPath = path.join(root, 'tools', 'overrides.json')
 const keepPath = path.join(root, 'tools', 'keep-english.json')
-
-function flatten(o, prefix = '', out = {}) {
-  for (const [key, value] of Object.entries(o)) {
-    const name = prefix ? `${prefix}.${key}` : key
-    if (value && typeof value === 'object' && !Array.isArray(value)) flatten(value, name, out)
-    else out[name] = value
-  }
-  return out
-}
 
 function setPath(o, key, value) {
   const parts = key.split('.')
@@ -122,24 +114,6 @@ function normalize(source, target) {
   return text
 }
 
-// Single braces also cover shortcut placeholders such as {terminal.splitRight}
-const ph = /\{\{\s*[\w.]+\s*\}\}|\{[a-zA-Z][\w.]*\}/g
-const protectedToken = /`[^`]+`|https?:\/\/[^\s)]+|\/[a-z][\w-]*(?:\s|$)|<\/?[a-z][^>]*>/gi
-function tokens(text) { return [...text.matchAll(protectedToken)].map(x => x[0].trim()).sort() }
-const keepTerms = [
-  /\bOrca\b/i, /\bClaude\b/i, /\bCodex\b/i, /\bGemini\b/i,
-  /\bAntigravity\b/i, /\bGit\b/i, /\bSSH\b/i, /\bMCP\b/i,
-  /\bworktrees?\b/i, /\bbranch(?:es)?\b/i, /\bcommits?\b/i,
-  /\bterminals?\b/i, /\bupstream\b/i, /\bfork\b/i,
-  /\brebase\b/i, /\borigin\b/i, /\bstag(?:e|ed|ing)\b/i,
-  /\bcheckout\b/i
-]
-// Orca 1.4.256 to 1.4.315 reject control and bidi characters and text longer than 4x the English (at least 64)
-const forbidden = /[\x00-\x09\x0b-\x1f\x7f-\x9f\u2028\u2029\ufeff]|\p{Bidi_Control}/u
-const lengthLimit = english => Math.min(8192, Math.max(64, 4 * english.length))
-function lostTerm(source, target) {
-  return keepTerms.some(pattern => pattern.test(source) && !pattern.test(target))
-}
 // Kept English terms are capitalized at the start of a sentence (see the glossary)
 const capitalTerms = /(^|[.!?]\s+)(terminal|branch|worktree|workspace|checkout|commit|issue|pipeline|fork)\b/g
 function capitalizeTerms(source, text) {
@@ -163,12 +137,7 @@ for (const [key, original] of Object.entries(en)) {
   if (typeof candidate !== 'string' || !candidate.trim()) { stats.missing++; missing.push(key); continue }
   const translatedCore = capitalizeTerms(sourceCore, (overrides[key] ?? normalize(sourceCore, candidate)).trim())
   const text = leading + translatedCore + trailing
-  const expected = [...original.matchAll(ph)].map(x => x[0].replace(/\s+/g, '')).sort()
-  const actual = [...text.matchAll(ph)].map(x => x[0].replace(/\s+/g, '')).sort()
-  if (JSON.stringify(expected) !== JSON.stringify(actual) ||
-      JSON.stringify(tokens(original)) !== JSON.stringify(tokens(text)) ||
-      (original.match(/\n/g)?.length ?? 0) !== (text.match(/\n/g)?.length ?? 0) ||
-      lostTerm(original, text) || forbidden.test(text) || text.length > lengthLimit(original)) {
+  if (translationProblems(original, text).length) {
     stats.invalid++; missing.push(key); continue
   }
   if (text === original) {
