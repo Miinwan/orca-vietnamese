@@ -102,7 +102,7 @@ Context matters: “agent” is a product role, never “đại lý”; “workt
 
 - Do not address the reader as anh or em in the interface. Avoid “bạn” where possible and prefer neutral sentences (“Đăng nhập để tiếp tục”, not “Anh cần đăng nhập”).
 - Vietnamese uses the `_other` plural form for every count, so `_other` strings must read naturally when the count is 1 (“{{count}} Agent bị chặn”, not “Cả {{count}} Agent…”). `_one` strings match `_other` so the catalog stays complete.
-- Keep Git verbs in English: fork, rebase, merge, cherry-pick, stage, checkout, fetch, fast-forward, force push. Terms checked by the build (`keepTerms` in `tools/build-pack.mjs`) must survive in the translation.
+- Keep Git verbs in English: fork, rebase, merge, cherry-pick, stage, checkout, fetch, fast-forward, force push. Terms checked by the build (`keepTerms` in `tools/catalog.mjs`) must survive in the translation.
 - Strings kept in English belong in `tools/keep-english.json` with a reason group. A review file must not repeat the source text.
 - Settings search keywords: translate when a natural Vietnamese word exists (“điều hướng”, “trình quản lý mật khẩu”); keep names and terms in English (github, wsl, pty).
 - Kept English terms are capitalized at the start of a sentence (Terminal, Branch, Worktree, Workspace, Checkout, Commit, Issue). `build-pack.mjs` does this automatically. A label made of such a term alone stays in English and goes in `tools/keep-english.json`.
