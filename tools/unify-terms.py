@@ -168,10 +168,11 @@ for key, text in vi.items():
         result[key] = fixed
 
 # Keep entries from the previous run that are still in the build, so repeated runs stay stable
-# (the build already applied this file, so those groups look unified).
+# (the build already applied this file, so those groups look unified). A choice that equals the
+# English is in the build too: the build leaves that key out.
 previous = json.loads(out_path.read_text()) if out_path.exists() else {}
 for key, text in previous.items():
-    if key not in result and key not in overrides and vi.get(key) == text:
+    if key not in result and key not in overrides and vi.get(key, en.get(key)) == text:
         result[key] = text
 
 out_path.write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n")
