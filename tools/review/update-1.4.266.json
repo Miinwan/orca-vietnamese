@@ -949,7 +949,6 @@
  "bots.google.hostChoice.orca": "Orca vận hành",
  "bots.google.hostChoice.orcaNote": "Đăng nhập bằng Google. Không cần thiết lập gì.",
  "bots.google.hostChoice.self": "Tự vận hành",
- "bots.google.hostChoice.selfNote": "Bạn tự tạo ứng dụng Google Cloud, nên thông tin đăng nhập nằm trên máy của bạn. Không có gì đi qua máy chủ của Orca.",
  "bots.google.hostChoice.stepApp": "{{bot}} mở Google Cloud và thiết lập ứng dụng",
  "bots.google.hostChoice.stepCheck": "{{bot}} kiểm tra Gmail, Calendar và Drive hoạt động",
  "bots.google.hostChoice.stepSignIn": "Bạn đánh dấu ô điều khoản của Google và đăng nhập",
