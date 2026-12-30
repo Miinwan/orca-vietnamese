@@ -186,14 +186,14 @@
     },
     "wslHosts": {
       "addErrors": {
-        "alreadyAdded": "{{distro}} đã là máy chủ.",
+        "alreadyAdded": "{{distro}} đã được thêm làm máy WSL.",
         "distroStopped": "{{distro}} đã dừng sau khi đọc danh sách. Chọn Khởi động và thêm để khởi động nó.",
         "distroStoppedInSetUp": "{{distro}} đã dừng trong lúc Orca thiết lập. Thêm lại để khởi động.",
         "distroUnverifiable": "WSL không cho biết {{distro}} có đang chạy không. Làm mới danh sách, hoặc thêm từ hộp thoại, Orca sẽ khởi động nếu cần.",
         "distroListUnavailable": "Windows không cung cấp cho Orca danh sách bản phân phối WSL đã cài. Thử lại sau giây lát.",
         "wsl1": "{{distro}} chạy WSL 1, Orca không còn hỗ trợ. Chuyển sang WSL 2 trong terminal Windows bằng: {{command}}",
         "notRegistered": "{{distro}} không phải bản phân phối WSL đã cài. Chạy {{command}} trong terminal Windows để xem các bản đã cài, hoặc cài lại rồi thử lại.",
-        "sshManaged": "{{distro}} đã chạy máy chủ Orca cho “{{server}}” mà máy này truy cập qua SSH. Hãy xóa máy chủ đó trước; chưa hỗ trợ chuyển nó sang máy WSL.",
+        "sshManaged": "{{distro}} đã chạy máy chủ Orca cho “{{server}}” mà máy tính này truy cập qua SSH. Hãy xóa máy chủ đó trước; chưa hỗ trợ chuyển nó sang máy WSL.",
         "nodeDownload": "Orca không tải được Node.js cho máy {{distro}}. Kiểm tra mạng hoặc proxy, hoặc đặt máy chủ thay thế để tải Node.js.",
         "nodeDownloadMirrorTried": "Orca không tải được Node.js cho máy {{distro}}, kể cả từ máy chủ thay thế. Kiểm tra mạng hoặc proxy và cài đặt máy chủ thay thế.",
         "diskFull": "{{distro}} không đủ dung lượng ổ đĩa trống cho máy chủ Orca. Giải phóng dung lượng trong {{distro}} rồi thử lại.",
@@ -549,7 +549,7 @@
       "action": "Mở trên máy chủ",
       "pending": "Đang mở…",
       "caveat": "Mở trên máy chủ tại địa chỉ cuối của trang này. Trạng thái đăng nhập có thể khác.",
-      "failed": "Không mở được trang trên máy chủ từ xa. Kiểm tra kết nối rồi thử lại."
+      "failed": "Không mở được trang trên máy từ xa. Kiểm tra kết nối rồi thử lại."
     },
     "deviceMove": {
       "toThisComputer": "Mở trên máy này",
@@ -558,7 +558,7 @@
       "failedToThisComputer": "Không mở được trang này trên máy này."
     },
     "sshRoute": {
-      "preparingTitle": "Đang kết nối qua máy chủ SSH",
+      "preparingTitle": "Đang kết nối qua máy SSH",
       "errorTitle": "Không thể định tuyến trình duyệt qua SSH",
       "errorDescription": "Trang trong workspace này duyệt qua máy SSH của nó, nhưng không thiết lập được định tuyến.",
       "retry": "Thử lại",
@@ -567,7 +567,7 @@
       "forwardingBlockedTitle": "Máy chủ SSH chặn lưu lượng trình duyệt",
       "sshUnavailableTitle": "Kết nối SSH không khả dụng",
       "forwardingBlockedDescription": "Máy chủ từ chối chuyển tiếp TCP (thường là “AllowTcpForwarding no” trong cấu hình sshd), cần cho duyệt web qua SSH. Hãy nhờ quản trị viên bật hoặc duyệt từ thiết bị này.",
-      "sshUnavailableDescription": "Trang trong workspace duyệt qua máy chủ SSH nhưng hiện không kết nối được. Kết nối lại máy chủ rồi thử lại.",
+      "sshUnavailableDescription": "Các trang trong workspace này dùng kết nối qua máy SSH nhưng hiện kết nối đó không khả dụng. Kết nối lại với máy rồi thử lại.",
       "showDetails": "Hiện chi tiết"
     },
     "sshEgress": {
@@ -584,13 +584,13 @@
     "remoteEgress": {
       "clientHostedTooltip": "Đang duyệt qua {{value0}}",
       "streamedTooltip": "Đang duyệt trên {{value0}}",
-      "clientHostedDetail": "Trang hiển thị trên thiết bị này; lưu lượng mạng và DNS đi qua máy chủ từ xa.",
-      "streamedDetail": "Trang chạy trên máy chủ từ xa và truyền hình ảnh về thiết bị này.",
+      "clientHostedDetail": "Trang hiển thị trên thiết bị này; lưu lượng mạng và DNS đi qua máy từ xa.",
+      "streamedDetail": "Trang chạy trên máy từ xa và truyền hình ảnh về thiết bị này.",
       "teammateTooltip": "Đang duyệt localhost qua {{value0}}",
       "teammateDetail": "Trang hiển thị trên thiết bị này. Trang localhost đi qua máy dùng chung; trang khác tải từ mạng của bạn."
     },
     "remote": {
-      "findUnavailable": "Không thể tìm trong trang khi trang đang được truyền từ máy chủ từ xa.",
+      "findUnavailable": "Không thể tìm trong trang khi trang đang được truyền từ máy từ xa.",
       "selectionTooLargeToCopy": "Vùng chọn quá lớn để sao chép từ trang được truyền từ máy từ xa."
     },
     "request": {
@@ -1059,7 +1059,7 @@
       "refreshFailed": "Cập nhật xem trước thất bại. Đang hiện bản cũ; mở chế độ mã nguồn để xem nội dung mới."
     },
     "fileLoad": {
-      "hostUnresolved": "Máy chủ không tìm thấy workspace của tệp này. Có thể workspace đã bị xóa hoặc chưa được nhận diện. Thử lại hoặc đóng tab từ thanh tab.",
+      "hostUnresolved": "Máy không tìm thấy workspace của tệp này. Có thể workspace đã bị xóa hoặc máy chưa nhận diện được. Thử lại hoặc đóng tab từ thanh tab.",
       "remoteTooLarge": "Tệp này quá lớn để mở từ máy chứa nó.",
       "hostConnecting": "Đang kết nối tới máy từ xa… sẽ thử lại khi workspace sẵn sàng.",
       "hostUnreachable": "Không kết nối được máy từ xa. Kiểm tra kết nối rồi thử lại."
@@ -1397,7 +1397,7 @@
         "rowDescription": "Áp dụng cho trang mới. Lưu lượng luôn đi qua máy chủ từ xa."
       },
       "sshWorkspaceRouting": {
-        "optionHost": "Máy chủ SSH",
+        "optionHost": "Máy SSH",
         "optionHostTooltip": "Định tuyến lưu lượng và DNS qua máy SSH.",
         "optionDevice": "Thiết bị này",
         "optionDeviceTooltip": "Dùng mạng của thiết bị này (tạm dừng quyền điều khiển của Agent SSH).",
@@ -1405,7 +1405,7 @@
         "rowDescription": "Định tuyến lưu lượng qua máy SSH hoặc thiết bị này.",
         "deviceAgentControlPausedNote": "Đã tạm dừng quyền điều khiển trình duyệt của Agent SSH khi dùng thiết bị này.",
         "agentControlPausedBadge": "Đã tạm dừng Agent điều khiển",
-        "useHost": "Dùng máy chủ SSH"
+        "useHost": "Dùng máy SSH"
       },
       "remoteBrowsing": {
         "heading": "Duyệt web từ xa",
@@ -1415,7 +1415,7 @@
         "title": "Danh tính trình duyệt",
         "descriptionPageKinds": "Đặt user agent cho trang hiển thị ở đây, kể cả trang SSH và trang từ xa đặt là Thiết bị này. Khởi động lại để áp dụng.",
         "serverPagesNote": "Trang của máy chủ (truyền trực tiếp) dùng danh tính của máy chủ đó; đặt ở đó bằng orca browser identity set.",
-        "remoteUnsupported": "Quản lý danh tính trình duyệt trên máy chủ từ xa bằng Orca CLI.",
+        "remoteUnsupported": "Quản lý danh tính trình duyệt trên máy từ xa bằng Orca CLI.",
         "loading": "Đang tải…",
         "resetRequired": "Cần đặt lại dữ liệu danh tính trước khi thay đổi.",
         "resetRequiredCommand": "Đặt lại bằng lệnh: orca browser identity set --mode <mode> --reset",
@@ -1561,9 +1561,9 @@
       "removeEnvironment": "Xóa",
       "environmentUnclosedQuote": "Đóng dấu ngoặc kép để lưu biến môi trường.",
       "updateHost": "Cập nhật máy chủ để sửa cài đặt khởi chạy Agent.",
-      "readFailed": "Không đọc được cài đặt Agent. Kiểm tra kết nối máy chủ rồi thử.",
-      "saveFailed": "Không lưu được cài đặt Agent. Kiểm tra kết nối máy chủ rồi thử.",
-      "hostDefaults": "Mặc định cho Agent mới trên máy chủ đã chọn.",
+      "readFailed": "Không đọc được cài đặt Agent. Kiểm tra kết nối với máy rồi thử lại.",
+      "saveFailed": "Không lưu được cài đặt Agent. Kiểm tra kết nối với máy rồi thử lại.",
+      "hostDefaults": "Mặc định cho Agent mới trên máy đã chọn.",
       "defaultOpensAs": "Mở {{value0}} dạng",
       "defaultOpensAsChat": "Cuộc trò chuyện",
       "save": "Lưu",
@@ -1696,8 +1696,8 @@
         "connectionTimedOut": "Kết nối hết thời gian",
         "handshakeLost": "Mất kết nối trước khi bắt tay",
         "handshakeTimeout": "Hết thời gian chờ bắt tay",
-        "hostKeyVerificationFailed": "Xác minh khóa máy chủ thất bại",
-        "hostNotFound": "Không tìm thấy máy chủ",
+        "hostKeyVerificationFailed": "Xác minh host key thất bại",
+        "hostNotFound": "Không tìm thấy máy",
         "passphraseRequired": "Không đọc được privateKey: phát hiện khóa riêng OpenSSH đã mã hóa nhưng chưa nhập passphrase",
         "permissionDenied": "Từ chối quyền truy cập",
         "permissionDeniedPublickey": "Từ chối quyền truy cập (publickey)"
@@ -3142,7 +3142,7 @@
         "busy": "Máy này đang bận cập nhật, quay lui hoặc khôi phục; thử lại khi xong.",
         "noActivatedServer": "Máy này chưa có máy chủ Orca nào được kích hoạt.",
         "chatsRunning": "Máy chủ này đang có cuộc trò chuyện chạy. Đóng chúng trước khi khởi động lại.",
-        "unverifiedRunningChats": "Orca không xác minh được máy chủ không còn cuộc trò chuyện nào đang chạy. Thử lại khi máy phản hồi.",
+        "unverifiedRunningChats": "Orca không xác minh được máy chủ không còn chat nào đang chạy. Thử lại khi máy phản hồi.",
         "terminalCountStale": "Số terminal đã cũ trước khi dừng. Khởi động lại lần nữa.",
         "daemonKeptRunning": "Máy chủ Orca của máy này đã khởi động lại, nhưng daemon terminal vẫn chạy vì có terminal đang mở lúc dừng, nên terminal có thể vẫn chưa truy cập được mạng cục bộ.",
         "stoppedButDidNotStart": "Máy chủ Orca của máy này đã dừng nhưng không khởi động lại ({{outcome}}); kết nối lại để khởi động.",
@@ -3180,7 +3180,7 @@
       "automations": "Tự động hóa",
       "browserComputerUse": "Trình duyệt và Computer Use",
       "skillsMcp": "Skill và MCP",
-      "remoteHosts": "Máy chủ từ xa",
+      "remoteHosts": "Máy từ xa",
       "mobile": "Di động",
       "integrations": "Tích hợp",
       "sharing": "Chia sẻ",
@@ -3281,21 +3281,21 @@
     "seeMore": "Xem thêm",
     "filter": {
       "emptyTitle": "Không có kết quả khớp bộ lọc hiện tại",
-      "emptySubtitle": "Xóa bộ lọc trên hoặc mở rộng để thêm máy chủ và dự án.",
+      "emptySubtitle": "Xóa bộ lọc trên hoặc mở rộng sang máy và dự án khác.",
       "label": "Lọc",
       "activeCount": "{{value0}} đang bật",
       "removeChip": "Xóa bộ lọc {{value0}}",
       "clearAll": "Xóa tất cả",
-      "hosts": "Máy chủ",
+      "hosts": "Máy",
       "projects": "Dự án",
       "trigger": "Lọc kết quả",
-      "searchHosts": "Lọc máy chủ...",
+      "searchHosts": "Lọc máy...",
       "searchProjects": "Lọc dự án...",
-      "noHosts": "Không có máy chủ khớp",
+      "noHosts": "Không có máy phù hợp",
       "noProjects": "Không có dự án khớp",
       "selectAllMatching": "Chọn tất cả mục khớp ({{value0}})",
       "selectedCollapsed": "Đã chọn {{value0}} — bỏ bằng thẻ hoặc Xóa",
-      "clearHosts": "Xóa lọc máy chủ",
+      "clearHosts": "Xóa bộ lọc máy",
       "clearProjects": "Xóa lọc dự án",
       "back": "Quay lại",
       "scopedTo": "Giới hạn trong",
@@ -3382,12 +3382,12 @@
         "mixedContentWebSocket": "Trang HTTPS này không kết nối được tới máy chủ Orca dùng ws:// thường. Mở web client qua HTTP hoặc ghép nối với endpoint wss://."
       },
       "webPreloadApi": {
-        "aiVaultUnavailableForHost": "Không có Lịch sử phiên Agent trên máy chủ thực thi này.",
+        "aiVaultUnavailableForHost": "Không có Lịch sử phiên Agent trên máy thực thi này.",
         "runtimeEnvironmentManuallyDisconnected": "Đã ngắt kết nối runtime thủ công.",
         "loopbackPairingBlocked": "Liên kết truy cập này trỏ về thiết bị hiện tại.",
         "remotePairingUnreachable": "Không kết nối được Orca tại {{endpoint}}.",
         "remotePairingInvalidDetails": "Liên kết truy cập này có thông tin kết nối không hợp lệ.",
-        "remotePairingSaveFailed": "Orca đã xác minh máy chủ nhưng không lưu được. Kiểm tra bộ nhớ trình duyệt rồi thử lại.",
+        "remotePairingSaveFailed": "Orca đã xác minh máy nhưng không lưu được. Kiểm tra bộ nhớ trình duyệt rồi thử lại.",
         "remotePairingRepairUnavailable": "Không thể ghép nối lại trong trình duyệt. Hãy ghép nối lại trình duyệt này với máy chủ."
       },
       "web": {
@@ -3411,7 +3411,7 @@
         "sessionNoEd25519": "Ghép nối chỉ tồn tại khi tab này mở vì trình duyệt không tạo được khóa đăng nhập Ed25519. Hãy dùng trình duyệt mới hơn để lưu ghép nối."
       },
       "runtimeAuth": {
-        "insecureOrigin": "Orca từ chối ghép nối qua trang http trên máy khác vì người trên đường truyền có thể thay trang và lấy mã. Mở ứng dụng web qua https, localhost trên máy này hoặc đường hầm SSH. Quản trị viên có thể bật ORCA_ALLOW_INSECURE_WEB_PAIRING=1 nếu vẫn muốn cho phép.",
+        "insecureOrigin": "Orca từ chối ghép nối qua trang http trên máy khác vì người trên đường truyền có thể thay trang và lấy mã ghép nối. Mở ứng dụng web qua https, qua localhost trên máy tính này hoặc qua đường hầm SSH. Nếu vẫn muốn cho phép, quản trị viên máy chủ có thể khởi động lại Orca với ORCA_ALLOW_INSECURE_WEB_PAIRING=1.",
         "deviceDowngraded": "Máy chủ Orca này không còn hỗ trợ khóa đăng nhập của trình duyệt (có thể do hạ phiên bản). Cập nhật máy chủ hoặc ghép nối lại.",
         "unauthorized": "Chưa được cấp quyền. Ghép nối lại ứng dụng web.",
         "unauthorizedLinkUsedOrExpired": "Không được phép. Liên kết ghép nối này có thể đã hết hạn hoặc đã được dùng. Tạo liên kết ghép nối mới trong Orca rồi mở."
@@ -3465,14 +3465,14 @@
           "cleanup": {
             "9d6e531da6": "Workspace không còn tồn tại.",
             "changedSinceConfirmation": "Workspace đã thay đổi sau khi xác nhận. Làm mới và xem lại trước khi xóa.",
-            "hostCollision": "Lỗi: workspace này tồn tại ở cùng đường dẫn trên nhiều máy chủ",
-            "hostUnresolved": "Orca không xác định được máy chủ của workspace. Làm mới danh sách dự án rồi xem lại.",
-            "gitStatusUnavailable": "Orca không kiểm tra được trạng thái Git của workspace. Thử lại hoặc xóa từ thanh bên hay danh sách dự án của máy chủ đó.",
-            "gitStatusUnavailableOlderPeer": "Orca không xác định được máy chủ gây lỗi trạng thái Git. Cập nhật thiết bị kết nối phiên bản cũ hoặc xóa workspace từ thanh bên hay danh sách dự án của máy đó.",
+            "hostCollision": "Lỗi: workspace này tồn tại ở cùng đường dẫn trên nhiều máy",
+            "hostUnresolved": "Orca không xác định được máy nào sở hữu workspace này. Làm mới danh sách dự án rồi xem lại.",
+            "gitStatusUnavailable": "Orca không kiểm tra được trạng thái Git của workspace. Thử lại hoặc xóa từ thanh bên hay danh sách dự án của máy đó.",
+            "gitStatusUnavailableOlderPeer": "Orca không xác định được lỗi trạng thái Git xảy ra trên máy nào. Cập nhật thiết bị kết nối phiên bản cũ hoặc xóa workspace từ thanh bên hay danh sách dự án của máy đó.",
             "forceNeedsApproval": "Xem lại và xác nhận workspace trước khi buộc xóa.",
             "agentStartedSinceConfirmation": "Có Agent đang chạy trong workspace này. Chọn xóa lần nữa để xem bước dừng Agent.",
             "hostCollisionUpdateNamedServer": "Workspace này có cùng đường dẫn trên nhiều máy. Cập nhật Orca trên {{server}} để xóa workspace an toàn.",
-            "hostCollisionUpdateServer": "Workspace này có cùng đường dẫn trên nhiều máy. Cập nhật Orca trên máy chủ đã ghép đôi để xóa workspace an toàn."
+            "hostCollisionUpdateServer": "Workspace này có cùng đường dẫn trên nhiều máy. Cập nhật Orca trên máy chủ đã ghép nối để xóa workspace an toàn."
           }
         },
         "worktrees": {
@@ -3497,7 +3497,7 @@
           "runtimeScopeForbiddenTitle": "Kết nối này chỉ có quyền di động",
           "runtimeScopeForbiddenDescription": "Không dùng được workspace qua ghép nối chỉ dành cho di động. Kết nối lại bằng liên kết trình duyệt ở Cài đặt → Môi trường chạy → Chia sẻ máy chủ Orca này.",
           "a17f4d2e93": "Không thể cập nhật workspace này.",
-          "preservedBranchCleanupHostAmbiguous": "Có nhiều lần dọn branch đã giữ đang chờ cho \"{{value0}}\"; hãy chỉ định máy chủ.",
+          "preservedBranchCleanupHostAmbiguous": "Có nhiều lần dọn branch đã giữ đang chờ cho \"{{value0}}\"; hãy chỉ định máy.",
           "metadata": {
             "worktree": {
               "meta": {
@@ -3572,14 +3572,14 @@
         "repos": {
           "2975400634": "Cập nhật Orca Server để mở thư mục không dùng Git trên runtime này.",
           "b7e14472ae": "Không thêm được thư mục",
-          "e649269645": "Dùng Thêm dự án để nhập đường dẫn trên máy chủ đã chọn.",
+          "e649269645": "Dùng Thêm dự án để nhập đường dẫn trên máy đã chọn.",
           "c6e022ddfc": "Không thể thêm dự án",
           "90d129b48b": "Đã thêm thư mục",
           "8bb3ad7935": "Đã thêm dự án",
           "a8e4b3af5b": "Đã thêm dự án",
           "6d3318e813": "Không nhập được kho mã",
           "3be0f7df04": "Không mở được thư mục trên runtime đã chọn",
-          "15cf5319ec": "Đã kiểm tra {{path}} trên {{hostName}}, nhưng máy chủ đó không báo có thư mục hợp lệ.",
+          "15cf5319ec": "Đã kiểm tra {{path}} trên {{hostName}}, nhưng máy đó không báo có thư mục hợp lệ.",
           "2dcd706774": "Dự án cũng tồn tại trong một hồ sơ khác",
           "presenceProfileOverflow": "{{names}} +{{count}} mục khác",
           "removeProjectFailed": "Không thể xóa dự án",
@@ -3681,7 +3681,7 @@
         "vpn": "Địa chỉ VPN",
         "lan": "Địa chỉ LAN riêng tư",
         "public": "Địa chỉ công khai",
-        "custom": "Tên máy chủ tùy chỉnh"
+        "custom": "Tên máy tùy chỉnh"
       },
       "ensure": {
         "simulator": {
@@ -3699,8 +3699,8 @@
               "03c1d61f83": "Không mở được workspace gắn với các kiểm tra này.",
               "dfb4dd7c00": "Không tìm thấy workspace gắn với các kiểm tra này.",
               "9f00d7df0c": "Prompt sửa lỗi kiểm tra đang trống. Cập nhật cài đặt AI của Quản lý mã nguồn.",
-              "2ebf794906": "Không phát hiện Agent AI đang bật trên máy chủ của workspace.",
-              "4c7f783a7a": "Agent dùng cho kiểm tra đã lưu không có trên máy chủ của workspace."
+              "2ebf794906": "Không phát hiện Agent AI đang bật trên máy chạy workspace này.",
+              "4c7f783a7a": "Agent đã lưu để xử lý kiểm tra không có trên máy chạy workspace này."
             }
           }
         }
@@ -3822,7 +3822,7 @@
               "plan": {
                 "3f0ea9aa0d": "Không tạo được lệnh chạy Agent.",
                 "46f1a2c9bd": "Đầu vào lệnh trống.",
-                "8eb541cc83": "Không phát hiện Agent đã chọn trên máy chủ của workspace.",
+                "8eb541cc83": "Không phát hiện Agent đã chọn trên máy chạy workspace này.",
                 "b96e091fc9": "Agent đã chọn đang bị tắt trong Cài đặt.",
                 "a7ac8717c7": "Chọn một Agent trước khi bắt đầu."
               }
@@ -4042,7 +4042,7 @@
         }
       },
       "activateAiVaultStructuredSession": {
-        "gone": "Cuộc trò chuyện này không còn trên máy chủ này nên không thể mở lại tại đây.",
+        "gone": "Chat này không còn trên máy này nên không thể mở lại tại đây.",
         "hostCannotOpen": "Cập nhật Orca để mở lại cuộc trò chuyện này.",
         "notLocatedNamed": "Orca không tìm thấy nơi {{agent}} đang chạy, nên không mở được.",
         "notLocated": "Orca không tìm thấy nơi Agent này đang chạy, nên không mở được.",
@@ -4118,7 +4118,7 @@
       },
       "aiVaultResumeRefusal": {
         "openInChat": "Cuộc trò chuyện {{value0}} đang mở trong tab cuộc trò chuyện. Làm mới Lịch sử phiên để mở.",
-        "ownershipUnknown": "Orca không xác định được máy chủ sở hữu cuộc trò chuyện {{value0}}. Làm mới Lịch sử phiên rồi thử lại.",
+        "ownershipUnknown": "Orca không xác định được máy sở hữu cuộc trò chuyện {{value0}}. Làm mới Lịch sử phiên rồi thử lại.",
         "preparationRefused": "Orca không chuẩn bị được cuộc trò chuyện {{value0}} này. Mở cuộc trò chuyện mới để tiếp tục."
       },
       "composerCreateHandoff": {
@@ -4461,7 +4461,7 @@
         "nativeDropTooManyPaths": "Có quá nhiều tệp được thả.",
         "nativeDropPathsTooLargeDescription": "Thả ít tệp hơn hoặc dùng đường dẫn ngắn hơn.",
         "nativeDropPathsTooLarge": "Danh sách đường dẫn đã thả quá dài.",
-        "ownerChanged": "Không xác minh được máy chủ của workspace này. Hãy thử lại sau khi kết nối lại.",
+        "ownerChanged": "Không xác minh được máy nào sở hữu workspace này. Hãy thử lại sau khi kết nối lại.",
         "hostMismatch": "Trình soạn thảo này ở máy khác. Mở tệp từ workspace nguồn của nó.",
         "workspaceOpenFailed": "Không mở được {{fileName}}. Mở từ workspace nguồn rồi thử lại.",
         "osDropOpenFailed": "Không mở được {{fileName}}. Kiểm tra xem tệp còn tồn tại và máy chứa tệp có kết nối không, rồi thả lại tệp.",
@@ -4481,7 +4481,7 @@
         "ef223fbb6b": "Thiết bị cố kết nối nhưng chưa ghép nối",
         "11992d0337": "Nếu đó là điện thoại hoặc thiết bị Orca khác, hãy ghép nối lại trong Cài đặt → Di động.",
         "6573cfe955": "Mở cài đặt Di động",
-        "unresolvedTerminalWorktreeOwner": "Không thể tạo terminal vì không xác định được máy chủ sở hữu worktree"
+        "unresolvedTerminalWorktreeOwner": "Không thể tạo terminal vì không xác định được máy sở hữu worktree"
       },
       "useSettingsNavigationMetadata": {
         "4a728cd56b": "Tính năng mới đang hoàn thiện. Hãy dùng thử.",
@@ -4495,7 +4495,7 @@
         "95a1886d94": "Điều khiển terminal và Agent từ điện thoại.",
         "1cd25673df": "Di động",
         "31e57d1c70": "Dùng máy sẵn có qua SSH để truy cập tệp, terminal, Git và workspace.",
-        "94a5afe910": "Máy chủ SSH",
+        "94a5afe910": "Máy SSH",
         "de0c2907a1": "Máy chủ Orca từ xa",
         "b351014180": "Thống kê Orca cùng dữ liệu token của Claude, Codex, OpenCode, Muse và mức sử dụng gói Grok.",
         "d72a58b5b9": "Thống kê & Sử dụng",
@@ -4547,7 +4547,7 @@
         "devSearchKeywordToast": "thông báo nổi",
         "devSearchKeywordError": "lỗi",
         "devSearchKeywordNotification": "thông báo",
-        "projectHostsSummary": "{{value0}} máy chủ",
+        "projectHostsSummary": "{{value0}} máy",
         "linearDescription": "Cách Linear hoạt động trong Orca, các bước thiết lập, skill Agent và prompt mẫu.",
         "pluginsTitle": "Plugin",
         "pluginsDescription": "Cài và quản lý plugin Orca.",
@@ -4587,7 +4587,7 @@
       },
       "ipcEvents": {
         "sshManagedServer": {
-          "refusedBlocked": "Orca không tự thiết lập được trên máy SSH này. Xem lý do trong Máy chủ SSH ở Cài đặt."
+          "refusedBlocked": "Orca không tự thiết lập được trên máy SSH này. Xem lý do trong Máy SSH ở Cài đặt."
         }
       },
       "composerState": {
@@ -5078,8 +5078,8 @@
         "setLocation": "Đặt vị trí dự án",
         "setLocationOnHost": "Đặt vị trí dự án trên {{host}}",
         "setLocationTooltip": "Chọn một thư mục hoặc sao chép dự án này vào {{host}}.",
-        "addHost": "Thêm máy chủ",
-        "addSshHost": "Thêm máy chủ SSH",
+        "addHost": "Thêm máy",
+        "addSshHost": "Thêm máy SSH",
         "addSshHostHint": "Kết nối qua SSH",
         "addRemoteOrcaServer": "Thêm máy chủ Orca từ xa",
         "addRemoteOrcaServerHint": "Orca trên máy khác",
@@ -5317,7 +5317,7 @@
         "cf144856dc": "Đã sao chép",
         "filesFound_one": "Tìm thấy {{count}} tệp",
         "filesFound_other": "Tìm thấy {{count}} tệp",
-        "hostCouldNotOpenPath": "Máy chủ không mở được đường dẫn tệp này.",
+        "hostCouldNotOpenPath": "Máy không mở được đường dẫn tệp này.",
         "chooseFileNotDirectory": "Hãy chọn một tệp, không phải thư mục."
       },
       "SelectedTextCopyMenu": {
@@ -5739,7 +5739,7 @@
         "recentWorktreesHeader": "Workspace gần đây",
         "settingsBadge": "Cài đặt",
         "actionBadge": "Thao tác",
-        "paletteHostBadge": "Máy chủ: {{value0}}",
+        "paletteHostBadge": "Máy: {{value0}}",
         "workspaceTabMissing": "Tab không còn tồn tại",
         "projectsGroupsHeader": "Dự án và nhóm",
         "projectBadge": "Dự án",
@@ -6291,7 +6291,7 @@
               "resize_hint": "Kéo góc để đổi cỡ",
               "length_over_limit": "Quá dài để lưu.",
               "length_count": "{{value0}} / {{value1}} ký tự",
-              "prompt_over_host_limit": "Quá dài với máy chủ này. Cập nhật Orca trên máy chủ để lưu prompt dài hơn."
+              "prompt_over_host_limit": "Quá dài với máy này. Cập nhật Orca trên máy này để lưu prompt dài hơn."
             },
             "TerminalQuickCommandDialogFooter": {
               "2e2b958dfc": "Lưu",
@@ -6366,16 +6366,16 @@
             "a7e2fd2699": "tạo issue",
             "5c8ce20be6": "Nếu vẫn gặp lỗi, vui lòng",
             "cc6d997c65": "Khởi động lại daemon của terminal tại đây để xóa trạng thái cũ.",
-            "ownerUnknown": "Orca không xác minh được terminal này thuộc máy chủ nào.",
-            "42b283ecfc": "Orca không thể kết nối lại terminal an toàn vì máy chủ không xác minh được phiên đã lưu. Phiên đã lưu vẫn nguyên trạng. Nhấp Thử lại để kết nối ngay; nếu không được, hãy mở terminal mới.",
+            "ownerUnknown": "Orca không xác minh được máy nào sở hữu terminal này.",
+            "42b283ecfc": "Orca không thể kết nối lại terminal an toàn vì máy không xác minh được phiên đã lưu. Phiên đã lưu vẫn nguyên trạng. Nhấp Thử lại để kết nối ngay; nếu không được, hãy mở terminal mới.",
             "e16012e31e": "Daemon terminal quản lý phiên này đã thoát nên không thể khôi phục phiên và lịch sử cuộn. Hãy mở terminal mới để tiếp tục.",
-            "sessionUnavailable": "Orca không thể gắn lại phiên terminal của khung này trên máy chủ. Hãy mở terminal mới.",
-            "ownerHostMismatch": "Phiên đã lưu của terminal này thuộc kết nối máy chủ khác nên Orca không thể gắn lại tại đây. Hãy mở terminal mới.",
+            "sessionUnavailable": "Orca không thể gắn lại phiên terminal của khung này trên máy. Hãy mở terminal mới.",
+            "ownerHostMismatch": "Phiên đã lưu của terminal này thuộc kết nối với máy khác nên Orca không thể gắn lại tại đây. Hãy mở terminal mới.",
             "sourceRestoring": "Đang kết nối lại terminal và khôi phục đầu ra. Phiên vẫn chạy.",
             "remoteTerminalClosed": "Terminal từ xa đã đóng.",
             "ptyAllocationLimit": "Hệ thống không cấp thêm được thiết bị pty. Đóng terminal không dùng trong Orca hoặc ứng dụng khác rồi thử lại.",
             "terminalProcessLimit": "Hệ thống không thể chạy thêm tiến trình terminal. Đóng terminal hoặc tiến trình không dùng rồi thử lại.",
-            "hostTerminalCap": "Máy chủ đã chạy tối đa số terminal Orca cho phép. Đóng terminal không dùng rồi thử lại.",
+            "hostTerminalCap": "Máy này đang chạy số terminal tối đa Orca cho phép. Đóng terminal không dùng rồi thử lại.",
             "title": "Sự cố terminal",
             "errorTitle": "Lỗi terminal",
             "copyErrorDetails": "Sao chép chi tiết lỗi",
@@ -6501,7 +6501,7 @@
                 "ce8248b835": "Không lấy được đường dẫn worktree.",
                 "internalTooManyPaths": "Có quá nhiều đường dẫn để dán an toàn vào terminal.",
                 "internalPathsTooLarge": "Danh sách đường dẫn quá dài để dán an toàn vào terminal.",
-                "internalHostMismatch": "Thả tệp từ cùng máy chủ với terminal này.",
+                "internalHostMismatch": "Thả tệp từ cùng máy với terminal này.",
                 "writeTimeout": "Đã hủy thả tệp: terminal không nhận đường dẫn trước khi hết thời gian chờ.",
                 "writeRejected": "Đã hủy thả tệp: terminal không nhận đường dẫn.",
                 "skippedSymlinks_one": "Đã bỏ qua {{count}} liên kết tượng trưng.",
@@ -6546,17 +6546,17 @@
           "TerminalSshReconnectOverlay": {
             "authFailed": "Xác thực {{value0}} thất bại. Kết nối lại để tiếp tục phiên terminal này.",
             "reconnectFailed": "Kết nối SSH đến {{value0}} thất bại. Kết nối lại để tiếp tục phiên terminal.",
-            "connecting": "Đang kết nối {{value0}}. Terminal sẽ tiếp tục khi máy chủ sẵn sàng.",
+            "connecting": "Đang kết nối {{value0}}. Terminal sẽ tiếp tục khi máy sẵn sàng.",
             "connected": "Đã kết nối SSH.",
             "disconnected": "Terminal đang chờ {{value0}}. Hãy kết nối để tiếp tục phiên SSH.",
             "connectFailed": "Kết nối SSH thất bại",
             "title": "Cần kết nối SSH",
-            "removedTitle": "Máy chủ SSH đã bị xóa",
-            "removedBody": "Máy chủ SSH của workspace này đã bị xóa nên không thể kết nối. Xóa workspace khỏi danh sách; tệp từ xa vẫn nguyên.",
+            "removedTitle": "Máy SSH đã bị xóa",
+            "removedBody": "Máy SSH của workspace này đã bị xóa nên không thể kết nối. Xóa workspace khỏi danh sách; tệp từ xa vẫn nguyên.",
             "removeWorkspaceButton": "Xóa workspace"
           },
           "TerminalRemoteRuntimeReconnectBanner": {
-            "pairingRefusedTitle": "Máy chủ không còn chấp nhận máy tính này",
+            "pairingRefusedTitle": "Máy này không còn chấp nhận kết nối từ máy tính này",
             "pairingRefusedBody": "Orca không ghép nối lại được qua SSH. Không có gì trên máy bị dừng. Kết nối lại để thử lại.",
             "disconnectedTitle": "Mất kết nối runtime từ xa",
             "disconnectedBody": "Đã dừng thử lại tự động. Kết nối lại để tiếp tục phiên terminal.",
@@ -6585,8 +6585,8 @@
             "serverReplacedButton": "Mở cài đặt máy chủ"
           },
           "TerminalQuickCommandsSubmenu": {
-            "3ccc7981bb": "Không kết nối được máy chủ",
-            "54f29b7c0d": "Đang tải máy chủ…"
+            "3ccc7981bb": "Máy không khả dụng",
+            "54f29b7c0d": "Đang tải máy…"
           },
           "TerminalRestoringPlaceholder": {
             "restoring": "Đang khôi phục terminal…"
@@ -6604,10 +6604,10 @@
             "workspaceGone": "{{agent}} không khởi động được vì workspace không còn khả dụng."
           },
           "TerminalSleepingPaneOverlay": {
-            "pausedDetail": "Tạm dừng khôi phục tự động vì máy chủ dừng đột ngột. Phiên đã được lưu.",
-            "liveCapDetail": "Máy chủ đã có đủ Agent đang chạy. Phiên đã được lưu.",
-            "pressureDetail": "Máy chủ đang quá tải. Phiên đã được lưu.",
-            "deadlineDetail": "Máy chủ đang bận khôi phục các terminal khác. Phiên đã được lưu.",
+            "pausedDetail": "Tạm dừng khôi phục tự động vì máy dừng đột ngột. Phiên đã được lưu.",
+            "liveCapDetail": "Máy này đã có đủ Agent đang chạy. Phiên đã được lưu.",
+            "pressureDetail": "Máy đang quá tải. Phiên đã được lưu.",
+            "deadlineDetail": "Máy đang bận khôi phục các terminal khác. Phiên đã được lưu.",
             "resume": "Tiếp tục",
             "resumeAutomaticRestores": "Tiếp tục khôi phục tự động"
           },
@@ -6682,7 +6682,7 @@
             "couldNotReadPayload": "Không đọc được dữ liệu kéo phiên.",
             "sessionQueued": "Phiên đang chờ",
             "openSupportedWorkspace": "Mở workspace trước khi tiếp tục phiên.",
-            "sessionHostMismatchUnsupported": "Phiên này thuộc máy chủ khác. Hãy thả vào workspace trên cùng máy chủ.",
+            "sessionHostMismatchUnsupported": "Phiên này thuộc máy khác. Hãy thả vào workspace trên cùng máy.",
             "oldPayload": "Phiên này được kéo từ cửa sổ Orca cũ. Hãy tiếp tục từ Lịch sử phiên.",
             "legacyDragCannotRetarget": "Phiên này được kéo từ một cửa sổ Orca cũ hơn nên Orca không chuyển được sang tài khoản Codex đã chọn. Hãy tiếp tục phiên từ khung Lịch sử phiên.",
             "legacyDragPrepareFailed": "Orca không chuẩn bị được phiên Codex cũ này. Thử tiếp tục lại."
@@ -6867,8 +6867,8 @@
             "7ab2964bea": "Agent hoàn tất nhưng chưa xem"
           },
           "TabBarQuickCommandHostLoadStatus": {
-            "82e294f3ca": "Không kết nối được máy chủ",
-            "7c129b08ff": "Đang tải máy chủ…"
+            "82e294f3ca": "Máy không khả dụng",
+            "7c129b08ff": "Đang tải máy…"
           },
           "nativeChatCliFork": {
             "cannotOpenInCli": "Không thể mở phiên này trong CLI.",
@@ -6963,9 +6963,9 @@
             "81cd37af99": "Chính"
           },
           "SshStatusSegment": {
-            "3ad70e0365": "Quản lý máy chủ từ xa…",
-            "6e8a9a4242": "Máy chủ từ xa",
-            "fdc57e9970": "Trạng thái kết nối máy chủ từ xa",
+            "3ad70e0365": "Quản lý máy từ xa…",
+            "6e8a9a4242": "Máy từ xa",
+            "fdc57e9970": "Trạng thái kết nối máy từ xa",
             "59b553e2aa": "Ngắt kết nối",
             "63f36455cc": "Kết nối",
             "bf07aee59e": "Ngắt kết nối thất bại",
@@ -6975,7 +6975,7 @@
             "runtime_online": "Đã kết nối",
             "runtime_unavailable_transport_up": "Orca không khả dụng",
             "runtime_unavailable": "Mất kết nối",
-            "runtime_connect_unavailable": "Không kết nối được máy chủ từ xa",
+            "runtime_connect_unavailable": "Không kết nối được máy từ xa",
             "runtime_disconnect_failed": "Ngắt kết nối thất bại",
             "runtime_reconnecting": "Đang kết nối lại",
             "runtime_last_close_reason": "Đã đóng: {{value0}}",
@@ -6991,7 +6991,7 @@
           "StatusBar": {
             "9659e38343": "Cổng",
             "d1e1a7a6bf": "Quản lý tài nguyên",
-            "24ac89df1a": "Máy chủ từ xa",
+            "24ac89df1a": "Máy từ xa",
             "5e59007df4": "Mức sử dụng Kimi",
             "8c86cd77b0": "Mức sử dụng OpenCode Go",
             "c1df0d67ec": "Mức sử dụng Gemini",
@@ -7298,7 +7298,7 @@
             }
           },
           "SshTargetStatusRow": {
-            "sshHost": "Máy chủ SSH"
+            "sshHost": "Máy SSH"
           },
           "usagePercentageLabel": {
             "used": "{{value0}}% đã dùng",
@@ -7378,12 +7378,12 @@
           "RuntimeHostStatusRow": {
             "previous_connection_closed": "Kết nối trước đã đóng",
             "workspace_window_closed": "Cửa sổ workspace đã đóng",
-            "checking_host": "Orca đang kiểm tra kết nối với máy chủ này",
+            "checking_host": "Orca đang kiểm tra kết nối với máy này",
             "restoring_connection": "Orca đang khôi phục kết nối",
-            "host_unreachable": "Không kết nối được Orca trên máy chủ này",
+            "host_unreachable": "Không kết nối được Orca trên máy này",
             "runtime_unavailable": "Đã kết nối SSH nhưng runtime Orca không khả dụng",
-            "runtime_unavailable_explanation": "Máy chủ từ xa có thể vẫn chạy; chỉ mất kết nối runtime Orca.",
-            "contact_note": "Máy chủ có thể vẫn chạy; chỉ mất kết nối Orca.",
+            "runtime_unavailable_explanation": "Máy từ xa có thể vẫn chạy; chỉ mất kết nối runtime Orca.",
+            "contact_note": "Máy đó có thể vẫn chạy; chỉ mất kết nối Orca.",
             "last_connected": "Kết nối gần nhất {{value0}}",
             "reconnect_attempt": "Lần thử {{value0}}",
             "access_revoked": "Đã thu hồi quyền",
@@ -7397,7 +7397,7 @@
             "repair": "Ghép nối lại…",
             "open_settings": "Mở Cài đặt…",
             "server_replaced": "Máy chủ khác",
-            "server_replaced_summary": "Máy này đang chạy máy chủ Orca khác với máy chủ đã ghép nối",
+            "server_replaced_summary": "Máy này đang chạy máy chủ Orca khác với máy chủ mà máy tính này đã ghép nối",
             "server_replaced_explanation": "Orca kết nối tới máy đó bằng người dùng SSH khác, hoặc máy chủ đã được cài lại. Trong Cài đặt › Máy chủ Orca từ xa, mở menu ⋯ của máy chủ này, chọn Quên…, rồi kết nối máy SSH để ghép nối với máy chủ hiện tại."
           },
           "NativeChatResumeStatusSegment": {
@@ -7977,7 +7977,7 @@
           "7a366323e7": "Thư mục",
           "d628c416a2": "Worktree Git",
           "5845cfe543": "Chọn worktree hoặc thư mục",
-          "e5b0d15e64": "Hệ điều hành máy chủ",
+          "e5b0d15e64": "Hệ điều hành của máy",
           "cb47652227": "Môi trường chạy",
           "a4dfd33095": "1 workspace",
           "c779621aa0": "Skill dùng chung",
@@ -8339,25 +8339,25 @@
           "b100311784": "Đặt tên để Orca tạo dự án với cài đặt mặc định hợp lý.",
           "685b5eefe1": "{{kind}} trong {{parent}}",
           "2a762f3b19": "Đang kiểm tra Git trên máy này...",
-          "c234df77f7": "Chọn hoặc nhập thư mục cha trên máy chủ trước khi tạo.",
+          "c234df77f7": "Chọn hoặc nhập thư mục cha trên máy trước khi tạo.",
           "3a13f6e88b": "chưa chọn vị trí",
-          "6ed14c0281": "chưa chọn thư mục trên máy chủ",
+          "6ed14c0281": "chưa chọn thư mục trên máy",
           "5e97f0c4b9": "Đã tạo dự án",
           "2c12db1511": "Đã thêm dự án",
-          "875dda0995": "Nhập đường dẫn thư mục cha trên máy chủ.",
+          "875dda0995": "Nhập đường dẫn thư mục cha trên máy.",
           "45b7c26034": "Tạo dự án",
           "85085d74d2": "Đang tạo…"
         },
         "AddRepoHostSelector": {
-          "host": "Máy chủ",
+          "host": "Máy",
           "connecting": "Đang kết nối",
           "connect": "Kết nối",
-          "addSshHost": "Thêm máy chủ SSH",
+          "addSshHost": "Thêm máy SSH",
           "addRemoteServer": "Thêm máy chủ từ xa",
-          "addRemoteHost": "Thêm máy chủ từ xa",
+          "addRemoteHost": "Thêm máy từ xa",
           "addSshHostDetail": "Kết nối tới một máy qua SSH.",
           "addRemoteServerDetail": "Orca trên máy tính khác, không cần SSH.",
-          "addRemoteHostDetail": "Máy chủ SSH hoặc máy chủ Orca",
+          "addRemoteHostDetail": "Máy SSH hoặc máy chủ Orca",
           "addWslHost": "Thêm bản phân phối WSL",
           "addRemoteHostDetailWithWsl": "Máy SSH, máy chủ Orca hoặc bản phân phối WSL",
           "turnOnWslHosts": "Bật",
@@ -8380,11 +8380,11 @@
           "createMultiRepoProject": "Tạo dự án nhiều kho mã"
         },
         "AddRepoRemoteStep": {
-          "ef410aa881": "Đường dẫn trên máy chủ",
+          "ef410aa881": "Đường dẫn trên máy",
           "44637f43bd": "Đích SSH",
           "serverDescription": "Chọn máy SSH mà {{server}} kết nối, rồi nhập đường dẫn kho mã Git trên máy đó.",
           "serverEmpty": "{{server}} chưa có máy SSH.",
-          "serverAddHost": "Thêm máy chủ SSH",
+          "serverAddHost": "Thêm máy SSH",
           "91b93a90a4": "Mở dự án trên máy SSH",
           "007651bdf9": "Đi đến thư mục rồi nhấp Chọn.",
           "dd3ff65486": "Chọn thư mục từ xa",
@@ -8395,19 +8395,19 @@
           "ae990c86a0": "Quay lại cách thêm",
           "e1710bf831": "Mở dạng thư mục",
           "8da4d1a5be": "Thêm dự án Git",
-          "ac66a3ed2d": "Chọn thư mục trên máy chủ",
-          "867692f505": "Đường dẫn trên máy chủ",
-          "423b5d3d31": "Thêm kho mã Git hoặc thư mục đã có trên máy chủ đã chọn.",
-          "3d0c035483": "Mở dự án trên máy chủ",
-          "438493f214": "Nhập đường dẫn trên máy chủ",
+          "ac66a3ed2d": "Chọn thư mục trên máy",
+          "867692f505": "Đường dẫn trên máy",
+          "423b5d3d31": "Thêm kho mã Git hoặc thư mục đã có trên máy đã chọn.",
+          "3d0c035483": "Mở dự án trên máy",
+          "438493f214": "Nhập đường dẫn trên máy",
           "6b9958492a": "Muốn nhập nhiều kho mã cùng lúc? Hãy mở thư mục cha.",
           "d40d751517": "Kho mã hoặc thư mục mới",
-          "a81ffa0a99": "Tạo trên máy chủ",
+          "a81ffa0a99": "Tạo trên máy",
           "a2ea37d549": "Kho mã Git từ xa",
           "47759c9491": "Clone từ URL",
           "516187414c": "Dự án hoặc thư mục có sẵn",
-          "0adf083af7": "Chọn trên máy chủ",
-          "8efa930eb5": "Thêm dự án khác từ máy chủ đã chọn.",
+          "0adf083af7": "Chọn trên máy",
+          "8efa930eb5": "Thêm dự án khác từ máy đã chọn.",
           "39bd249b3a": "Thêm dự án",
           "0f8aba944c": "Đi đến thư mục rồi nhấp Chọn."
         },
@@ -8421,7 +8421,7 @@
         },
         "AddRepoSteps": {
           "569326d9cc": "Chọn thư mục",
-          "a93ef169b5": "Chọn thư mục trên máy chủ",
+          "a93ef169b5": "Chọn thư mục trên máy",
           "3d4acbe693": "URL Git",
           "5b2ea674b1": "Nhập URL Git và chọn nơi clone.",
           "c05f88a31f": "Clone từ URL",
@@ -8460,7 +8460,7 @@
           "95548e33bf": "Chọn thư mục cha...",
           "632b456b1b": "Thay đổi",
           "afaf54f245": "Đổi thư mục cha",
-          "f520f83a97": "Chọn thư mục trên máy chủ",
+          "f520f83a97": "Chọn thư mục trên máy",
           "134e37f711": "Vị trí",
           "b589b77997": "Đi đến thư mục rồi nhấp Chọn."
         },
@@ -8487,7 +8487,7 @@
           "e52454b7f6": "Mở dạng thư mục",
           "05b33a17a9": "Hủy",
           "8fba4b8cbb": "Thư mục này không phải kho mã Git. Bạn vẫn dùng được trình sửa tệp, terminal và tìm kiếm, nhưng không có tính năng Git.",
-          "c49fb13492": "Không thêm được thư mục trên máy chủ này",
+          "c49fb13492": "Không thêm được thư mục trên máy này",
           "9a766f33ac": "Đã kiểm tra đường dẫn này trên máy SSH.",
           "79fd02cf5f": "Đã kiểm tra đường dẫn này trên {{hostName}}.",
           "8851b77327": "Đã kiểm tra đường dẫn này trên máy.",
@@ -8683,15 +8683,15 @@
           "poppedOut": "Ẩn workspace đã tách cửa sổ"
         },
         "sidebarHostOptions": {
-          "3e102f111c": "Mọi máy chủ",
-          "hosts": "Máy chủ",
-          "visibleHosts_other": "{{count}} máy chủ",
-          "visibleHosts_one": "{{count}} máy chủ"
+          "3e102f111c": "Mọi máy",
+          "hosts": "Máy",
+          "visibleHosts_other": "{{count}} máy",
+          "visibleHosts_one": "{{count}} máy"
         },
         "SidebarWorkspaceOptionsMenu": {
-          "hosts": "Máy chủ",
+          "hosts": "Máy",
           "selectionSection": "Lựa chọn",
-          "allHostsDetail": "Hiện mọi máy chủ",
+          "allHostsDetail": "Hiện mọi máy",
           "configuredSshHost": "SSH đã cấu hình",
           "projectSshHost": "Dự án qua SSH",
           "activeRuntimeHost": "Mặc định cho dự án mới",
@@ -8726,7 +8726,7 @@
           "ca4d3c522e": "Issue Linear",
           "jiraIssue": "Issue Jira",
           "91dfc653e8": "Issue GitHub",
-          "host": "Máy chủ",
+          "host": "Máy",
           "cc17bd443b": "Chi tiết",
           "e029a2d775": "Trạng thái",
           "c2c7a45cda": "Không",
@@ -8939,7 +8939,7 @@
           "groupCreateFailed": "Không tạo được nhóm",
           "groupCreateFailedDesc": "Orca không xác nhận được nhóm mới với máy của dự án. Kiểm tra lại các nhóm sau khi kết nối lại rồi mới thử lại.",
           "groupRenameFailed": "Không đổi tên được nhóm",
-          "groupRenameFailedDesc": "Orca chưa xác nhận được tên mới với máy chủ của nhóm. Kiểm tra lại sau khi kết nối.",
+          "groupRenameFailedDesc": "Orca chưa xác nhận được tên mới với máy của nhóm. Kiểm tra lại sau khi kết nối lại.",
           "failedNestWorkspace": "Không lồng được workspace",
           "sidebarRowMissing": "Đích không còn tồn tại",
           "failedUnnestWorkspace": "Không tách được workspace",
@@ -8981,11 +8981,11 @@
           "remoteRuntimeUnsupported": "Không thể mở đường dẫn này bằng ứng dụng trên máy.",
           "remoteRuntimeUnsupportedDetail": "Chuyển sang workspace trên máy hoặc qua SSH rồi thử lại.",
           "sshTargetNotFound": "Máy SSH không còn khả dụng.",
-          "sshTargetNotFoundDetail": "Làm mới workspace hoặc kết nối lại máy chủ rồi thử.",
+          "sshTargetNotFoundDetail": "Làm mới workspace hoặc kết nối lại với máy đó rồi thử lại.",
           "sshTargetInvalid": "Cấu hình máy SSH chưa đầy đủ.",
           "sshTargetInvalidDetail": "Sửa hoặc kết nối lại máy SSH rồi thử.",
           "sshAliasRequired": "Trình soạn thảo này cần bí danh cấu hình SSH cho máy này.",
-          "sshAliasRequiredDetail": "Thêm bí danh Host cho {{host}}:{{port}} vào cấu hình SSH trên máy, kết nối lại workspace rồi thử.",
+          "sshAliasRequiredDetail": "Thêm bí danh Host cho {{host}}:{{port}} vào cấu hình SSH trên máy tính này, kết nối lại workspace rồi thử lại.",
           "remoteEditorUnsupported": "Ứng dụng này không mở được workspace SSH.",
           "remoteEditorUnsupportedDetail": "Chọn VS Code, Cursor hoặc Zed, hoặc dùng ứng dụng trên máy.",
           "remoteEditorHint": "Chỉ VS Code, Cursor và Zed mở được thư mục trên máy SSH.",
@@ -9020,7 +9020,7 @@
           "2f80cd4b97": "Đang hiện…",
           "e64b81d3a9": "Hiện",
           "d40d436fc2": "Không đổi được trạng thái hiển thị worktree. Thử lại.",
-          "unsupportedHost": "Máy chủ này không hỗ trợ cài đặt hiển thị worktree theo nguồn. Cập nhật Orca trên máy chủ để đổi.",
+          "unsupportedHost": "Máy này không hỗ trợ cài đặt hiển thị worktree theo nguồn. Cập nhật Orca trên máy này để đổi cài đặt này.",
           "search": "Tìm worktree ẩn",
           "noMatches": "Không có worktree phù hợp",
           "noneFound": "Không tìm thấy worktree ngoài Orca",
@@ -9087,7 +9087,7 @@
             "drop": {
               "669e12dd97": "Thư mục trên máy và kho mã Git",
               "ffc769ca29": "Thả thư mục để thêm dự án",
-              "740e8d0d46": "Dùng Thêm dự án cho đường dẫn trên máy chủ",
+              "740e8d0d46": "Dùng Thêm dự án cho đường dẫn trên máy",
               "e344666fb8": "Runtime máy chủ đang chạy",
               "d0f8943f8b": "Đang chuẩn bị bước thêm dự án",
               "18d3cf40e9": "Đang kiểm tra thư mục",
@@ -9102,15 +9102,15 @@
               "c460fecc4a": "Không cho một số workspace ngủ được",
               "8bc3fc0671": "Không cho workspace ngủ được",
               "legacy": {
-                "unverified": "Môi trường máy chủ cũ chưa xác nhận được terminal đã dừng. Workspace vẫn mở; cập nhật máy chủ rồi thử."
+                "unverified": "Runtime cũ trên máy chưa xác nhận được terminal đã dừng. Workspace vẫn mở; cập nhật Orca trên máy đó rồi thử lại."
               },
               "twin": {
-                "unattributed": "Orca không xác định được máy chủ chạy terminal của workspace này nên vẫn giữ workspace mở. Kết nối lại các máy chủ rồi thử."
+                "unattributed": "Orca không xác định được máy chạy terminal của workspace này nên vẫn giữ workspace mở. Kết nối lại với các máy đó rồi thử lại."
               },
               "host": {
-                "unverified": "Máy chủ chưa xác nhận được terminal đã dừng. Workspace vẫn mở; kiểm tra kết nối rồi thử lại."
+                "unverified": "Máy chưa xác nhận được terminal đã dừng. Workspace vẫn mở; kiểm tra kết nối rồi thử lại."
               },
-              "retry": "Workspace vẫn mở. Thử lại; nếu lỗi tiếp diễn, kiểm tra kết nối máy chủ.",
+              "retry": "Workspace vẫn mở. Thử lại; nếu lỗi tiếp diễn, kiểm tra kết nối với máy.",
               "chat": {
                 "partial": "Máy không xác nhận được cuộc trò chuyện đã dừng. Các khung khác có thể đã đóng; kiểm tra kết nối rồi thử lại."
               },
@@ -9122,10 +9122,10 @@
         },
         "useAddRepoCloneFlow": {
           "4d0013cc93": "Đã clone kho mã",
-          "0dc4d1b657": "Nhập đường dẫn trên máy chủ để đặt nơi clone."
+          "0dc4d1b657": "Nhập đường dẫn trên máy để chọn nơi clone."
         },
         "useAddRepoLocalFolderFlow": {
-          "7ab10e4974": "Dùng đường dẫn trên máy chủ để thêm dự án từ máy từ xa.",
+          "7ab10e4974": "Dùng đường dẫn trên máy từ xa để thêm dự án từ máy đó.",
           "skippedBatchFolders": "Đã bỏ qua một số thư mục",
           "skippedBatchFoldersDescription": "Thêm riêng các thư mục bị bỏ qua để xem hoặc xác nhận.",
           "stoppedByHostChange": "Chưa thêm “{{folder}}” vì bạn đã chọn máy khác."
@@ -9138,11 +9138,11 @@
         "useSidebarProjectDrop": {
           "f34a286c0d": "Không thêm được thư mục đã thả.",
           "451a4638db": "Thả thư mục để thêm làm dự án.",
-          "5ccb56c7be": "Dùng Thêm dự án để nhập đường dẫn trên máy chủ.",
+          "5ccb56c7be": "Dùng Thêm dự án để nhập đường dẫn trên máy.",
           "849ef13dc0": "Không thể kéo thả thư mục trên máy vào môi trường máy chủ.",
           "c0315153d1": "Mỗi lần chỉ thả một thư mục.",
           "windowsDriveOnWslHost": "Thư mục trên ổ Windows nằm trên máy này, không nằm trong {{value0}}.",
-          "windowsDriveOnWslHostDescription": "Git trong WSL chạy chậm trên ổ Windows. Chọn máy này làm máy chủ để thêm, hoặc thả thư mục từ \\wsl.localhost\\{{value0}}."
+          "windowsDriveOnWslHostDescription": "Git trong WSL chạy chậm trên ổ Windows. Trong mục Máy, chọn máy tính này để thêm thư mục, hoặc thả thư mục từ \\\\wsl.localhost\\{{value0}}."
         },
         "workspace": {
           "status": {
@@ -9199,7 +9199,7 @@
           "expiresIn": "Cache prompt hết hạn sau {{time}}"
         },
         "HostRenameDialog": {
-          "1a2b3c4d5e": "Đổi tên máy chủ",
+          "1a2b3c4d5e": "Đổi tên máy",
           "2b3c4d5e6f": "Nhãn này chỉ hiện trên máy này. Để trống để dùng tên mặc định.",
           "3c4d5e6f7a": "Tên hiển thị",
           "4d5e6f7a8b": "Đặt lại mặc định",
@@ -9212,13 +9212,13 @@
           "2c29e2de68": "Kết nối thất bại",
           "bf07aee59e": "Ngắt kết nối thất bại",
           "7f1a2b3c4d": "Có thể kết nối {{value0}}",
-          "4f2c8a9b10": "Thao tác máy chủ {{value0}}",
-          "6b7c8d9e10": "Thao tác máy chủ",
+          "4f2c8a9b10": "Thao tác với máy {{value0}}",
+          "6b7c8d9e10": "Thao tác với máy",
           "8d1e2f3a4b": "Đổi tên…",
           "59b553e2aa": "Ngắt kết nối",
           "2d3e4f5a6b": "Kiểm tra kết nối",
-          "3c4d5e6f7a": "Quản lý máy chủ…",
-          "6e7f8a9b0c": "Xóa máy chủ…",
+          "3c4d5e6f7a": "Quản lý máy…",
+          "6e7f8a9b0c": "Xóa máy…",
           "repair": "Ghép nối lại…"
         },
         "LinearAgentSkillSetupPrompt": {
@@ -9227,7 +9227,7 @@
           "dontShowAgain": "Không hiện lại",
           "missingSkill": "Thiếu skill Agent Linear.",
           "title": "Thiết lập skill Agent Linear",
-          "remoteCopy": "Thiết lập này cài trên máy chủ; môi trường Agent từ xa có thể cần cài riêng.",
+          "remoteCopy": "Thiết lập này cài trên máy; môi trường Agent từ xa có thể cần cài riêng.",
           "hostCopy": "Cài để Agent trên máy nhận bàn giao từ tác vụ Linear liên kết.",
           "dismiss": "Bỏ qua thiết lập skill Agent Linear",
           "setup": "Thiết lập",
@@ -9261,7 +9261,7 @@
           "f4a5b6c7d8": "Không cập nhật được issue Linear {{value0}}.",
           "a5b6c7d8e9": "Không đồng bộ được issue Linear {{value0}}.",
           "b6c7d8e9f0": "Không hoàn tất được đồng bộ trạng thái tác vụ.",
-          "f0a1b2c3d4": "Bỏ qua issue Linear {{value0}} vì workspace này nằm trên nhiều máy chủ.",
+          "f0a1b2c3d4": "Bỏ qua issue Linear {{value0}} vì workspace này nằm trên nhiều máy.",
           "c7d8e9f0a1": "Đã cập nhật {{value0}}",
           "d8e9f0a1b2": "Đã bỏ qua {{value0}}",
           "e9f0a1b2c3": "{{value0}} thất bại"
@@ -9289,7 +9289,7 @@
         },
         "NoticeHostGlyph": {
           "hostDisconnected": "{{hostName}} mất kết nối",
-          "sshHostProject": "Dự án trên máy chủ SSH {{hostName}}",
+          "sshHostProject": "Dự án trên máy SSH {{hostName}}",
           "localHostProject": "Dự án trên máy này",
           "runtimeHostProject": "Dự án trên {{hostName}}"
         },
@@ -9307,18 +9307,18 @@
         },
         "useAddRepoHostSelection": {
           "connectionFailed": "Kết nối SSH thất bại.",
-          "wslConnectionFailed": "Không khởi động được máy chủ WSL."
+          "wslConnectionFailed": "Không khởi động được máy WSL."
         },
         "AddRemoteHostDialog": {
-          "sshHostRequired": "Cần tên máy chủ hoặc bí danh trong cấu hình SSH.",
+          "sshHostRequired": "Cần tên máy hoặc bí danh trong cấu hình SSH.",
           "sshPortInvalid": "Cổng phải từ 1 đến 65535.",
           "sshSaved": "Đã thêm máy SSH.",
-          "sshSaveFailed": "Không thêm được máy chủ SSH.",
+          "sshSaveFailed": "Không thêm được máy SSH.",
           "serverSaved": "Đã thêm máy chủ từ xa.",
           "serverAlreadyPaired": "Máy chủ này đã được ghép nối với tên {{value0}}; đã cập nhật kết nối.",
           "serverSaveFailed": "Không thêm được máy chủ từ xa.",
           "serverTitle": "Thêm máy chủ từ xa",
-          "sshTitle": "Thêm máy chủ SSH",
+          "sshTitle": "Thêm máy SSH",
           "serverDescription": "Ghép nối với Orca trên máy khác cùng mạng.",
           "serverRunsAsYou": "Thiết bị này có thể chạy lệnh bằng quyền của bạn trên máy chủ này.",
           "sshDescription": "Thêm máy cố định mà bạn có thể đăng nhập qua SSH.",
@@ -9329,7 +9329,7 @@
           "save": "Lưu",
           "label": "Nhãn",
           "sshLabelPlaceholder": "Máy dev",
-          "sshHost": "Máy chủ hoặc bí danh",
+          "sshHost": "Tên máy hoặc bí danh",
           "username": "Tên người dùng",
           "port": "Cổng",
           "identityFile": "Tệp khóa",
@@ -9346,16 +9346,16 @@
           "sshTunnelHelp": "Nếu không, liên kết này sẽ trỏ về chính thiết bị này và không xác định được máy kia.",
           "loopbackBlocked": "Bật tùy chọn đường hầm SSH hoặc tạo liên kết mới bằng địa chỉ Tailscale hay LAN của máy kia.",
           "sshConfigPickerLoadFailed": "Không đọc được ~/.ssh/config.",
-          "sshConfigPickerResolveFailed": "Không đọc được máy chủ trong cấu hình SSH.",
+          "sshConfigPickerResolveFailed": "Không xác định được thông tin máy đó từ cấu hình SSH.",
           "sshConfigPickerRestartRequired": "Khởi động lại Orca để áp dụng cập nhật bộ chọn cấu hình SSH.",
           "sshConfigPickerFilled": "Đã điền từ {{value0}}. Kiểm tra và lưu.",
           "sshConfigPickerTitle": "Chọn từ ~/.ssh/config",
           "sshConfigPickerImportDescription": "Chọn một máy để điền biểu mẫu, hoặc thêm mọi máy mới vào danh sách máy của Orca.",
-          "sshConfigPickerFilter": "Lọc máy chủ…",
-          "sshConfigPickerHostsLabel": "Máy chủ trong cấu hình SSH",
+          "sshConfigPickerFilter": "Lọc máy…",
+          "sshConfigPickerHostsLabel": "Máy trong cấu hình SSH",
           "sshConfigPickerLoading": "Đang đọc ~/.ssh/config…",
-          "sshConfigPickerEmpty": "Không có máy chủ trong ~/.ssh/config",
-          "sshConfigPickerNoMatch": "Không có máy chủ khớp",
+          "sshConfigPickerEmpty": "Không có máy trong ~/.ssh/config",
+          "sshConfigPickerNoMatch": "Không có máy phù hợp",
           "sshConfigPickerEmptyHint": "Thêm mục Host ở đó, hoặc quay lại và nhập thủ công.",
           "sshConfigPickerNoMatchHint": "Thử bộ lọc khác, hoặc quay lại nhập thủ công.",
           "sshConfigPickerMoreResults": "Hiện {{value0}} kết quả đầu. Thu hẹp bộ lọc để xem thêm.",
@@ -9363,9 +9363,9 @@
           "sshConfigPickerPreviouslyRemoved": "Đã xóa khỏi Orca",
           "sshConfigPickerBack": "Quay lại",
           "fillFromSshConfig": "Điền từ ~/.ssh/config…",
-          "sshConfigPickerAddingAll": "Đang thêm máy chủ…",
+          "sshConfigPickerAddingAll": "Đang thêm máy…",
           "sshConfigPickerAddAll": "Thêm tất cả ({{value0}})",
-          "sshConfigPickerNoNewHosts": "Không có máy chủ mới để thêm",
+          "sshConfigPickerNoNewHosts": "Không có máy mới để thêm",
           "sshConfigPickerAddAllEmpty": "Thêm tất cả vào Orca",
           "identityFileFromConfigHint": "Để trống để Orca dùng mọi khóa mà ~/.ssh/config chọn cho {{value0}}. Nhập đường dẫn nếu chỉ muốn dùng một khóa.",
           "sshConfigPickerRetry": "Thử lại",
@@ -9401,9 +9401,9 @@
         "WorktreeCardSshHostControl": {
           "connectFailed": "Kết nối SSH thất bại",
           "removedTooltip": "Máy SSH đã bị xóa — không thể kết nối lại",
-          "removedName": "Máy chủ SSH {{value0}} đã bị xóa",
-          "connectedTooltip": "Dự án trên máy chủ SSH",
-          "connectedName": "Dự án trên máy chủ SSH {{value0}}",
+          "removedName": "Máy SSH {{value0}} đã bị xóa",
+          "connectedTooltip": "Dự án trên máy SSH",
+          "connectedName": "Dự án trên máy SSH {{value0}}",
           "connectingName": "Đang kết nối máy SSH {{value0}}",
           "authFailedName": "Kết nối lại máy SSH {{value0}} — xác thực thất bại",
           "retryName": "Kết nối lại SSH tới {{value0}}",
@@ -9438,7 +9438,7 @@
           "other": "Vị trí khác",
           "custom": "Vị trí tùy chỉnh",
           "otherPath": "Ngoài các nguồn đã liệt kê",
-          "invalidPath": "Nhập đường dẫn tuyệt đối trên máy chủ này.",
+          "invalidPath": "Nhập đường dẫn tuyệt đối trên máy này.",
           "duplicatePath": "Vị trí này đã có trong danh sách.",
           "limit": "Xóa một vị trí tùy chỉnh trước khi thêm vị trí khác.",
           "sources": "Nguồn",
@@ -9499,7 +9499,7 @@
         "AddWslHostFormPanel": {
           "startingDistro": "Đang khởi động {{distro}}…",
           "wsl1": "WSL 1 · không hỗ trợ",
-          "added": "Đã là máy chủ",
+          "added": "Đã là máy WSL",
           "running": "Đang chạy",
           "stopped": "Đã dừng",
           "title": "Thêm bản phân phối WSL",
@@ -9512,7 +9512,7 @@
           "addingHint": "Đang cài và khởi động máy chủ Orca trong bản phân phối. Lần đầu có thể mất một phút.",
           "adding": "Đang thiết lập…",
           "startAndAdd": "Khởi động và thêm",
-          "add": "Thêm máy chủ",
+          "add": "Thêm máy",
           "refresh": "Làm mới",
           "wsl1Reason": "WSL 1 không chạy được máy Orca; chuyển đổi bằng {{command}}",
           "noWsl2Title": "Không tìm thấy bản phân phối WSL 2",
@@ -9529,8 +9529,8 @@
           "idle": "Đang chờ",
           "failed": "Khởi động thất bại",
           "kind": "Bản phân phối WSL",
-          "serverFilesMissing": "Bản Orca này không chạy được máy chủ WSL (thiếu tệp máy chủ).",
-          "serverFilesMissingShort": "Bản này không chạy được máy chủ WSL",
+          "serverFilesMissing": "Bản Orca này không chạy được máy WSL (thiếu tệp máy chủ).",
+          "serverFilesMissingShort": "Bản này không chạy được máy WSL",
           "removalPending": "Chưa xóa xong",
           "notConnected": "Chưa kết nối",
           "paused": "Máy WSL đang tạm dừng trong bản dựng này. Máy đã lưu và dự án của chúng vẫn chạy; việc thêm máy và chuyển dự án sang đang tạm dừng.",
@@ -9609,7 +9609,7 @@
           "localMac": "Mac cục bộ",
           "localLinux": "Linux cục bộ",
           "thisComputer": "Máy tính này",
-          "host": "Máy chủ"
+          "host": "Máy"
         },
         "workspaceBoardStatus": {
           "todo": "Cần làm",
@@ -9795,13 +9795,13 @@
           "a7b1e3c5d2": "Xóa khóa",
           "usageTracking": "Cấu hình theo dõi mức sử dụng MiniMax cho tài khoản.",
           "credentialsNotSet": "Chưa đặt thông tin đăng nhập",
-          "selectedEndpointStorage": "Lưu trên máy và chỉ gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng.",
+          "selectedEndpointStorage": "Lưu cục bộ và gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng.",
           "endpointOverseas": "Nước ngoài (platform.minimax.io)",
           "endpointChina": "Trung Quốc (platform.minimax.cn / minimaxi.com)",
           "openSelectedConsole": "Mở {{url}} trong trình duyệt và đăng nhập.",
-          "cookieSelectedEndpoint": "Lưu trên máy và chỉ gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng.",
+          "cookieSelectedEndpoint": "Lưu cục bộ và gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng.",
           "copySelectedConsoleCookie": "Mở bảng điều khiển đã chọn, đăng nhập, rồi sao chép header Cookie từ DevTools (Network → yêu cầu remains → Cookie).",
-          "apiKeySelectedEndpoint": "Dán API key từ bảng điều khiển MiniMax → API keys. Khóa lưu trên máy và chỉ gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng. API key được ưu tiên hơn cookie.",
+          "apiKeySelectedEndpoint": "Dán API key từ bảng điều khiển MiniMax → API keys. Khóa được lưu cục bộ và gửi đến máy chủ MiniMax đã chọn để cập nhật mức sử dụng. API key được ưu tiên hơn cookie.",
           "apiKeyInstructions": "Sao chép khóa trong MiniMax → API keys. Khóa được ưu tiên hơn cookie cho đến khi chọn Xóa khóa.",
           "opencodeGo": {
             "apiKey": {
@@ -9860,7 +9860,7 @@
           "ed3e110e61": "đã phát hiện",
           "03e1a5081a": "trên {{value0}}",
           "25a41a9aad": "Phát hiện lại Agent đã cài trên máy chủ này",
-          "remoteDetectionFailed": "Không phát hiện được Agent đã cài. Kiểm tra kết nối máy chủ rồi thử lại.",
+          "remoteDetectionFailed": "Không phát hiện được Agent đã cài. Kiểm tra kết nối với máy rồi thử lại.",
           "retryDetection": "Thử lại",
           "02e0143be5": "Đã cài đặt",
           "f9f127d664": "Tùy chỉnh tệp thực thi, tham số khởi chạy và môi trường.",
@@ -9976,8 +9976,8 @@
           "8f22b7580d": "Đã tạo hồ sơ \"{{value0}}\".",
           "c0f85056d9": "Hồ sơ trình duyệt trên máy chủ Orca này.",
           "86b7c83fee": "Máy tính này",
-          "6480776a03": "Hồ sơ trình duyệt trên máy chủ đã chọn.",
-          "5e19a692f7": "Máy chủ",
+          "6480776a03": "Hồ sơ trình duyệt trên máy đã chọn.",
+          "5e19a692f7": "Máy",
           "e4aaf8051b": "menu thanh công cụ.",
           "cd47bc9622": "Chọn hồ sơ mặc định cho tab mới. Nhập cookie và đổi hồ sơ từng tab qua",
           "aa1074bfe9": "Quản lý hồ sơ và nhập cookie từ Chrome, Edge, Comet hoặc trình duyệt khác.",
@@ -10161,7 +10161,7 @@
           "statusManagedByMacOS": "Do macOS quản lý",
           "connectionTestInvalidTarget": "Nhập tên máy hoặc IP LAN riêng và cổng từ 1 đến 65535.",
           "connectionTestTimeout": "Hết thời gian kết nối. Kiểm tra máy đích, dịch vụ và quyền Mạng cục bộ trên macOS.",
-          "connectionTestRefused": "Máy chủ phản hồi nhưng cổng từ chối kết nối.",
+          "connectionTestRefused": "Máy phản hồi nhưng cổng từ chối kết nối.",
           "connectionTestUnreachable": "Không kết nối được máy đích.",
           "connectionTestUnresolved": "Không phân giải được tên máy.",
           "connectionTestUnsupported": "Chỉ thử được kết nối trong ứng dụng macOS.",
@@ -10170,7 +10170,7 @@
           "connectionTestDescription": "Nhập dịch vụ trên thiết bị khác trong mạng nội bộ để thử truy cập từ công cụ terminal.",
           "connectionTestLastVerified": "Xác minh lần cuối",
           "connectionTestNotYetVerified": "Chưa lưu lần kiểm tra thành công nào.",
-          "connectionTestHost": "Máy chủ",
+          "connectionTestHost": "Máy",
           "connectionTestPort": "Cổng",
           "connectionTestRunning": "Đang kiểm tra...",
           "appStatus": "Ứng dụng: ",
@@ -10309,7 +10309,7 @@
           "6f33c2a32f": "Tự xuống dòng trong diff"
         },
         "AdvancedNetworkSettingsSection": {
-          "33ee3ca3af": "Không bắt buộc. Ngăn cách máy chủ bằng dấu phẩy, chấm phẩy hoặc xuống dòng.",
+          "33ee3ca3af": "Không bắt buộc. Phân cách các địa chỉ máy bằng dấu phẩy, dấu chấm phẩy hoặc xuống dòng.",
           "0adfce9fa7": "Hỗ trợ URL http, https, socks, socks4 và socks5.",
           "1e214e265a": "Để trống để dùng cài đặt hệ thống và biến proxy được kế thừa.",
           "823e0f15b1": "URL proxy cho yêu cầu mạng của Orca và tiến trình terminal cục bộ.",
@@ -10881,14 +10881,14 @@
           "ee5a290616": "Mở dưới dạng thư mục. Không dùng được tính năng Git trong workspace này.",
           "323debba71": "Loại:",
           "hostSetupBlockedVersion": "Phiên bản máy chủ Orca không tương thích",
-          "hostSetupMissingCapability": "Cập nhật Orca trên máy chủ để thiết lập dự án",
+          "hostSetupMissingCapability": "Cập nhật Orca trên máy này để thiết lập dự án",
           "cloneUrlPlaceholder": "URL kho mã",
           "setupKindGit": "Kho mã Git",
           "setupKindFolder": "Thư mục",
           "settingUpHost": "Đang nhập...",
           "cloningHost": "Đang clone...",
           "499a437335": "Danh tính",
-          "hostSetupCheckingCapability": "Đang kiểm tra khả năng máy chủ",
+          "hostSetupCheckingCapability": "Đang kiểm tra khả năng của máy",
           "cloneFromUrl": "Clone từ URL",
           "existingFolder": "Thư mục hiện có",
           "nestedHostLabel": "{{value0}} qua {{value1}}",
@@ -10972,16 +10972,16 @@
           "0c55a47480": "Cần tên và mã ghép.",
           "e6410d72c3": "Không tải được runtime.",
           "4b5c6d7e8f": "Máy chủ chưa báo khả năng",
-          "hostModelCapabilityUnknown": "Hỗ trợ máy chủ: đang kiểm tra",
-          "hostModelCapabilitySupported": "Hỗ trợ máy chủ: sẵn sàng",
-          "hostModelCapabilityMissing": "Hỗ trợ máy chủ: cập nhật để dùng {{value0}}",
+          "hostModelCapabilityUnknown": "Hỗ trợ tính năng theo máy: đang kiểm tra khả năng của máy chủ",
+          "hostModelCapabilitySupported": "Hỗ trợ tính năng theo máy: sẵn sàng",
+          "hostModelCapabilityMissing": "Hỗ trợ tính năng theo máy: cập nhật máy chủ để dùng {{value0}}",
           "hostModelCapabilityProjectSetup": "thiết lập dự án",
           "hostModelCapabilityTaskSourceContext": "ngữ cảnh nguồn tác vụ",
           "hostModelCapabilityWorkspaceRunContext": "ngữ cảnh chạy workspace",
           "serverConnected": "Đã kết nối",
           "serverWorkspaceWindowClosed": "Cửa sổ workspace đã đóng",
           "serverRuntimeUnavailable": "Orca không khả dụng",
-          "serverRuntimeUnavailableDescription": "Đã kết nối SSH nhưng runtime Orca không phản hồi. Máy chủ có thể vẫn đang chạy.",
+          "serverRuntimeUnavailableDescription": "Đã kết nối SSH nhưng runtime Orca không phản hồi. Máy đó có thể vẫn đang chạy.",
           "serverChecking": "Đang kiểm tra…",
           "serverReconnecting": "Đang kết nối lại",
           "serverDisconnected": "Mất kết nối",
@@ -10998,7 +10998,7 @@
           "repair": "Ghép nối lại…",
           "serverAccessRevoked": "Đã thu hồi quyền",
           "pairedTwice": "Cùng máy chủ với {{value0}}, bị ghép nối hai lần. Xóa một bản để sửa được dự án của nó.",
-          "serverReplaced": "{{value0}} không phải máy chủ Orca mà máy này đã ghép nối: Orca kết nối tới máy đó bằng người dùng SSH khác, hoặc máy chủ đã được cài lại. Mở menu ⋯ tại đây, chọn Quên…, rồi kết nối máy SSH để ghép nối với máy chủ hiện tại.",
+          "serverReplaced": "{{value0}} không phải máy chủ Orca mà máy tính này đã ghép nối: Orca kết nối tới máy đó bằng người dùng SSH khác, hoặc máy chủ đã được cài lại. Mở menu ⋯ tại đây, chọn Quên…, rồi kết nối máy SSH để ghép nối với máy chủ hiện tại.",
           "connectedNewProjectsRowMenuHint": "Đã kết nối với {{value0}}. Để mặc định tạo dự án mới ở đó, chọn Mở dự án mới ở đây trong menu ⋯ của máy chủ đó.",
           "removeDefaultServerRowMenuBlocked": "Máy chủ này là máy mặc định cho dự án mới. Đổi mặc định từ menu ⋯ của một máy chủ trước khi xóa.",
           "actionErrors": {
@@ -11108,7 +11108,7 @@
           "tasksDescription": "Kết nối nhà cung cấp, cài skill Linear và chọn mục hiện trong Tác vụ.",
           "remoteServersDescription": "Làm việc trên máy khác ngay từ đây.",
           "noSettingsFoundForQuery": "Không tìm thấy cài đặt nào cho \"{{value0}}\"",
-          "045db77e21": "Máy chủ SSH",
+          "045db77e21": "Máy SSH",
           "c0900fa64a": "Nguồn tác vụ",
           "129ae9859c": "Trình giả lập di động",
           "022effa46f": "Máy chủ Orca từ xa",
@@ -11227,25 +11227,25 @@
           "683e781027": "Cấu hình sẵn mới"
         },
         "SshPane": {
-          "c0f1c80166": "Chưa cấu hình máy chủ SSH.",
+          "c0f1c80166": "Chưa cấu hình máy SSH.",
           "f495689b82": "Nhập thất bại",
           "68c13b4589": "Kiểm tra thất bại",
           "81d08bcddf": "Kết nối thành công",
           "a43de1d3ee": "Ngắt kết nối thất bại",
           "e95d5ae10e": "Kết nối thất bại",
-          "c2a69510e3": "Không xóa được máy chủ",
-          "a0237eb1ca": "Đã xóa máy chủ",
-          "2227ce47b6": "Không lưu được máy chủ",
-          "f602009125": "Đã thêm máy chủ",
-          "b4ba0ce33d": "Đã cập nhật máy chủ",
+          "c2a69510e3": "Không xóa được máy",
+          "a0237eb1ca": "Đã xóa máy",
+          "2227ce47b6": "Không lưu được máy",
+          "f602009125": "Đã thêm máy",
+          "b4ba0ce33d": "Đã cập nhật máy",
           "4db9afce1c": "Cổng phải từ 1 đến 65535",
-          "0e5aa04161": "Cần tên máy chủ hoặc alias SSH",
-          "f1fc50dad2": "Không tải được máy chủ SSH",
+          "0e5aa04161": "Cần tên máy hoặc bí danh SSH",
+          "f1fc50dad2": "Không tải được máy SSH",
           "0cda732f43": "Kiểm tra kết nối thất bại",
           "syncedServerSingular": "Đã đồng bộ {{count}} máy chủ",
           "syncedServerPlural": "Đã đồng bộ {{count}} máy chủ",
           "noFilterMatch": "Không có máy nào khớp.",
-          "addHost": "Thêm máy chủ",
+          "addHost": "Thêm máy",
           "alreadyInSync": "~/.ssh/config đã đồng bộ"
         },
         "SshPassphraseDialog": {
@@ -11292,12 +11292,12 @@
           "bulkConnectedPlural": "{{count}} máy đang kết nối. Terminal từ xa của các máy này sẽ bị đóng.",
           "remove": "Xóa",
           "removing": "Đang xóa",
-          "916f480036": "Xóa máy chủ SSH"
+          "916f480036": "Xóa máy SSH"
         },
         "SshTargetForm": {
           "fea9cb402e": "Hủy",
           "feae1d1e69": "Tùy chọn. Tương đương ProxyJump / ssh -J.",
-          "b2ab248ded": "Máy chủ trung gian",
+          "b2ab248ded": "Máy trung gian",
           "3b01ca44a0": "Không bắt buộc. Dùng để chuyển tiếp qua máy trung gian (ví dụ Cloudflare Access, ProxyCommand).",
           "f42d844544": "VD: cloudflared access ssh --hostname %h",
           "c7d0e18ecb": "Lệnh proxy",
@@ -11305,10 +11305,10 @@
           "d6a5f2ee5c": "/.SSH/id_ed25519 (để trống cho Agent SSH)",
           "c94cfa634c": "Cổng",
           "dc1dc52aaa": "Tên người dùng",
-          "ce370ce674": "Máy chủ hoặc alias *",
+          "ce370ce674": "Tên máy hoặc bí danh *",
           "298de87a88": "Nhãn",
           "8c922dffba": "Dùng lại kết nối SSH để thiết lập nhanh hơn",
-          "53e9aabfc0": "Dùng ghép nối OpenSSH khi có. Tắt nếu máy chủ có giới hạn SSH riêng.",
+          "53e9aabfc0": "Dùng multiplexing của OpenSSH khi có. Tắt nếu máy có giới hạn SSH riêng.",
           "proxyConnectionReuse": "Dùng chung một kết nối proxy",
           "proxyConnectionReuseHelp": "Kết nối nhanh hơn qua máy ProxyCommand hoặc ProxyJump chậm. Chỉ bật nếu ssh_config không dựa vào quy tắc Match hoặc %h riêng cho từng máy.",
           "reconnectOnLaunch": "Kết nối lại khi mở Orca",
@@ -11318,12 +11318,12 @@
           "allowRemoteCliControlPausedBadge": "Đã tạm dừng",
           "allowRemoteCliControlPausedGlobal": "Tạm dừng do định tuyến \"Thiết bị này\".",
           "allowRemoteCliControlPausedHost": "Tạm dừng khi máy này dùng thiết bị này.",
-          "editTitle": "Sửa máy chủ SSH",
-          "addTitle": "Thêm máy chủ SSH",
+          "editTitle": "Sửa máy SSH",
+          "addTitle": "Thêm máy SSH",
           "editDescription": "Cập nhật kết nối của máy này. Thay đổi áp dụng ở lần kết nối sau.",
           "addDescription": "Thêm máy có thể đăng nhập lâu dài qua SSH.",
           "editingPrefix": "Đang sửa",
-          "addHost": "Thêm máy chủ",
+          "addHost": "Thêm máy",
           "bc9854a353": "Máy chủ của tôi",
           "8349b7b4fa": "Tệp khóa",
           "92ea40234c": "Lưu thay đổi"
@@ -11858,11 +11858,11 @@
             "9c4d5f0894": "trình quản lý",
             "c690a15849": "tài nguyên",
             "81ef5abc2f": "Xem CPU, bộ nhớ, terminal và dung lượng đĩa workspace từ thanh trạng thái.",
-            "fe192b060e": "máy chủ",
+            "fe192b060e": "máy",
             "f4997e0f8a": "kết nối",
             "a278406ed5": "từ xa",
             "6ecad74eb3": "SSH",
-            "f17d66d0d2": "Hiện trạng thái kết nối máy chủ từ xa trên thanh trạng thái.",
+            "f17d66d0d2": "Hiện trạng thái kết nối máy từ xa trên thanh trạng thái.",
             "35565867cb": "Moonshot",
             "de586def95": "gói đăng ký",
             "00a028f25f": "sử dụng",
@@ -11949,7 +11949,7 @@
             "fb2353b8dd": "Tên app trên thanh tiêu đề",
             "4af9002a0c": "Hiện tệp bị Git bỏ qua",
             "b8dc238d07": "Quản lý tài nguyên",
-            "20b33a61c8": "Máy chủ từ xa",
+            "20b33a61c8": "Máy từ xa",
             "40c10c4deb": "Mức sử dụng Codex",
             "19aa904233": "Biểu tượng ứng dụng",
             "9bc701a4d1": "Hiện nút Tác vụ",
@@ -12060,7 +12060,7 @@
             "clientHostedRemote": {
               "remote": "từ xa",
               "client": "ứng dụng",
-              "host": "máy chủ",
+              "host": "máy",
               "desktop": "máy tính",
               "placement": "vị trí"
             },
@@ -12373,7 +12373,7 @@
             "641358460a": "chính tả",
             "d755962089": "gạch chân màu đỏ",
             "projectRuntime": "runtime dự án",
-            "windowsHost": "máy chủ Windows",
+            "windowsHost": "máy Windows",
             "distro": "bản phân phối",
             "execution": "thực thi",
             "externalKeyword": "bên ngoài",
@@ -12514,7 +12514,7 @@
           "name": {
             "search": {
               "title": "Tên máy",
-              "description": "Chọn tên máy tính này sẽ hiện trên thiết bị và máy chủ khác.",
+              "description": "Chọn tên hiển thị của máy tính này trên các thiết bị và máy khác.",
               "machineName": "tên máy",
               "machine": "máy",
               "hostname": "tên máy",
@@ -12647,7 +12647,7 @@
             "0534c76311": "Công tắc chính cho thông báo Orca trên máy tính.",
             "machines": "Máy",
             "machinesDescription": "Chọn máy SSH và máy chủ đã ghép nối được gửi thông báo tới đây.",
-            "host": "máy chủ",
+            "host": "máy",
             "remote": "từ xa",
             "ssh": "SSH",
             "mute": "tắt tiếng",
@@ -12826,7 +12826,7 @@
             "behindUpstream": "chậm hơn upstream",
             "defaultBranch": "branch mặc định",
             "execution": "thực thi",
-            "windowsHost": "máy chủ Windows",
+            "windowsHost": "máy Windows",
             "distro": "bản phân phối",
             "agentRuntime": "runtime Agent",
             "skillRuntime": "runtime skill",
@@ -12892,12 +12892,12 @@
             "8cb870b109": "kiểm tra",
             "7efd17e816": "SSH",
             "96ca5d9a0b": "Kiểm tra kết nối tới máy SSH.",
-            "2cd40ba0d0": "máy chủ",
+            "2cd40ba0d0": "máy",
             "5220501141": "cấu hình",
             "3b12e064a4": "nhập",
-            "7f251a45a8": "Nhập máy chủ từ ~/.ssh/config.",
+            "7f251a45a8": "Nhập máy từ ~/.ssh/config.",
             "f9493b80c0": "máy chủ",
-            "8fb1cc87cc": "máy chủ",
+            "8fb1cc87cc": "máy",
             "09395490af": "mục tiêu",
             "00d1fda01a": "mới",
             "f7b6383aec": "thêm",
@@ -13357,7 +13357,7 @@
           "projectOnThisHost": "Dự án trên máy này",
           "repositorySourceControlAi": "Dự án này kế thừa mặc định AI của Quản lý mã nguồn từ thiết bị này cho đến khi bạn ghi đè.",
           "agentLaunchDefaults": "Máy đã chọn lưu mặc định Agent, lệnh, tham số và biến khởi chạy.",
-          "providerHost": "Máy chủ nhà cung cấp",
+          "providerHost": "Máy quản lý nhà cung cấp",
           "providerAccounts": "Máy quản lý từng tích hợp lưu thông tin đăng nhập và kiểm tra tài khoản của tích hợp đó.",
           "hostCollectionProjectScopes": "Phạm vi lệnh",
           "terminalQuickCommandHostCollections": "Lưu lệnh chung hoặc theo dự án trên máy đã chọn. Lệnh cục bộ cũng dùng được trong workspace từ xa."
@@ -13684,8 +13684,8 @@
         },
         "MachineNameField": {
           "label": "Tên máy",
-          "description": "Thiết bị và máy chủ khác sẽ thấy “{{name}}”. Để trống để dùng tên máy hiện tại.",
-          "pending": "Thiết bị và máy chủ khác sẽ thấy tên này. Để trống để dùng tên máy đã phát hiện.",
+          "description": "Thiết bị và máy khác sẽ thấy “{{name}}”. Để trống thì dùng tên sẵn có của máy tính.",
+          "pending": "Thiết bị và máy khác sẽ thấy tên này. Để trống để dùng tên máy đã phát hiện.",
           "placeholder": "Tự phát hiện"
         },
         "SkillUsageExampleDialog": {
@@ -13764,8 +13764,8 @@
           "updatesDisabledByPolicyHelp": "Nhóm của bạn đã tắt cập nhật Orca.",
           "disabledByHostPolicyHelp": "Quản trị viên máy chủ này đã tắt cập nhật Orca.",
           "devBuildHelp": "Máy chủ này chạy bản dựng phát triển. Cập nhật từ checkout mã nguồn của nó.",
-          "legacyHelp": "Cập nhật Orca trên máy chủ.",
-          "managedOverSshRowMenuHelp": "Máy tính này cập nhật máy chủ này qua SSH. Trong Máy chủ Orca từ xa, chọn Cập nhật Orca trên máy này trong menu ⋯ của nó.",
+          "legacyHelp": "Cập nhật Orca trên máy đang chạy máy chủ.",
+          "managedOverSshRowMenuHelp": "Máy tính này cập nhật máy chủ này qua SSH. Trong Máy chủ Orca từ xa, chọn Cập nhật Orca trên máy này trong menu ⋯ của máy chủ.",
           "olderThanClient": "Cũ hơn ứng dụng này"
         },
         "BrowserLinkRoutingSetting": {
@@ -13928,20 +13928,20 @@
           "destination": "Đích liên kết",
           "loopbackTitle": "Liên kết trỏ về thiết bị này",
           "loopbackDescription": "Liên kết dùng {{endpoint}}, trỏ về thiết bị đang mở chứ không phải máy tạo liên kết.",
-          "identityMismatch": "Máy chủ Orca kết nối được không khớp liên kết",
-          "identityMismatchHelp": "Orca kết nối được {{endpoint}} nhưng máy chủ không khớp liên kết. Tạo liên kết mới trên máy kia.",
+          "identityMismatch": "Máy chạy Orca vừa kết nối không khớp với liên kết truy cập này",
+          "identityMismatchHelp": "Orca kết nối được với {{endpoint}} nhưng máy đó không khớp với liên kết này. Tạo liên kết mới trên máy kia.",
           "invalidLink": "Liên kết truy cập đã hết hiệu lực",
-          "invalidLinkHelp": "Tạo liên kết mới trên máy chủ kia rồi thử lại.",
+          "invalidLinkHelp": "Tạo liên kết mới trên máy kia rồi thử lại.",
           "incompatible": "Phiên bản Orca không tương thích",
-          "incompatibleHelp": "Cập nhật Orca trên thiết bị này và máy chủ kia rồi thử lại.",
+          "incompatibleHelp": "Cập nhật Orca trên thiết bị này và máy kia rồi thử lại.",
           "interrupted": "Kết nối bị gián đoạn",
           "interruptedHelp": "Kết nối bị ngắt khi xác minh. Kiểm tra mạng hoặc SSH tunnel rồi thử lại.",
-          "unavailable": "Không kết nối được máy chủ",
+          "unavailable": "Máy không khả dụng",
           "unavailableHelp": "Đảm bảo Orca đang chạy trên máy kia và mạng hoặc SSH tunnel kết nối được {{endpoint}}.",
           "sshTunnelHelp": "Giữ tunnel hoạt động trong khi dùng kết nối.",
           "cancel": "Hủy",
-          "saveFailed": "Không lưu được máy chủ",
-          "saveFailedHelp": "Đã xác minh máy chủ nhưng Orca không lưu được. Kiểm tra tên và bộ nhớ cài đặt cục bộ rồi thử lại.",
+          "saveFailed": "Không lưu được máy",
+          "saveFailedHelp": "Đã xác minh máy nhưng Orca không lưu được. Kiểm tra tên và bộ nhớ cài đặt cục bộ rồi thử lại.",
           "differentServer": "Liên kết này thuộc máy chủ khác",
           "differentServerHelp": "Liên kết ghép đôi này thuộc máy chủ khác. Hãy tạo liên kết trên máy chủ cần ghép lại.",
           "loopbackRecoveryTunnel": "Trên máy kia, mở Chia sẻ máy này và tạo liên kết cho Thiết bị khác với địa chỉ Tailscale hoặc LAN của máy. Nếu kết nối qua SSH tunnel, bật tùy chọn bên dưới.",
@@ -14009,10 +14009,10 @@
           "signInDescription": "Dùng tài khoản Orca để tải artifact lên và quản lý liên kết công khai.",
           "signInAgain": "Đăng nhập lại",
           "enableStepTitle": "Bật chia sẻ artifact",
-          "enableStepWebDescription": "Mở Cài đặt → Artifacts trong ứng dụng Orca trên máy chủ và bật đăng liên kết.",
+          "enableStepWebDescription": "Trên máy chạy Orca, mở Cài đặt → Artifacts trong ứng dụng Orca và bật đăng liên kết.",
           "enableStepDescription": "Bật “Cho phép đăng liên kết artifact công khai” ở trên.",
           "allowPublishing": "Cho phép đăng liên kết artifact công khai",
-          "allowPublishingWebDescription": "Chỉ trên máy tính. Mở Cài đặt → Artifacts trên máy chủ để đổi cài đặt này.",
+          "allowPublishingWebDescription": "Chỉ trên máy tính. Mở Cài đặt → Artifacts trên máy chạy Orca để đổi cài đặt này.",
           "allowPublishingDescription": "Ai có liên kết cũng xem được HTML hoặc Markdown đã đăng. Liên kết vẫn công khai cho đến khi xóa trong Artifacts.",
           "howToDescriptionDisabled": "Bật chia sẻ artifact ở trên để đăng tệp HTML hoặc Markdown dưới dạng liên kết công khai.",
           "allowPublishingSearchDescription": "Cho phép Orca đăng tệp HTML và Markdown dưới dạng liên kết công khai.",
@@ -14096,7 +14096,7 @@
           "unavailableOption": "{{user}} @ {{host}} (không khả dụng)",
           "capabilityBlocked": "Không thể liên kết đến khi GitHub CLI của runtime này hỗ trợ `gh auth token --user` (gh ≥ 2.40).",
           "capabilityUnknownHint": "Không rõ runtime này có hỗ trợ liên kết tài khoản GitHub CLI hay không. Xóa liên kết hoặc thử lại.",
-          "notEnforced": "Đã lưu nhưng runtime này không áp dụng (máy chủ khác phiên bản).",
+          "notEnforced": "Đã lưu nhưng runtime này không áp dụng (Orca trên máy này khác phiên bản).",
           "refreshAccounts": "Làm mới tài khoản GitHub",
           "b3249d1abc": "Tài khoản GitHub"
         },
@@ -14104,7 +14104,7 @@
           "description": "Chia sẻ skill qua liên kết không công khai. Ai có liên kết đều cài được.",
           "allowAgentPublishing": "Cho phép Agent và Orca CLI đăng liên kết skill",
           "allowAgentPublishingDescription": "Cho lệnh đăng skill được chỉ tên. Mặc định tắt vì thư mục có thể chứa script, cài đặt hoặc dữ liệu bí mật.",
-          "allowAgentPublishingWebDescription": "Chỉ trên máy tính. Mở Cài đặt → Chia sẻ skill trên máy chủ để đổi cài đặt này.",
+          "allowAgentPublishingWebDescription": "Chỉ trên máy tính. Mở Cài đặt → Chia sẻ skill trên máy chạy Orca để đổi cài đặt này.",
           "selectTitle": "Chọn skill",
           "selectDescription": "Mở Skill, chọn Chia sẻ skill rồi chọn skill để gộp trong một liên kết.",
           "reviewTitle": "Xem và đăng",
@@ -14283,7 +14283,7 @@
           },
           "description": "Orca tự cài lên máy SSH trống và tự cập nhật.",
           "deploy": {
-            "host": "Máy chủ SSH",
+            "host": "Máy SSH",
             "name": "Tên máy chủ"
           },
           "pending": {
@@ -14307,7 +14307,7 @@
             "keywordFormerName": "máy chủ được quản lý"
           },
           "phase": {
-            "fenced": "Máy chủ bị khóa",
+            "fenced": "Máy bị khóa",
             "staged": "Sao chép mục đã staged",
             "committed": "Đã lưu bản sao",
             "retired": "Đã hoàn tất"
@@ -14322,11 +14322,11 @@
             "count": "Terminal đang chạy: {{count}}"
           },
           "blocker": {
-            "notFound": "Không còn máy chủ SSH.",
+            "notFound": "Máy SSH này không còn nữa.",
             "owned": "Orca đã chạy trên máy SSH này.",
             "catalog": "Chưa thể chuyển dự án trên máy này.",
             "terminals": "{{count}} terminal đang chạy trên máy này. Hãy đóng trước.",
-            "portForwards": "Chuyển tiếp cổng đã lưu vẫn gắn với máy chủ SSH.",
+            "portForwards": "Chuyển tiếp cổng đã lưu vẫn gắn với máy SSH.",
             "dependents": "Trạng thái chưa thể chuyển: {{kinds}}.",
             "unverifiable": "Orca không đọc được {{sources}} đã lưu nên không xác định được nội dung sẽ chuyển."
           },
@@ -14345,13 +14345,13 @@
             "mobileTabSelection": "tab đã chọn trên di động",
             "uiRouting": "cài đặt thanh bên và bộ lọc"
           },
-          "loadFailed": "Orca không tải được máy chủ SSH và lượt chuyển chưa hoàn tất. Mở lại Cài đặt để thử.",
+          "loadFailed": "Orca không tải được máy SSH và lượt chuyển chưa hoàn tất. Mở lại Cài đặt để thử lại.",
           "outcome": {
             "chatInterrupted": "Cập nhật có thể làm gián đoạn “{{title}}”. Thử lại khi chat đang chờ. Với máy chủ cũ, có thể cần dừng Agent trước.",
             "chatsRunning": "Cập nhật sẽ khởi động lại máy chủ và có thể làm gián đoạn chat. Thử lại khi Agent xong việc. Máy chủ cũ có thể tính cả chat đang rảnh.",
             "chatsUncounted": "Orca không xác định được việc khởi động lại có làm gián đoạn chat nào không. Thử cập nhật lại khi máy này rảnh.",
             "live": "Chưa làm: terminal hoặc chat được giữ trên máy chủ này vẫn đang hoạt động. Đóng rồi thử lại.",
-            "unverifiable": "Chưa thể dừng: Orca không xác nhận được trạng thái trên máy chủ này. Thử lại khi kết nối được.",
+            "unverifiable": "Chưa làm: Orca không xác nhận được những gì đang chạy trên máy chủ này. Thử lại khi kết nối được với máy đó.",
             "migration": "Chưa thể dừng: chưa chuyển xong sang máy chủ này. Hãy tiếp tục trước.",
             "deferred": "Máy chủ chưa sẵn sàng. Thử lại sau.",
             "stopIncomplete": "Chưa làm: Orca không xác nhận được máy chủ hiện tại đã thoát nên chưa bắt đầu cập nhật. Kiểm tra orcad.log trong thư mục cài đặt của máy chủ dưới ~/.orca-remote trên máy đó rồi mới thử lại.",
@@ -14390,24 +14390,24 @@
           "refusedBlocked": "Orca chưa được thiết lập trên máy này: có thứ trên máy đang chặn việc chuyển.",
           "unsupported": "Orca bản này không hỗ trợ máy này ({{reason}}). Hãy cài bản cũ hơn để tiếp tục dùng.",
           "unsupportedUnknown": "Orca bản này không hỗ trợ máy này. Hãy cài bản cũ hơn để tiếp tục dùng.",
-          "tunnelUnsupported": "Orca bản này không hỗ trợ máy này: máy chủ SSH không cho chuyển tiếp cổng, còn Orca cũng không kết nối được qua phiên SSH. Hãy cài bản Orca cũ hơn để tiếp tục dùng.",
+          "tunnelUnsupported": "Orca bản này không hỗ trợ máy này: máy chủ SSH không cho chuyển tiếp cổng, còn Orca cũng không kết nối được với máy chủ Orca qua phiên SSH. Hãy cài bản Orca cũ hơn để tiếp tục dùng.",
           "setupRetry": "Orca không khởi động được máy chủ trên máy này. Hãy kết nối lại.",
           "setupFreeHostSpace": "Máy này không đủ dung lượng trống để Orca sao lưu dữ liệu máy chủ khi khởi động. Giải phóng dung lượng trên máy rồi kết nối lại.",
-          "setupStopUnmanagedRuntime": "Một máy chủ Orca không do ứng dụng này khởi động dường như vẫn đang dùng dữ liệu Orca của máy này. Dừng nó trên máy rồi kết nối lại. Tên tiến trình có trong Chi tiết của máy này, tại Cài đặt > Máy chủ SSH.",
-          "setupSeeDetails": "Orca không khởi động được máy chủ trên máy này. Xem nguyên nhân trong Chi tiết của máy này, tại Cài đặt > Máy chủ SSH.",
+          "setupStopUnmanagedRuntime": "Một máy chủ Orca không do ứng dụng này khởi động dường như vẫn đang dùng dữ liệu Orca của máy này. Dừng nó trên máy rồi kết nối lại. Tên tiến trình có trong Chi tiết của máy này, tại Cài đặt > Máy SSH.",
+          "setupSeeDetails": "Orca không khởi động được máy chủ trên máy này. Xem nguyên nhân trong Chi tiết của máy này, tại Cài đặt > Máy SSH.",
           "moveHeld": "Orca đã tạm dừng chuyển dự án của máy này sang máy chủ Orca vì chưa xác nhận được bản sao trên máy chủ. Không mất gì cả: máy vẫn giữ dự án và bị khóa cho tới khi chuyển xong. Kết nối lại để tiếp tục. Nếu máy chủ không hoạt động lại được, hãy dừng hoặc quên nó trong Cài đặt > Orca trên máy SSH.",
           "olderTerminalsBridged": "Orca chưa được thiết lập trên máy này: terminal do bản Orca cũ hơn mở vẫn đang chạy trong dự án của máy. Chúng vẫn chạy ở đây. Đóng chúng hoặc kết thúc trên máy rồi kết nối lại.",
           "olderTerminalsUncounted": "Terminal do Orca phiên bản cũ mở vẫn chạy trên máy này và không tự dừng. Đóng trong bản Orca đó hoặc kết thúc trên máy rồi kết nối lại.",
           "olderTerminalsUnverifiable": "Orca chưa xác nhận được terminal do bản cũ mở đã thoát. Kết nối lại để thử.",
           "olderTerminals_one": "{{count}} terminal do Orca phiên bản cũ mở vẫn chạy trên máy này và không tự dừng. Đóng trong bản Orca đó hoặc kết thúc trên máy rồi kết nối lại.",
           "olderTerminals_other": "{{count}} terminal do Orca phiên bản cũ mở vẫn chạy trên máy này và không tự dừng. Đóng trong bản Orca đó hoặc kết thúc trên máy rồi kết nối lại.",
-          "linkedProjects_one": "Máy chủ Orca trên máy này đã có {{paths}}, nên ứng dụng dùng bản trên máy chủ. Tab và {{count}} tác vụ tự động hóa trên ứng dụng chưa được chuyển; worktree ứng dụng tạo tại đó hiện là worktree bên ngoài.",
-          "linkedProjects_other": "Máy chủ Orca trên máy này đã có {{paths}}, nên ứng dụng dùng bản trên máy chủ. Tab và {{count}} tác vụ tự động hóa trên ứng dụng chưa được chuyển; worktree ứng dụng tạo tại đó hiện là worktree bên ngoài.",
-          "linkedProjectsNoAutomations": "Máy chủ Orca trên máy này đã có {{paths}}, nên ứng dụng dùng bản trên máy chủ. Tab trên ứng dụng chưa được chuyển; worktree ứng dụng tạo tại đó hiện là worktree bên ngoài.",
+          "linkedProjects_one": "Máy chủ Orca của máy này đã có {{paths}} nên ứng dụng này giờ dùng bản trên máy chủ. Tab và {{count}} tự động hóa của ứng dụng này ở đó chưa được chuyển; worktree ứng dụng này tạo ở đó hiện là worktree bên ngoài.",
+          "linkedProjects_other": "Máy chủ Orca của máy này đã có {{paths}} nên ứng dụng này giờ dùng bản trên máy chủ. Tab và {{count}} tự động hóa của ứng dụng này ở đó chưa được chuyển; worktree ứng dụng này tạo ở đó hiện là worktree bên ngoài.",
+          "linkedProjectsNoAutomations": "Máy chủ Orca của máy này đã có {{paths}} nên ứng dụng này giờ dùng bản trên máy chủ. Tab của ứng dụng này ở đó chưa được chuyển; worktree ứng dụng này tạo ở đó hiện là worktree bên ngoài.",
           "automationsLeftDisabled_one": "Máy chủ Orca của máy này đã nhận {{count}} tự động hóa nhưng chưa bật lại được. Hãy bật trong Tự động hóa.",
           "automationsLeftDisabled_other": "Máy chủ Orca của máy này đã nhận {{count}} tự động hóa nhưng chưa bật lại được. Hãy bật trong Tự động hóa.",
           "unsavedEditsAfterRestart": "Chỉnh sửa chưa lưu trong các dự án đã chuyển sẽ xuất hiện sau khi khởi động lại Orca.",
-          "launchSessionEnded": "Terminal trên máy Mac này có thể đã mất quyền truy cập mạng cục bộ vì phiên SSH khởi chạy máy chủ Orca của máy kia đã kết thúc. Khởi động lại máy chủ Orca để khôi phục.",
+          "launchSessionEnded": "Terminal trên máy Mac này có thể đã mất quyền truy cập mạng cục bộ vì phiên SSH khởi chạy máy chủ Orca trên máy này đã kết thúc. Khởi động lại máy chủ Orca để khôi phục.",
           "behindRolledBack": "Đang chạy phiên bản máy chủ Orca cũ hơn ứng dụng này; lần cập nhật trước đã bị hoàn tác. Bấm Cập nhật máy chủ để thử lại.",
           "behindStartFailed": "Máy chủ Orca đang chạy phiên bản cũ hơn ứng dụng này vì bản mới đã hai lần khởi động thất bại. Chọn Cập nhật máy chủ để thử lại.",
           "behindNoTemplate": "Đang chạy phiên bản máy chủ Orca mà ứng dụng này không cập nhật được; bản dựng này không có máy chủ cho máy này.",
@@ -14421,7 +14421,7 @@
           "refusedLeaveBehindUnnamed": "Một số mục đã lưu của máy này không chuyển sang máy chủ Orca được. Vẫn chuyển sẽ kết nối máy và giữ các mục đó trên máy tính này.",
           "windowsBuildUnsupported": "Máy này chạy Windows cũ hơn Windows 10 và Windows Server 2016 nên không chạy được máy chủ Orca. Hãy dùng máy chạy Windows mới hơn, hoặc máy Linux, macOS.",
           "windowsNoExtractor": "Máy Windows này không có tar.exe lẫn Expand-Archive của PowerShell nên Orca không giải nén được máy chủ. Cài Windows PowerShell 5.1 trên máy rồi kết nối lại.",
-          "linkedProjects": "Máy chủ Orca trên máy này đã có {{paths}}, nên ứng dụng dùng bản trên máy chủ. Tab và {{count}} tác vụ tự động hóa trên ứng dụng chưa được chuyển; worktree ứng dụng tạo tại đó hiện là worktree bên ngoài.",
+          "linkedProjects": "Máy chủ Orca của máy này đã có {{paths}} nên ứng dụng này giờ dùng bản trên máy chủ. Tab và {{count}} tự động hóa của ứng dụng này ở đó chưa được chuyển; worktree ứng dụng này tạo ở đó hiện là worktree bên ngoài.",
           "olderTerminals": "{{count}} terminal do Orca phiên bản cũ mở vẫn chạy trên máy này và không tự dừng. Đóng trong bản Orca đó hoặc kết thúc trên máy rồi kết nối lại.",
           "runtimeMissingLibrary": "Máy này thiếu thư viện hệ thống mà máy chủ Orca cần, thường là libstdc++. Cài thư viện trên máy (Alpine: apk add libstdc++; Debian hoặc Ubuntu: apt install libstdc++6), rồi kết nối lại."
         },
@@ -14473,7 +14473,7 @@
           "planLevel": "Gói: {{value0}}",
           "hostOnly": "Đổi trang gói và API key trong ứng dụng trên máy đang chạy Orca.",
           "detailsUnavailable": "Chỉ máy đang chạy Orca mới đọc được thông tin đăng nhập của gói.",
-          "siteUnavailable": "Không truy cập được trang gói trên máy chủ",
+          "siteUnavailable": "Không đọc được trang gói của máy",
           "keyStoredOnHostHelp": "Lưu trên {{host}} và từ đó chỉ gửi tới trang đã chọn để làm mới mức sử dụng. Được ưu tiên hơn đăng nhập ZCode CLI.",
           "usingCliOnHostHelp": "Orca đọc Coding Plan đã chọn từ kho thông tin đăng nhập của ZCode CLI trên {{host}}. Lưu API key bên dưới để liên kết gói ở đó.",
           "notConfiguredOnHostHelp": "Lưu API key của gói bên dưới, hoặc đăng nhập bằng ZCode CLI trên {{host}}.",
@@ -14486,7 +14486,7 @@
         "deltaMove": {
           "action": "Chuyển dự án mới…",
           "title": "Chuyển dự án mới",
-          "description": "Một phiên bản Orca cũ hơn đã sửa máy này sau khi dự án của nó chuyển sang Orca trên máy. Thao tác này thêm những gì bản cũ đã tạo lên máy chủ; không bao giờ ghi đè dữ liệu máy chủ đang có.",
+          "description": "Một phiên bản Orca cũ hơn đã sửa máy này sau khi các dự án ở đây chuyển sang máy chủ Orca trên máy. Thao tác này thêm vào máy chủ những gì bản cũ đã tạo; không bao giờ ghi đè dữ liệu đang có trên máy chủ.",
           "added": "Đã thêm vào máy chủ",
           "nothingNew": "Không có mục mới.",
           "notReflected": "Đã sửa hoặc xóa ở phiên bản cũ; máy chủ giữ bản riêng",
@@ -14519,14 +14519,14 @@
           "machinesDescription": "Chọn máy được gửi thông báo tới đây. Mỗi máy chủ đã ghép nối gồm cả công việc đi qua nó."
         },
         "SettingsHostScopePicker": {
-          "label": "Máy chủ",
+          "label": "Máy",
           "unavailable": "{{value0}} (không khả dụng)",
           "loading": "Đang tải danh sách máy…",
-          "unavailableNotice": "Máy chủ này không còn được lưu nên không thể hiện cài đặt. Chọn máy chủ khác ở đầu Cài đặt."
+          "unavailableNotice": "Máy chủ này không còn được lưu nên không thể hiện cài đặt. Chọn máy khác ở đầu Cài đặt."
         },
         "wslHostsExperimental": {
-          "toggleLabel": "Bật/tắt máy chủ WSL",
-          "title": "Dùng distro WSL làm máy chủ",
+          "toggleLabel": "Bật/tắt dùng bản phân phối WSL làm máy Orca",
+          "title": "Dùng bản phân phối WSL làm máy Orca",
           "keywordDistro": "bản phân phối"
         },
         "wslHosts": {
@@ -14660,7 +14660,7 @@
           "unreachable": "Không kết nối được",
           "updateAvailable": "Đã có v{{version}}",
           "throughSsh": "Qua {{host}} → cổng {{port}}",
-          "manualUpdate": "Cập nhật Orca trên máy chủ",
+          "manualUpdate": "Cập nhật Orca trên máy đang chạy máy chủ",
           "defaultChip": "Mặc định",
           "sshDialogTitle": "Kết nối {{name}} qua SSH",
           "sshDialogDescription": "Mở tunnel qua máy SSH nếu không kết nối trực tiếp được máy chủ.",
@@ -15237,7 +15237,7 @@
             "3ea4a02a8f": "Hủy",
             "4eb801ce93": "máy chủ dev",
             "8dfed0a15c": "Nhãn (tùy chọn)",
-            "a3721a50b0": "Máy chủ từ xa",
+            "a3721a50b0": "Máy từ xa",
             "d57545ff92": "Giống cổng từ xa",
             "b950b1948b": "Cổng trên máy",
             "9e5a4118b0": "Cổng từ xa",
@@ -15293,7 +15293,7 @@
             "740aca88ab": "Quét cổng workspace thất bại.",
             "5be4f7f727": "Menu cổng {{value0}}",
             "1004af16ab": "Sao chép {{value0}}",
-            "153d3a8026": "Không rõ máy chủ workspace",
+            "153d3a8026": "Không rõ máy chứa workspace",
             "unknownProcess": "Tiến trình không rõ",
             "containerOrForwardedService": "Container hoặc dịch vụ được chuyển tiếp",
             "unassigned": "Chưa giao",
@@ -15812,7 +15812,7 @@
                 },
                 "skipped": {
                   "disconnected": {
-                    "title": "Máy chủ mất kết nối",
+                    "title": "Máy mất kết nối",
                     "body": "Máy chạy kho mã đã mất kết nối nên Orca không cập nhật được trạng thái {{reviewLabel}}."
                   },
                   "bare": {
@@ -15833,7 +15833,7 @@
                   },
                   "remote": {
                     "title": "Chỉ có remote",
-                    "body": "Orca không cập nhật được trạng thái {{reviewLabel}} cho remote này. Thử lại khi máy chủ hoạt động."
+                    "body": "Orca không cập nhật được trạng thái {{reviewLabel}} cho workspace trên máy từ xa này. Thử lại khi máy hoạt động trở lại."
                   }
                 },
                 "no_upstream": {
@@ -16223,13 +16223,13 @@
             }
           },
           "fileExplorerOperationOwner": {
-            "unresolved": "Không xác định được máy chủ chứa workspace này. Kiểm tra kết nối rồi thử lại."
+            "unresolved": "Không xác định được máy sở hữu workspace này. Kiểm tra kết nối rồi thử lại."
           },
           "useFileDeletion": {
             "92276aceb7": "Xóa",
             "7fb9435c86": "Thư mục và nội dung sẽ bị xóa vĩnh viễn trên máy từ xa. Không thể hoàn tác.",
             "23e98f192f": "Tệp sẽ bị xóa vĩnh viễn trên máy từ xa. Không thể hoàn tác.",
-            "8b8ee9d22f": "Không xác định được máy chủ chứa tệp này. Kiểm tra kết nối workspace rồi thử lại.",
+            "8b8ee9d22f": "Không xác định được máy sở hữu tệp này. Kiểm tra kết nối workspace rồi thử lại.",
             "dd029aa5cd": "Các mục đã chọn và nội dung thư mục sẽ bị xóa vĩnh viễn trên máy từ xa. Không thể hoàn tác.",
             "deleteFailed": "Không xóa được '{{name}}'.",
             "recycleBinFailed": "Không chuyển được '{{name}}' vào Thùng rác.",
@@ -16328,8 +16328,8 @@
             "projectScope": "Dự án",
             "currentProjectLower": "dự án hiện tại",
             "project": "Dự án",
-            "hostScopeAriaLabel": "Máy chủ lưu lịch sử phiên: {{value0}}",
-            "host": "Máy chủ",
+            "hostScopeAriaLabel": "Máy lưu lịch sử phiên: {{value0}}",
+            "host": "Máy",
             "viewOptionsChangedAriaLabel": "Tùy chọn xem Lịch sử phiên ({{count}} tùy chọn khác mặc định)",
             "viewOptionsChanged": "Tùy chọn xem (đã đổi {{count}})"
           },
@@ -17051,7 +17051,7 @@
           "description": "Cung cấp địa chỉ điện thoại truy cập được, như tên Tailscale, IP hoặc URL reverse proxy.",
           "label": "Địa chỉ",
           "placeholder": "home.example.com:8443 hoặc https://example.com/orca",
-          "hint": "Nhập địa chỉ IPv4/IPv6 hoặc tên máy chủ, hoặc URL HTTP(S)/WebSocket đầy đủ. Có thể bỏ qua cổng.",
+          "hint": "Nhập tên máy, địa chỉ IPv4/IPv6 hoặc URL HTTP(S)/WebSocket đầy đủ. Có thể bỏ qua cổng.",
           "cancel": "Hủy",
           "use": "Dùng địa chỉ",
           "confirmationError": "Địa chỉ này không thể tạo ra mã ghép cặp có thể quét được. Kiểm tra địa chỉ và thử lại."
@@ -18457,7 +18457,7 @@
         "PluginBytesCustomEditorSurface": {
           "retry": "Thử lại",
           "tooLarge": "{{value0}} quá lớn để mở trong {{value1}} ({{value2}}; giới hạn là {{value3}}).",
-          "unsupported": "{{value0}} không đọc được tệp này từ nơi lưu trữ. Cập nhật máy chủ Orca đang chứa tệp, hoặc chuyển sang Mã nguồn.",
+          "unsupported": "{{value0}} không đọc được tệp này từ nơi lưu trữ. Cập nhật máy chủ Orca đang chứa tệp, hoặc chuyển sang Nguồn.",
           "readFailed": "Không đọc được {{value0}} cho {{value1}}. {{value2}}"
         },
         "richMarkdownBlobImagePaste": {
@@ -18890,7 +18890,7 @@
             "b5b87d6cbb": "Mở liên kết trong trình duyệt Orca",
             "87eb75f7d2": "Nhập một http(s) hoặc URL localhost hợp lệ.",
             "e48569ac6d": "Trang web này không thể truy cập được.",
-            "bbe8f15e83": "Khung này do máy chạy hiện tại hiển thị.",
+            "bbe8f15e83": "Khung này do máy chủ runtime hiện tại hiển thị.",
             "90d021f2ad": "Thêm",
             "0cb3bd6221": "Ý định chú thích",
             "532bac48c5": "Mô tả thay đổi Agent cần làm tại đây…",
@@ -19079,7 +19079,7 @@
           "copyPrompt": "Sao chép prompt"
         },
         "AutomationDetail": {
-          "host": "Máy chủ",
+          "host": "Máy",
           "401f40ae79": "Chi phí ước tính",
           "a7c312430d": "Lượt chạy cuối",
           "e353ab9516": "Kiểm tra trước",
@@ -19172,7 +19172,7 @@
           "402651bfb6": "Chưa có lượt chạy.",
           "86a248187e": "Chi phí",
           "8faaa00726": "Chạy",
-          "historyUnavailable": "Lịch sử lượt chạy không khả dụng từ máy chủ này. Điều này không có nghĩa là quá trình tự động hóa đã thất bại hoặc không có lần chạy nào."
+          "historyUnavailable": "Không xem được lịch sử lượt chạy từ máy này. Điều này không có nghĩa là tự động hóa đã thất bại hoặc chưa có lượt chạy nào."
         },
         "AutomationSchedulePicker": {
           "9e677335b0": "Phút",
@@ -19237,7 +19237,7 @@
           "retryFullOutput": "Thử lại",
           "tableName": "Tên",
           "tableProject": "Dự án",
-          "tableHost": "Máy chủ",
+          "tableHost": "Máy",
           "tableStatus": "Trạng thái",
           "tableActions": "Hành động",
           "newAutomation": "Tự động hóa mới",
@@ -19335,7 +19335,7 @@
         "AutomationProjectCombobox": {
           "search": "Tìm dự án/thư mục…",
           "empty": "Không có mục nào trong projects/folders khớp với tìm kiếm.",
-          "chooseHost": "Chọn máy chủ tự động hóa",
+          "chooseHost": "Chọn máy chạy tự động hóa",
           "adding": "Đang thêm dự án…",
           "addProject": "Thêm dự án"
         },
@@ -19370,8 +19370,8 @@
           "sortedDescending": "{{value0}}, sắp xếp giảm dần"
         },
         "emptyState": {
-          "unknownHost": "máy chủ này",
-          "hostLoading": "Đang tải máy chủ…",
+          "unknownHost": "máy này",
+          "hostLoading": "Đang tải máy…",
           "hostLoadingDetail": "Đang chờ {{hostLabel}} báo cáo các tự động hóa của nó.",
           "hostError": "Các tự động hóa không thể được tải từ {{hostLabel}}",
           "hostUnavailableDetail": "Không kết nối được với máy này nên chưa rõ máy có những tự động hóa nào.",
@@ -19382,34 +19382,34 @@
           "hostEmpty": "Không có tự động hóa trên {{hostLabel}}",
           "searchNoMatch": "Không có tự động hóa khớp tìm kiếm",
           "filtersNoMatch": "Không có tự động hóa khớp bộ lọc",
-          "allHostsEmpty": "Chưa có tự động hóa trên các máy chủ đã tải"
+          "allHostsEmpty": "Chưa có tự động hóa trên các máy đã tải"
         },
         "hostNotice": {
-          "loading": "Đang tải máy chủ…",
+          "loading": "Đang tải máy…",
           "unavailable": "Không kết nối được với {{hostLabel}}. Đang hiển thị các tự động hóa tải từ máy đó lần gần nhất.",
           "ghost": "{{hostLabel}} đã bị xóa. Các tự động hóa vẫn được gán cho nó vẫn còn được liệt kê.",
           "removed": "Host được chọn không còn sẵn sàng nữa. Hiển thị tất cả các host."
         },
         "hostPicker": {
-          "allHosts": "Mọi máy chủ",
-          "loadingHost": "Đang tải máy chủ…"
+          "allHosts": "Mọi máy",
+          "loadingHost": "Đang tải máy…"
         },
         "ownerConflict": {
           "dismiss": "Bỏ qua"
         },
         "capturedOwner": {
           "orphan": "Tự động hóa này không có máy chủ nào để chạy. Xóa nó hoặc thêm lại máy chủ mà nó thuộc về.",
-          "unfenced": "Orca trên máy chủ này cần được cập nhật trước khi bạn có thể xem lịch sử chạy hoặc quản lý tự động hóa này. Lượt chạy đã lên lịch vẫn có thể tiếp tục trên máy chủ.",
+          "unfenced": "Cần cập nhật Orca trên máy này để xem lịch sử chạy hoặc quản lý tự động hóa này. Các lượt chạy đã lên lịch vẫn có thể tiếp tục trên máy này.",
           "hostReselection": "Sửa tự động hóa và chọn lại máy trước khi chạy."
         },
         "hostStatus": {
           "authority": {
             "loading": "Đang tải",
-            "loadingDescription": "Đang tải tự động hóa từ máy chủ này.",
+            "loadingDescription": "Đang tải tự động hóa từ máy này.",
             "fresh": "Đã cập nhật",
-            "freshDescription": "Đã tải tự động hóa từ máy chủ này.",
+            "freshDescription": "Đã tải tự động hóa từ máy này.",
             "refreshing": "Đang làm mới",
-            "refreshingDescription": "Đang kiểm tra thay đổi trên máy chủ này.",
+            "refreshingDescription": "Đang kiểm tra thay đổi trên máy này.",
             "staleError": "Chưa làm mới",
             "staleErrorDescription": "Hiển thị các tự động hóa được tải lần cuối từ máy chủ này. Việc làm mới gần đây nhất không hoàn tất.",
             "unavailable": "Không kết nối được",
@@ -19421,7 +19421,7 @@
             "connected": "Đã kết nối",
             "connectedDescription": "Máy này đã kết nối và có thể chạy tự động hóa.",
             "connecting": "Đang kết nối",
-            "connectingDescription": "Đang kết nối với máy chủ này.",
+            "connectingDescription": "Đang kết nối với máy này.",
             "disconnected": "Chưa kết nối",
             "disconnectedDescription": "Các tự động hóa trên máy chủ này không thể chạy cho đến khi kết nối được khôi phục.",
             "unavailable": "Không khả dụng",
@@ -19450,9 +19450,9 @@
         "externalScope": {
           "uncheckedHost": "Không kiểm tra được {{host}}",
           "retryUncheckedHosts": "Thử lại",
-          "uncheckedHostActions": "Thao tác máy chủ",
+          "uncheckedHostActions": "Thao tác với máy",
           "removeNamedUncheckedHost": "Xóa {{host}}…",
-          "removeUncheckedHost": "Xóa máy chủ…",
+          "removeUncheckedHost": "Xóa máy…",
           "uncheckedHostCount_one": "Không kiểm tra được {{count}} máy",
           "uncheckedHostCount_other": "Không kiểm tra được {{count}} máy"
         },
@@ -19460,8 +19460,8 @@
           "paused": "Đã tạm dừng"
         },
         "createDestination": {
-          "label": "Máy chủ",
-          "placeholder": "Chọn máy chủ",
+          "label": "Máy",
+          "placeholder": "Chọn máy",
           "storedOn": "Lưu và lên lịch bởi {authority}.",
           "unselected": "Chọn máy lưu và lên lịch chạy tự động hóa này.",
           "orphan": "Không thể tạo tự động hóa mới trong nhóm chưa gán máy. Hãy chọn máy để tạo tự động hóa này.",
@@ -19480,7 +19480,7 @@
         "AutomationRunsDashboard": {
           "search": "Tìm lượt chạy…",
           "filters": "Bộ lọc",
-          "host": "Máy chủ",
+          "host": "Máy",
           "status": "Trạng thái",
           "refresh": "Làm mới lượt chạy",
           "successful24h": "Đạt · 24h",
@@ -19718,7 +19718,7 @@
           "unreadCount_other": "{{count}} chưa đọc"
         },
         "ActivityScopeFilterControls": {
-          "resetScope": "Hiện mọi máy chủ và dự án",
+          "resetScope": "Hiện mọi máy và dự án",
           "hideAutomationCreated": "Ẩn mục tạo tự động",
           "hideCliCreated": "Ẩn mục tạo qua CLI",
           "hideOtherClientsAria": "Ẩn Agent trong các workspace do ứng dụng Orca khác tạo trên máy chủ từ xa dùng chung",
@@ -19911,9 +19911,9 @@
               "searchProjects": "Tìm dự án...",
               "noMatches": "Không có dự án nào khớp tìm kiếm.",
               "chooseSource": "Chọn nguồn tác vụ",
-              "hostCount_other": "{{count}} máy chủ",
-              "hostCount_one": "{{count}} máy chủ",
-              "hostCount": "{{value0}} máy chủ"
+              "hostCount_other": "{{count}} máy",
+              "hostCount_one": "{{count}} máy",
+              "hostCount": "{{value0}} máy"
             }
           }
         },
@@ -19937,7 +19937,7 @@
       },
       "taskPageEmptyState": {
         "noProjectSourcesTitle": "Không có nguồn dự án nào được chọn",
-        "noProjectSourcesDescription": "Chọn ít nhất một nguồn dự án để Orca biết cần lấy tác vụ từ host/account nào.",
+        "noProjectSourcesDescription": "Chọn ít nhất một nguồn dự án để Orca biết cần lấy tác vụ từ máy/account nào.",
         "noMatchingGitHubWorkTitle": "Không có mục GitHub nào khớp",
         "changeQueryDescription": "Đổi hoặc xóa truy vấn.",
         "noGitLabIssuesTitle": "Không có issue GitLab",
@@ -20585,7 +20585,7 @@
         "runtimeChanged": "Máy chủ này đã khởi động lại sau lần kiểm tra. Kiểm tra lại trước khi thử lại."
       },
       "webRuntimeSession": {
-        "remoteHostDisconnected": "Workspace không kết nối với máy chủ Orca từ xa.",
+        "remoteHostDisconnected": "Workspace không kết nối với máy chạy Orca từ xa.",
         "splitSourceUnpublished": "Khung chưa được chia: terminal của nó chưa khởi động trên máy.",
         "terminalCreateUnconfirmed": "Orca chưa xác nhận được terminal mới đã mở trên máy."
       },
@@ -20601,7 +20601,7 @@
         "timedOut": "Kết nối GitLab quá thời gian."
       },
       "forgeCredentialTarget": {
-        "unknownHost": "Chưa xác định được máy chủ sở hữu kho mã này. Kết nối lại rồi thử.",
+        "unknownHost": "Chưa xác định được máy sở hữu kho mã này. Kết nối lại rồi thử lại.",
         "thisComputer": "máy tính này"
       },
       "remoteTerminal": {
@@ -20691,8 +20691,8 @@
     },
     "startup": {
       "webHostUnreachable": {
-        "title": "Không kết nối được máy chủ Orca",
-        "description": "Dữ liệu không mất. Orca sẽ tải lại khi máy chủ phản hồi và chỉ lưu thay đổi sau đó.",
+        "title": "Không kết nối được với máy chạy Orca",
+        "description": "Dữ liệu không mất. Orca sẽ tải lại khi máy phản hồi và chỉ lưu thay đổi sau đó.",
         "retry": "Thử lại ngay"
       },
       "webPairingRefused": {
@@ -20831,7 +20831,7 @@
     },
     "native-chat": {
       "install": {
-        "checking": "Đang kiểm tra {{agent}} trên máy chủ…",
+        "checking": "Đang kiểm tra xem {{agent}} đã sẵn sàng trên máy này chưa…",
         "cliInstall": "Cài đặt",
         "cliRecheck": "Kiểm tra lại",
         "openAgentSettings": "Mở Cài đặt",
@@ -20877,7 +20877,7 @@
         "signInThenSend": "Đăng nhập rồi gửi lại tin nhắn.",
         "historyTooLarge": "Lịch sử cuộc trò chuyện quá dài để khôi phục ở đây.",
         "managedAccountEnvOverride": "Lần chạy Claude này đặt biến đăng nhập Anthropic riêng. Xóa chúng để dùng tài khoản Claude được quản lý.",
-        "accountSwitchInProgress": "Thiết lập {{agent}} trên máy chủ đang thay đổi. Hãy thử lại khi xong.",
+        "accountSwitchInProgress": "Thiết lập {{agent}} trên máy này đang thay đổi. Hãy thử lại khi xong.",
         "managedAccountUnsupported": "Khi thêm tài khoản Claude trong WSL, cuộc trò chuyện Claude vẫn cần tài khoản Claude trên Windows.",
         "launchFolderMissing": "Thư mục dùng cho cuộc trò chuyện này không còn tồn tại. Khôi phục thư mục để tiếp tục.",
         "historyInOtherAccount": "Lịch sử cuộc trò chuyện này thuộc tài khoản Claude khác. Chuyển lại tài khoản đó để tiếp tục.",
@@ -21299,7 +21299,7 @@
         "copyImageTooLarge": "Hình ảnh quá lớn để sao chép.",
         "imageCopied": "Đã sao chép ảnh",
         "workspaceAttachmentMismatch": "Chỉ đính kèm được tệp vào workspace gốc.",
-        "attachmentOwnerChanged": "Workspace đổi máy chủ khi đang đính kèm — hãy thả tệp lại.",
+        "attachmentOwnerChanged": "Workspace đổi máy khi đang đính kèm — hãy thả tệp lại.",
         "attachmentUnreadable": "Không đọc được tệp đã thả.",
         "tooManyAttachments": "Mỗi lần đính kèm tối đa {{value0}} tệp.",
         "pasteFailed": "Dán thất bại.",
@@ -21573,7 +21573,7 @@
           "title": "Không tải được cuộc trò chuyện",
           "subtitle": "Không đọc được lịch sử. Chuyển lại terminal để tiếp tục."
         },
-        "pairHost": "Ghép nối máy chủ để xem lịch sử cuộc trò chuyện Agent.",
+        "pairHost": "Ghép nối máy để xem lịch sử chat của Agent.",
         "notAgent": {
           "title": "Không có chat ở đây",
           "subtitle": "Terminal này không chạy Agent lập trình được hỗ trợ."
@@ -22003,8 +22003,8 @@
       "hostPermission": {
         "checkAgain": "Kiểm tra lại",
         "launchRefused": "Orca không chạy được cuộc trò chuyện {{value0}}",
-        "checking": "Đang kiểm tra quyền cuộc trò chuyện của máy chủ…",
-        "outdatedHost": "Máy chủ này dùng Orca cũ, không áp dụng quyền cuộc trò chuyện nên {{value0}} sẽ chạy mà không hỏi. Cập nhật Orca trên máy chủ để dùng {{value1}}.",
+        "checking": "Đang kiểm tra quyền chat trên máy này…",
+        "outdatedHost": "Máy này dùng Orca cũ, không áp dụng quyền chat nên {{value0}} sẽ chạy mà không hỏi. Cập nhật Orca trên máy này để dùng {{value1}}.",
         "unverified": "Orca không xác nhận được quyền của máy cho {{value0}}."
       },
       "imagePreview": {
@@ -23086,7 +23086,7 @@
         "speed": "Tốc độ phát {{speed}}×",
         "noLength": "Ghi chú cần video có độ dài xác định.",
         "videoControls": "Điều khiển video",
-        "videoNotLocal": "Ghi chú trên khung hình chỉ dùng được với video trong workspace trên máy tính này, không dùng được trên máy SSH hay máy chủ đã ghép đôi.",
+        "videoNotLocal": "Ghi chú trên khung hình chỉ dùng được với video trong workspace trên máy tính này, không dùng được trên máy SSH hay máy chủ đã ghép nối.",
         "zoomWhileAnnotating": "Ghi chú áp lên toàn khung hình",
         "seekValue": "{{time}}/{{duration}}",
         "movedToFrame": "Đang hiện khung hình lúc {{time}}.",
@@ -23315,15 +23315,15 @@
       "handOffToAnotherAgent": "Bàn giao cho Agent",
       "untitledSession": "Phiên hiện tại",
       "selectAgent": "Chọn một Agent",
-      "detectingAgents": "Đang dò Agent trên máy chủ workspace…",
-      "detectionFailed": "Không dò được Agent trên máy chủ workspace.",
+      "detectingAgents": "Đang dò Agent trên máy chạy workspace này…",
+      "detectionFailed": "Không dò được Agent trên máy chạy workspace này.",
       "noAgents": "Không phát hiện Agent nào được bật trên máy của workspace này.",
       "onlySourceFamilyDetected": "Trên máy của workspace này chỉ có Agent dùng chung hạn mức với {{agent}}. Bật hoặc cài Agent khác.",
       "context": "Ngữ cảnh",
       "starting": "Đang bắt đầu…",
       "noContext": "Không có ngữ cảnh để tiếp tục trong phiên mới.",
       "agentDisabled": "{{agent}} đã bị tắt trong Cài đặt Agent.",
-      "agentUnavailable": "Không phát hiện {{agent}} trên máy chủ của workspace.",
+      "agentUnavailable": "Không phát hiện {{agent}} trên máy chạy workspace này.",
       "sent": "Đã gửi ngữ cảnh phiên đến {{agent}} trong phiên mới.",
       "deliveryFailed": "Đã chạy phiên {{agent}} mới nhưng không gửi được ngữ cảnh.",
       "deliveryUnconfirmed": "Orca không xác nhận được {{agent}} đã nhận ngữ cảnh phiên. Kiểm tra phiên mới và tự dán nếu ô nhập trống.",
@@ -24043,7 +24043,7 @@
       "stop": "Dừng tạo tiêu đề",
       "canceled": "Đã hủy tạo nội dung.",
       "webUnavailable": "Không thể tạo tiêu đề Jira trong ứng dụng web.",
-      "hostUpdateRequired": "Cần Orca Server mới hơn để tạo tiêu đề Jira. Cập nhật máy chủ của kết nối Jira rồi thử lại.",
+      "hostUpdateRequired": "Cần máy chủ Orca mới hơn để tạo tiêu đề Jira. Cập nhật máy quản lý kết nối Jira rồi thử lại.",
       "generating": "Đang tạo tiêu đề. Nhấp để dừng.",
       "failed": "Không tạo được tóm tắt từ mô tả."
     },
@@ -24122,7 +24122,7 @@
       "installedByOrca": "Do Orca cài · {{version}}",
       "notInstalled": "Chưa cài đặt.",
       "progress": "Đang tải {{agent}}",
-      "readFailed": "Không kiểm tra được {{agent}} trên máy chủ. Đang thử lại.",
+      "readFailed": "Không kiểm tra được {{agent}} trên máy này. Đang thử lại.",
       "reinstall": "Cài lại {{agent}}",
       "reinstallShort": "Cài lại",
       "remove": "Xóa runtime đã tải",
@@ -24223,7 +24223,7 @@
       },
       "clientHostedBrowser": {
         "intro": {
-          "teammateBody": "Tab trình duyệt từ xa giờ hiển thị trên thiết bị này. Trang localhost đi qua máy chủ dùng chung; trang khác tải từ mạng của bạn."
+          "teammateBody": "Tab trình duyệt từ xa giờ hiển thị trên thiết bị này. Trang localhost đi qua máy dùng chung; trang khác tải từ mạng của bạn."
         }
       },
       "workspaceCreation": {
@@ -24494,10 +24494,10 @@
     },
     "settingsLabel": "Cài đặt Dashboard Agent",
     "host": {
-      "sshNamed": "Máy chủ SSH · {{host}}",
-      "ssh": "Máy chủ SSH",
-      "remoteNamed": "Máy chủ Orca từ xa · {{host}}",
-      "remote": "Máy chủ Orca từ xa"
+      "sshNamed": "Máy SSH · {{host}}",
+      "ssh": "Máy SSH",
+      "remoteNamed": "Máy chạy Orca từ xa · {{host}}",
+      "remote": "Máy chạy Orca từ xa"
     }
   },
   "dashboard": {
@@ -25941,7 +25941,7 @@
     },
     "archiveTrust": {
       "inspectionFailed": "Không tải được orca.yaml để duyệt.",
-      "inspectionFailedDescription": "Kiểm tra máy chủ kho mã có kết nối được và orca.yaml hợp lệ, rồi thử lại.",
+      "inspectionFailedDescription": "Kiểm tra xem có kết nối được với máy chứa kho mã không và orca.yaml có hợp lệ không, rồi thử lại.",
       "saveFailed": "Không lưu được phê duyệt orca.yaml.",
       "saveFailedDescription": "Kiểm tra kết nối tới máy chứa kho mã rồi thử lại."
     },
@@ -26383,7 +26383,7 @@
       "siteMismatch": "Chọn dự án từ trang Jira của mục yêu thích hoặc xóa bộ lọc dự án.",
       "label": "Mục yêu thích Jira",
       "chooseSite": "Chọn một trang Jira đã kết nối để dùng mục yêu thích.",
-      "unsupported": "Cập nhật máy chủ Jira để dùng mục yêu thích.",
+      "unsupported": "Cập nhật máy quản lý kết nối Jira để dùng mục yêu thích.",
       "refresh": "Làm mới",
       "loading": "Đang tải mục yêu thích…",
       "find": "Tìm mục yêu thích Jira",
@@ -26676,7 +26676,7 @@
       "move": "Di chuyển",
       "checkAgain": "Kiểm tra lại",
       "moveToHost": "Chuyển sang máy",
-      "removeHost": "Xóa máy chủ…",
+      "removeHost": "Xóa máy…",
       "distroGone": "{{distro}} không còn được cài nên dự án đã chuyển sang máy của nó không mở được. Xóa máy để xóa chúng khỏi Orca, hoặc cài lại {{distro}} để chuyển sang máy mới.",
       "distroReplacedConnectFailed": "Không kết nối được máy {{distro}}: {{error}}",
       "distroReplacedUnreachable": "Không kết nối được {{distro}}. Khởi động nó rồi chọn Chuyển sang máy lần nữa.",
@@ -28318,7 +28318,7 @@
         "details": "Chi tiết",
         "retry": "Thử lại",
         "chooseAnother": "Chọn máy khác",
-        "title": "Đang thiết lập {{distro}} làm máy chủ",
+        "title": "Đang thiết lập {{distro}} làm máy WSL",
         "subtitleDownloading": "Tệp trên Windows và các bản phân phối khác vẫn giữ nguyên.",
         "subtitle": "Lần đầu mất khoảng một phút. Tệp Windows và các bản phân phối khác không bị đụng tới.",
         "cancel": "Hủy",
@@ -30095,7 +30095,7 @@
         "adding": "Đang thêm {{app}}…",
         "addTitle": "Thêm {{app}}",
         "advanced": "Nâng cao",
-        "hostInvalid": "Nhập tên máy chủ, ví dụ {{example}}.",
+        "hostInvalid": "Nhập tên máy chủ, chẳng hạn {{example}}.",
         "datadog": {
           "siteLabel": "Site Datadog"
         },
@@ -31443,7 +31443,7 @@
     "recoveryFailed": "Không hoàn tất được thao tác. Làm mới Quản lý mã nguồn rồi thử lại.",
     "reverting": "Đang revert",
     "updateActionsHost": "Cập nhật Orca trên {{host}} để thao tác với commit",
-    "thisHost": "máy chủ này",
+    "thisHost": "máy này",
     "cannotApplyMerge": "Không cherry-pick/revert được merge commit từ đây",
     "cancelAction": "Hủy",
     "checkoutCommit": "Checkout commit",

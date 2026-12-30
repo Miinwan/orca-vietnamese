@@ -2797,8 +2797,6 @@
  "settings.ssh.errors.connectionTimedOut": "Kết nối hết thời gian",
  "settings.ssh.errors.handshakeLost": "Mất kết nối trước khi bắt tay",
  "settings.ssh.errors.handshakeTimeout": "Hết thời gian chờ bắt tay",
- "settings.ssh.errors.hostKeyVerificationFailed": "Xác minh khóa máy chủ thất bại",
- "settings.ssh.errors.hostNotFound": "Không tìm thấy máy chủ",
  "settings.ssh.errors.passphraseRequired": "Không đọc được privateKey: phát hiện khóa riêng OpenSSH đã mã hóa nhưng chưa nhập passphrase",
  "settings.ssh.errors.permissionDenied": "Từ chối quyền truy cập",
  "settings.ssh.errors.permissionDeniedPublickey": "Từ chối quyền truy cập (publickey)",

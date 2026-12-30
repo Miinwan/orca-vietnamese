@@ -730,7 +730,6 @@
   "auto.components.settings.RemoteServerUpdateDialog.showDetails": "Hiện chi tiết",
   "auto.components.settings.RemoteServerUpdateDialog.hideDetails": "Ẩn chi tiết",
   "auto.components.settings.RemoteServerUpdateDialog.refreshFailed": "Không kiểm tra được các máy chủ đã ghép nối.",
-  "auto.components.settings.RemoteServerUpdateStatus.managedOverSshRowMenuHelp": "Máy tính này cập nhật máy chủ này qua SSH. Trong Máy chủ Orca từ xa, chọn Cập nhật Orca trên máy này trong menu ⋯ của nó.",
   "auto.components.settings.orcaAccount.mdmManaged": "Tổ chức của bạn yêu cầu đăng nhập trên thiết bị này.",
   "auto.components.settings.bitbucket.integration.card.storedCredentialRemote": "Đã lưu trong Orca trên máy chủ đã chọn. Biến môi trường ORCA_BITBUCKET_* ở đó được ưu tiên nếu có đặt.",
   "auto.components.settings.bitbucket.integration.card.account_scope_prefix": "Phạm vi tài khoản",

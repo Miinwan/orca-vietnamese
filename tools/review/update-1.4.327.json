@@ -243,7 +243,6 @@
   "auto.lib.workspacePorts.managementUnsupported": "Runtime đã kết nối chưa hỗ trợ quản lý cổng của workspace.",
   "auto.store.slices.repos.actionNotLoaded": "Thử lại. Nếu vẫn không được, hãy khởi động lại Orca.",
   "auto.store.slices.workspace.cleanup.hostCollisionUpdateNamedServer": "Workspace này có cùng đường dẫn trên nhiều máy. Cập nhật Orca trên {{server}} để xóa workspace an toàn.",
-  "auto.store.slices.workspace.cleanup.hostCollisionUpdateServer": "Workspace này có cùng đường dẫn trên nhiều máy. Cập nhật Orca trên máy chủ đã ghép đôi để xóa workspace an toàn.",
   "auto.store.slices.worktrees.localBaseRefShallowDetail": "Workspace mới không bị ảnh hưởng. Quá trình tải xuống chạy trong terminal và có thể mất nhiều thời gian với kho mã lớn. Orca sẽ thử cập nhật lại {{value0}} vào lần tạo workspace tiếp theo.",
   "auto.store.slices.worktrees.localBaseRefShallowReason": "Mới tải xuống một phần lịch sử kho mã này. Tải phần còn lại để Orca có thể thường xuyên cập nhật {{value0}}.",
   "auto.store.slices.worktrees.localBaseRefShallowTitle": "Không cập nhật được {{value0}} cục bộ",

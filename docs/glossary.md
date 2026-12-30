@@ -66,7 +66,9 @@ Applies to Orca 1.4.327. Keep proper names, commands, paths, variable names, sho
 | Subagent | subagent (at sentence start: Subagent) |
 | Child agent | Agent con |
 | Skill / skills | skill (at sentence start: Skill) |
-| Host (máy chạy Orca hoặc SSH) | máy (máy chủ khi là server) |
+| Host (a computer that runs Orca, SSH or WSL) | máy (label: Máy; SSH host or SSH target: máy SSH; hostname: tên máy) |
+| Server (MCP, Orca, paired, runtime) | máy chủ |
+| This computer / this Mac | máy tính này / máy Mac này |
 | Source Control | Quản lý mã nguồn |
 | Push / pull / sync | Đẩy / kéo / đồng bộ (thông báo lỗi: Push thất bại, Pull bị chặn) |
 | Publish branch | Đẩy branch |
@@ -110,6 +112,7 @@ Context matters: “agent” is a product role, never “đại lý”; “workt
 - Do not write “Bạn có chắc chắn muốn…”; use “Đóng tab đã ghim?”, “Xóa nhóm này?”.
 - Familiar English beats a literal translation. Vietnamese developers read AI, agent, prompt, token, model, worktree, branch, commit, terminal, plugin, workspace, skill, subagent, MCP, API key, credit, dashboard, runtime, log, script and diff in English every day, so keep them and write the rest of the sentence naturally around them (decided 20/12/2026 for 1.9.0). `tools/build-pack.mjs` turns the old literal forms in drafts back into these terms.
 - Keep programming terms in English when a translation would sound strange: hook, cell, notebook, worker, runtime, daemon, prompt, diff, log, script, pipeline. For example “Run hooks” is “Chạy hook”, “Run cell” is “Chạy cell”, “4 workers” is “4 worker”.
+- “Host” is “máy” and “server” is “máy chủ”, also when both are in one sentence (decided 30/12/2026 for 1.10.1). Two hosts in one sentence must stay apart, and one host must not turn into “máy này” and then “máy đó”. Keep `host` in literal syntax: `host:port`, a `Host` entry in an SSH config, host key, “No route to host”.
 - Capitalize the first letter of a label and keep the source punctuation (a period stays a period, “…” stays “…”).
 
 ## Wording rules
