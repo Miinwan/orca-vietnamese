@@ -5,7 +5,7 @@
 <br>
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-da251d.svg)](LICENSE)
-[![Version 1.10.0](https://img.shields.io/badge/version-1.10.0-3a7bd5.svg)](CHANGELOG.md)
+[![Version 1.10.1](https://img.shields.io/badge/version-1.10.1-3a7bd5.svg)](CHANGELOG.md)
 [![Orca 1.4.327+](https://img.shields.io/badge/Orca-%E2%89%A51.4.327-1f1f1f.svg)](https://github.com/stablyai/orca)
 [![25,977 strings](https://img.shields.io/badge/translated-25%2C977%20strings-e6b800.svg)](#coverage)
 
@@ -38,7 +38,7 @@ Orca offers a language only when it covers at least 80% of everything a pack may
 
 Requires Orca 1.4.327 or newer.
 
-1. Download `orca-vietnamese-1.10.0.zip` from the [latest release](https://github.com/Miinwan/orca-vietnamese/releases/latest) and unzip it, or clone the repository:
+1. Download `orca-vietnamese-1.10.1.zip` from the [latest release](https://github.com/Miinwan/orca-vietnamese/releases/latest) and unzip it, or clone the repository:
 
    ```sh
    git clone https://github.com/Miinwan/orca-vietnamese.git

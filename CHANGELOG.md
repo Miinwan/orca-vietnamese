@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.1] - 2026-12-30
+
+### Changed
+
+- A host (a computer that runs Orca, SSH or WSL) is now "máy" everywhere, and "máy chủ" is kept for servers. 295 strings changed.
+
+### Fixed
+
+- Reread the last 349 strings from the first machine draft that nobody had checked closely, and rewrote 235 of them that were wrong, unclear or stiff.
+
 ## [1.10.0] - 2026-12-30
 
 ### Added
@@ -179,7 +189,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release of the language pack, built against Orca 1.4.230.
 
-[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.10.0...HEAD
+[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.10.1...HEAD
+[1.10.1]: https://github.com/Miinwan/orca-vietnamese/compare/v1.10.0...v1.10.1
 [1.10.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...v1.8.0
