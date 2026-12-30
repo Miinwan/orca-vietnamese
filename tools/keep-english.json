@@ -56,6 +56,10 @@
    "group": "proper-name",
    "en": "Antigravity"
   },
+  "accounts.mistralVibe.title": {
+   "group": "proper-name",
+   "en": "Mistral Vibe"
+  },
   "agentCliUpdate.antigravityProduct": {
    "group": "proper-name",
    "en": "Antigravity CLI"
@@ -144,6 +148,10 @@
    "group": "tech-term",
    "en": "(Chat)"
   },
+  "agentPicker.contactBot": {
+   "group": "tech-term",
+   "en": "Bot"
+  },
   "agentPicker.surfaceChat": {
    "group": "tech-term",
    "en": "Chat"
@@ -163,6 +171,10 @@
   "aiVault.antigravityIdeToCli": {
    "group": "tech-term",
    "en": "IDE → CLI"
+  },
+  "aiVault.prompt": {
+   "group": "tech-term",
+   "en": "Prompt"
   },
   "auto.App.5096cbbc86": {
    "group": "proper-name",
@@ -964,6 +976,10 @@
    "group": "tech-term",
    "en": "Rebase"
   },
+  "auto.components.right.sidebar.source.control.branch.line.total.chip.countsJoin": {
+   "group": "format-only",
+   "en": "{{value0}}, {{value1}}"
+  },
   "auto.components.right.sidebar.source.control.dropdown.items.2b8e6595fd": {
    "group": "tech-term",
    "en": "Commit"
@@ -989,8 +1005,8 @@
    "en": "Claude"
   },
   "auto.components.settings.AccountsPane.37b4b4a3f7": {
-   "group": "url-path-example",
-   "en": "auth=…; __Host-console_session=…"
+   "group": "code-command",
+   "en": "__Host-console_session=…"
   },
   "auto.components.settings.AccountsPane.4ac10b4d08": {
    "group": "proper-name",
@@ -1624,6 +1640,10 @@
    "group": "search-keyword",
    "en": "meta"
   },
+  "auto.components.settings.appearance.search.mistral": {
+   "group": "search-keyword",
+   "en": "mistral"
+  },
   "auto.components.settings.appearance.search.muse": {
    "group": "search-keyword",
    "en": "muse"
@@ -1639,6 +1659,10 @@
   "auto.components.settings.appearance.search.showPinnedWorktreesInGroups.worktree": {
    "group": "search-keyword",
    "en": "worktree"
+  },
+  "auto.components.settings.appearance.search.vibe": {
+   "group": "search-keyword",
+   "en": "vibe"
   },
   "auto.components.settings.appearance.search.zai": {
    "group": "search-keyword",
@@ -2980,6 +3004,10 @@
    "group": "format-only",
    "en": "{{host}} {{status}}"
   },
+  "auto.components.terminal.pane.TerminalContextMenu.8a7ddb8b8a": {
+   "group": "tech-term",
+   "en": "Fork Agent"
+  },
   "auto.components.terminal.quick.commands.TerminalQuickCommandActionToggle.agent_short": {
    "group": "tech-term",
    "en": "Agent"
@@ -3264,6 +3292,10 @@
    "group": "proper-name",
    "en": "Discord"
   },
+  "bots.folders.size_one": {
+   "group": "tech-term",
+   "en": "{{count}} bot"
+  },
   "bots.github.account.title": {
    "group": "proper-name",
    "en": "GitHub"
@@ -3424,6 +3456,10 @@
    "group": "proper-name",
    "en": "workspace-hygiene"
   },
+  "bots.tools.signInFailure.forServer": {
+   "group": "format-only",
+   "en": "{{server}}: {{message}}"
+  },
   "bots.webhooks.calls.chat": {
    "group": "tech-term",
    "en": "Chat"
@@ -3536,6 +3572,10 @@
    "group": "proper-name",
    "en": "Gmail"
   },
+  "components.native-chat.automationRun.lark": {
+   "group": "proper-name",
+   "en": "Feishu / Lark"
+  },
   "components.native-chat.automationRun.linear": {
    "group": "proper-name",
    "en": "Linear"
@@ -3547,6 +3587,10 @@
   "components.native-chat.automationRun.slack": {
    "group": "proper-name",
    "en": "Slack"
+  },
+  "components.native-chat.automationRun.telegram": {
+   "group": "proper-name",
+   "en": "Telegram"
   },
   "components.native-chat.automationRun.webhook": {
    "group": "tech-term",
@@ -3676,6 +3720,10 @@
    "group": "checker-limit",
    "en": "create/update AGENTS.md"
   },
+  "components.native-chat.status.retryWithAttemptNumber": {
+   "group": "format-only",
+   "en": "{{label}} (#{{attempt}})"
+  },
   "components.native-chat.subagents.prompt": {
    "group": "tech-term",
    "en": "Prompt"
@@ -3772,6 +3820,10 @@
    "group": "tech-term",
    "en": "{{count}} worker"
   },
+  "components.settings.nativeChat.bareGitHubReferencesSearchAutolink": {
+   "group": "search-keyword",
+   "en": "autolink"
+  },
   "components.settings.nativeChat.ciResultLinesSearchPr": {
    "group": "tech-term",
    "en": "PR"
@@ -3795,6 +3847,10 @@
   "components.settings.nativeChat.openedPullRequestsSearchPr": {
    "group": "tech-term",
    "en": "PR"
+  },
+  "components.settings.nativeChat.promptSuggestionsSearchAgents": {
+   "group": "search-keyword",
+   "en": "ACP Antigravity OpenCode Grok"
   },
   "components.settings.terminal.claudeCodeThemeSync.claude": {
    "group": "search-keyword",
@@ -3964,9 +4020,25 @@
    "group": "tech-term",
    "en": "Git Blame"
   },
+  "emulator.boot.keywordGpu": {
+   "group": "search-keyword",
+   "en": "gpu"
+  },
   "emulator.clipboard.keywordAndroid": {
    "group": "proper-name",
    "en": "android"
+  },
+  "emulator.frame.android": {
+   "group": "proper-name",
+   "en": "Android"
+  },
+  "emulator.frame.ios": {
+   "group": "proper-name",
+   "en": "iOS"
+  },
+  "emulator.iosClipboard.keywordIos": {
+   "group": "search-keyword",
+   "en": "ios simulator"
   },
   "featureTips.botsTeammate.product": {
    "group": "proper-name",
@@ -4236,6 +4308,26 @@
    "group": "tech-term",
    "en": "runtime"
   },
+  "settings.experimental.macTerminalHostIdentity.kw.lan": {
+   "group": "search-keyword",
+   "en": "lan"
+  },
+  "settings.experimental.macTerminalHostIdentity.kw.noRoute": {
+   "group": "search-keyword",
+   "en": "no route to host"
+  },
+  "settings.experimental.macTerminalHostIdentity.kw.terminal": {
+   "group": "search-keyword",
+   "en": "terminal"
+  },
+  "settings.experimental.shallowCloneRepack.kw.git": {
+   "group": "search-keyword",
+   "en": "git"
+  },
+  "settings.experimental.shallowCloneRepack.kw.repack": {
+   "group": "search-keyword",
+   "en": "repack"
+  },
   "settings.experimental.slackQuestionCards.kw.slack": {
    "group": "search-keyword",
    "en": "slack"
@@ -4243,6 +4335,10 @@
   "settings.general.about.version": {
    "group": "proper-name",
    "en": "Orca {{version}}"
+  },
+  "settings.general.ambiguousCharactersKeywordUnicode": {
+   "group": "search-keyword",
+   "en": "unicode"
   },
   "settings.general.defaultWorktreeHost.keywordSsh": {
    "group": "search-keyword",
@@ -4299,6 +4395,10 @@
   "settings.general.search.keywords.diff": {
    "group": "search-keyword",
    "en": "diff"
+  },
+  "settings.general.search.keywords.dotfiles": {
+   "group": "search-keyword",
+   "en": "dotfiles"
   },
   "settings.general.search.keywords.force_push": {
    "group": "search-keyword",
@@ -4480,6 +4580,14 @@
    "group": "tech-term",
    "en": "Workspace"
   },
+  "sidebar.unified.intro.otherWorkspace": {
+   "group": "url-path-example",
+   "en": "cart-badge"
+  },
+  "sidebar.unified.intro.workspace": {
+   "group": "url-path-example",
+   "en": "checkout-fix"
+  },
   "sidebar.worktreeCardsIntroNotice.elements.branch": {
    "group": "tech-term",
    "en": "Branch"
@@ -4504,6 +4612,10 @@
    "group": "tech-term",
    "en": "Push & PR"
   },
+  "startPage.namedPlace": {
+   "group": "format-only",
+   "en": "{{place}} “{{name}}”"
+  },
   "statusBar.attention.actionFor": {
    "group": "format-only",
    "en": "{{action}}, {{name}}"
@@ -4527,6 +4639,10 @@
   "terminal.codexRestart.confirmWorkspaces_one": {
    "group": "tech-term",
    "en": "{{count}} workspace"
+  },
+  "threads.terminal": {
+   "group": "tech-term",
+   "en": "Terminal"
   },
   "updates.installBlock.processId": {
    "group": "tech-term",

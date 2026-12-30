@@ -196,7 +196,6 @@
   "auto.components.automations.AutomationsPage.d2a01b0b6f": "Có thể đổi trong Cài đặt.",
   "auto.components.automations.AutomationsPage.d441032f7e": "tạm dừng",
   "auto.components.automations.AutomationsPage.missingWorkspace": "Thiếu workspace",
-  "auto.components.automations.AutomationsPage.moved": "Đã chuyển tự động hóa sang {host}.",
   "auto.components.automations.AutomationsPage.noSearchMatches": "Không có tự động hóa khớp tìm kiếm.",
   "auto.components.automations.AutomationsPage.pendingAutomationMissing": "Tự động hóa không còn tồn tại.",
   "auto.components.automations.AutomationsPage.pendingAutomationRunMissing": "Lịch sử chạy không còn tồn tại.",

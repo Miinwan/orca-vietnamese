@@ -518,8 +518,6 @@
   "keybindings.title.terminalSetTitle": "Đặt tiêu đề…",
   "keybindings.title.chatFind": "Tìm trong chat",
   "keybindings.title.terminalClearPaneTitle": "Xóa tiêu đề ô",
-  "keybindings.title.terminalSplitRight": "Chia terminal sang phải",
-  "keybindings.title.terminalSplitDown": "Chia terminal xuống",
   "keybindings.group.global": "Chung",
   "keybindings.group.quickCommands": "Lệnh nhanh",
   "keybindings.group.browser": "Trình duyệt",
