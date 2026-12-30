@@ -7,8 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-30
+
+### Added
+
+- Translations for 1,466 strings that Orca 1.4.327 added, including the unified sidebar and threads, the start page, moving projects between Windows and WSL hosts, simulator tools, portable settings, Mistral Vibe and Copilot accounts, and suggested prompts for more agents.
+
+### Changed
+
+- The pack now requires Orca 1.4.327 or newer.
+- Protected keys follow the protected copy list of Orca 1.4.327.
+- Translations of 93 strings whose English changed now follow the new text, such as "Split Pane Right".
+- A terminal pane is called "khung" everywhere, and modifier clicks are written as "⌘-nhấp".
+- Coverage is 25,977 of 30,244 strings, with 1,176 kept in English on purpose, 3,091 protected by Orca and none missing. That is 96% of everything a pack may translate.
+
 ### Fixed
 
+- Corrected over 300 older strings. Names of agents, programming languages, keys, sounds and commands are no longer translated, and wrong meanings from the first machine draft are rewritten.
 - `tools/check-review.mjs` reports text that is too long or holds control or bidi characters, which the build drops.
 - `tools/unify-terms.py` keeps a name it restored to English when it runs again.
 - Every check follows the English catalog named in `tools/build-pack.mjs`.
@@ -164,7 +179,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - First release of the language pack, built against Orca 1.4.230.
 
-[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.9.0...HEAD
+[Unreleased]: https://github.com/Miinwan/orca-vietnamese/compare/v1.10.0...HEAD
+[1.10.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.9.0...v1.10.0
 [1.9.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.8.0...v1.9.0
 [1.8.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.7.0...v1.8.0
 [1.7.0]: https://github.com/Miinwan/orca-vietnamese/compare/v1.6.1...v1.7.0

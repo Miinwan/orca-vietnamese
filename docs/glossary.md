@@ -1,6 +1,6 @@
 # Orca interface glossary
 
-Applies to Orca 1.4.315. Keep proper names, commands, paths, variable names, shortcuts and placeholders such as `{{name}}` unchanged. Capitalize the first letter of a label, not the whole sentence.
+Applies to Orca 1.4.327. Keep proper names, commands, paths, variable names, shortcuts and placeholders such as `{{name}}` unchanged. Capitalize the first letter of a label, not the whole sentence.
 
 | English | Vietnamese |
 | --- | --- |
@@ -79,6 +79,20 @@ Applies to Orca 1.4.315. Keep proper names, commands, paths, variable names, sho
 | Extension (trình duyệt) | Tiện ích mở rộng |
 | Mirror (Node.js) | Máy chủ thay thế |
 | Space (Orca Space) | Dung lượng |
+| Thread / threads | luồng (sidebar section: Luồng) |
+| Snooze / snoozed / woke | Tạm hoãn / đang tạm hoãn / hết tạm hoãn |
+| Pane (split terminal) | khung (“Split Pane Right” is “Chia khung sang phải”) |
+| Sidebar / unified sidebar | Thanh bên / thanh bên hợp nhất |
+| Start page | trang bắt đầu |
+| Side chat / group chat | chat phụ / chat nhóm |
+| Rewind (chat) | Tua lại |
+| Base branch | branch gốc |
+| Cached (usage, data) | đã lưu cache |
+| Input / output (token counts) | Đầu vào / đầu ra |
+| Click / ⌘-click | Nhấp / ⌘-nhấp |
+| Emulator / iOS Simulator | Trình giả lập / iOS Simulator, simulator |
+| Rich (Markdown editor) | trực quan |
+| Pet | pet |
 | Idle / waiting | Đang chờ / chờ phản hồi |
 | Later | Để sau |
 
