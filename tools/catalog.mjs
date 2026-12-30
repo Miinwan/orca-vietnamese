@@ -28,7 +28,7 @@ const keepTerms = [
   /\brebase\b/i, /\borigin\b/i, /\bstag(?:e|ed|ing)\b/i,
   /\bcheckout\b/i
 ]
-// String rules from shared/plugins/languages/plugin-translation-string-policy.js in Orca 1.4.315 (unchanged since 1.4.256):
+// String rules from shared/plugins/languages/plugin-translation-string-policy.js in Orca 1.4.327 (unchanged since 1.4.256):
 // no control or bidi characters, no text longer than 4x the English (at least 64)
 const forbidden = /[\x00-\x09\x0b-\x1f\x7f-\x9f\u2028\u2029\ufeff]|\p{Bidi_Control}/u
 export const hasForbiddenCharacter = text => forbidden.test(text)

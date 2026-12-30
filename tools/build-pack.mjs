@@ -4,7 +4,7 @@ import path from 'node:path'
 import { flatten, root, translationProblems } from './catalog.mjs'
 import { isProtectedKey } from './protected-keys.mjs'
 
-const enPath = path.join(root, 'sources', 'en-1.4.315.json')
+const enPath = path.join(root, 'sources', 'en-1.4.327.json')
 const missingPath = path.join(root, 'sources', path.basename(enPath).replace(/^en-/, 'missing-').replace(/\.json$/, '.txt'))
 const draftPath = process.argv[2] || path.join(root, 'sources', 'vi-draft.json')
 const outPath = path.join(root, 'locales', 'vi.json')

@@ -50,7 +50,7 @@ function walk(current, source, prefix = '', depth = 0) {
   }
 }
 walk(vi, en)
-// Orca 1.4.315 allows at most 50,000 entries, nested nodes included
+// Orca 1.4.327 allows at most 50,000 entries, nested nodes included
 if (entries > 50000) throw new Error(`More than 50,000 entries: ${entries}`)
 
 // Coverage the way Orca counts it: whole percent of the non-empty, unprotected English strings
