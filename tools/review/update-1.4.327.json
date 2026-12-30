@@ -1509,7 +1509,6 @@
   "auto.components.automations.createDestination.projectStale": "{{host}} đã thay đổi trong khi biểu mẫu này đang mở. Chọn lại dự án trước khi lưu.",
   "auto.components.feature.wall.WorkbenchAnimatedVisual.ca2cfbf188": "Chia khung xuống",
   "auto.components.right.sidebar.AiVaultSessionRow.resumeInNewCliTooltipChat": "Chat này giữ phiên riêng và mọi việc đang chạy.",
-  "auto.components.terminal.pane.TerminalContextMenu.06c2b0f043": "Chia đều khung",
   "auto.components.terminal.pane.TerminalContextMenu.98bccf4fa2": "Chia khung xuống",
   "auto.store.slices.worktrees.localBaseRefUnshallow": "Tải xuống",
   "automations.runFailures.wslBridgeOffline": "Dự án trong {{distro}} mở từ Windows đang ngoại tuyến. Chuyển chúng sang máy {{distro}} hoặc xóa khỏi Orca. Nếu {{distro}} dùng WSL 1, chuyển đổi trước: {{command}}",

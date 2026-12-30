@@ -208,6 +208,10 @@
    "group": "tech-term",
    "en": "Pipeline"
   },
+  "auto.components.GitLabItemDialog.16b3412570": {
+   "group": "tech-term",
+   "en": "Merge"
+  },
   "auto.components.LinearIssueMarkdownDescriptionEditor.d9c47069ef": {
    "group": "tech-term",
    "en": "Markdown"
@@ -248,6 +252,14 @@
    "group": "format-only",
    "en": ":L{{value0}}"
   },
+  "auto.components.QuickOpen.250e5b2dfb": {
+   "group": "code-command",
+   "en": "Enter"
+  },
+  "auto.components.QuickOpen.95fccbae88": {
+   "group": "code-command",
+   "en": "Esc"
+  },
   "auto.components.TaskPage.0aa8525950": {
    "group": "tech-term",
    "en": "Model"
@@ -259,6 +271,10 @@
   "auto.components.TaskPage.137e2a8a01": {
    "group": "tech-term",
    "en": "PRs"
+  },
+  "auto.components.TaskPage.443f7dd928": {
+   "group": "tech-term",
+   "en": "Merge"
   },
   "auto.components.TaskPage.8675cd6188": {
    "group": "proper-name",
@@ -300,6 +316,10 @@
    "group": "tech-term",
    "en": "Issue #{{number}}"
   },
+  "auto.components.TaskPage.jiraColumnSprint": {
+   "group": "tech-term",
+   "en": "Sprint"
+  },
   "auto.components.TaskPageJiraSavedFilters.42ce360813": {
    "group": "tech-term",
    "en": "JQL"
@@ -307,6 +327,14 @@
   "auto.components.UnexpectedSignoutCard.6e3f1a9c5b": {
    "group": "proper-name",
    "en": "Orca Relay"
+  },
+  "auto.components.WorktreeJumpPalette.66b5a67bee": {
+   "group": "code-command",
+   "en": "Esc"
+  },
+  "auto.components.WorktreeJumpPalette.f65d992a11": {
+   "group": "code-command",
+   "en": "Enter"
   },
   "auto.components.activity.ActivityPrototypePage.b29191b3e0": {
    "group": "tech-term",
@@ -368,6 +396,10 @@
    "group": "tech-term",
    "en": "Bot"
   },
+  "auto.components.automations.AutomationPrecheckFields.99a577306c": {
+   "group": "code-command",
+   "en": "gh pr list --json number -q '.[0].number'"
+  },
   "auto.components.automations.AutomationRunHistory.149c0b49c7": {
    "group": "tech-term",
    "en": "Workspace"
@@ -412,6 +444,10 @@
    "group": "format-only",
    "en": "\""
   },
+  "auto.components.browser.pane.GrabConfirmationSheet.d053db279d": {
+   "group": "code-command",
+   "en": "role="
+  },
   "auto.components.browser.pane.GrabConfirmationSheet.eb98a0971a": {
    "group": "format-only",
    "en": "\""
@@ -431,6 +467,10 @@
   "auto.components.editor.CsvViewer.delimiterTab": {
    "group": "tech-term",
    "en": "Tab"
+  },
+  "auto.components.editor.EditorViewToggle.b3410cd5e0": {
+   "group": "tech-term",
+   "en": "Notebook"
   },
   "auto.components.editor.MarkdownTemplatePicker.22cd94426f": {
    "group": "url-path-example",
@@ -484,6 +524,10 @@
    "group": "proper-name",
    "en": "TypeScript"
   },
+  "auto.components.editor.RichMarkdownCodeBlock.89d6cc14fb": {
+   "group": "proper-name",
+   "en": "Mermaid"
+  },
   "auto.components.editor.RichMarkdownCodeBlock.8c4a3fa02d": {
    "group": "tech-term",
    "en": "HTML"
@@ -496,6 +540,10 @@
    "group": "tech-term",
    "en": "Markdown"
   },
+  "auto.components.editor.RichMarkdownCodeBlock.9e384d48dc": {
+   "group": "proper-name",
+   "en": "Swift"
+  },
   "auto.components.editor.RichMarkdownCodeBlock.a209c57063": {
    "group": "proper-name",
    "en": "JavaScript"
@@ -503,6 +551,22 @@
   "auto.components.editor.RichMarkdownCodeBlock.bcb236e2d8": {
    "group": "proper-name",
    "en": "Kotlin"
+  },
+  "auto.components.editor.RichMarkdownCodeBlock.bf6ee5caaa": {
+   "group": "tech-term",
+   "en": "Diff"
+  },
+  "auto.components.editor.RichMarkdownCodeBlock.d01f55be57": {
+   "group": "tech-term",
+   "en": "Shell"
+  },
+  "auto.components.editor.RichMarkdownCodeBlock.e72e6b03f4": {
+   "group": "proper-name",
+   "en": "Rust"
+  },
+  "auto.components.editor.RichMarkdownCodeBlock.edfcc64182": {
+   "group": "proper-name",
+   "en": "Go"
   },
   "auto.components.editor.UntitledFileRenameDialog.2d7d39dc63": {
    "group": "file-type",
@@ -580,6 +644,10 @@
    "group": "code-command",
    "en": "[data-slash-menu] [data-slash-row].slash-active { background: rgba(24,24,27,0.07); box-shadow: inset 0 0 0 1px rgba(24,24,27,0.06); } [data-md-active-line][data-role=\"active\"] { color: rgb(113 113 122); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; } [data-md-active-line][data-role=\"h1\"] { color: inherit; font-family: inherit; font-size: 18px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; margin-top: 6px; } [data-md-caret] { display: inline-block; width: 1.5px; height: 1em; background: currentColor; vertical-align: -2px; margin-left: 1px; animation: md-caret-blink 1.05s steps(1) infinite; } @keyframes md-caret-blink { 0%, 50% { opacity: 1 } 51%, 100% { opacity: 0 } } @keyframes md-block-in { from { opacity: 0; transform: translateY(-2px); } to { opacity: 1; transform: none; } } @keyframes md-cursor-ripple { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(1.4); opacity: 0; } } [data-clicking=\"1\"] [data-cursor-ripple] { animation: md-cursor-ripple 460ms ease-out forwards; }"
   },
+  "auto.components.feature.wall.FeatureWallSetupWorkflowActions.5c5b65044e": {
+   "group": "code-command",
+   "en": "pnpm install"
+  },
   "auto.components.feature.wall.ReviewNotesAnimatedVisual.09094f25e2": {
    "group": "proper-name",
    "en": "Claude Code"
@@ -592,9 +660,33 @@
    "group": "proper-name",
    "en": "Codex"
   },
+  "auto.components.feature.wall.ReviewPRViewAnimatedVisual.25f6838e43": {
+   "group": "code-command",
+   "en": "lint"
+  },
+  "auto.components.feature.wall.ReviewPRViewAnimatedVisual.c2062da7ec": {
+   "group": "tech-term",
+   "en": "stderr"
+  },
+  "auto.components.feature.wall.ReviewShipAnimatedVisual.3b9b96d6a6": {
+   "group": "code-command",
+   "en": "main"
+  },
   "auto.components.feature.wall.ReviewShipAnimatedVisual.a079083a6c": {
    "group": "tech-term",
    "en": "Commit"
+  },
+  "auto.components.feature.wall.WorkbenchAnimatedVisual.0d93c298a7": {
+   "group": "code-command",
+   "en": "throw src/auth"
+  },
+  "auto.components.feature.wall.WorkbenchAnimatedVisual.17cfdc3344": {
+   "group": "tech-term",
+   "en": "Grep"
+  },
+  "auto.components.feature.wall.WorkbenchAnimatedVisual.4371cc9931": {
+   "group": "code-command",
+   "en": "pnpm playwright test"
   },
   "auto.components.feature.wall.WorkbenchAnimatedVisual.623881d72e": {
    "group": "url-path-example",
@@ -615,6 +707,10 @@
   "auto.components.feature.wall.agents.orchestration.StatusesPage.2f549fc0ba": {
    "group": "url-path-example",
    "en": "src/auth/session.test.ts"
+  },
+  "auto.components.feature.wall.agents.orchestration.StatusesPage.7b26349cb2": {
+   "group": "code-command",
+   "en": "pnpm migrate latest"
   },
   "auto.components.feature.wall.agents.orchestration.UsagePage.6a4b1d3c38": {
    "group": "proper-name",
@@ -652,6 +748,14 @@
    "group": "tech-term",
    "en": "GraphQL"
   },
+  "auto.components.github.github.rate.limit.display.bb227706a6": {
+   "group": "tech-term",
+   "en": "REST"
+  },
+  "auto.components.github.pr.merge.state.bd4f27b50e": {
+   "group": "tech-term",
+   "en": "Merge"
+  },
   "auto.components.github.project.ProjectCell.c5f949e489": {
    "group": "tech-term",
    "en": "Issue"
@@ -663,6 +767,10 @@
   "auto.components.github.project.ProjectRoadmapBar.cd68ccc17a": {
    "group": "format-only",
    "en": "{{value0}} — {{value1}}"
+  },
+  "auto.components.jira.connect.dialog.17787d6e4b": {
+   "group": "proper-name",
+   "en": "Atlassian Cloud"
   },
   "auto.components.jira.connect.dialog.70fcd360c4": {
    "group": "url-path-example",
@@ -792,9 +900,17 @@
    "group": "proper-name",
    "en": "Jira"
   },
+  "auto.components.notification.sound.options.020826ef17": {
+   "group": "proper-name",
+   "en": "Sonar"
+  },
   "auto.components.notification.sound.options.0acd3d384e": {
    "group": "proper-name",
    "en": "Clack"
+  },
+  "auto.components.notification.sound.options.1e4b81d892": {
+   "group": "proper-name",
+   "en": "Thump"
   },
   "auto.components.notification.sound.options.2b44847d8d": {
    "group": "proper-name",
@@ -807,6 +923,10 @@
   "auto.components.notification.sound.options.79919c832d": {
    "group": "proper-name",
    "en": "Ding"
+  },
+  "auto.components.notification.sound.options.80f7cc95b3": {
+   "group": "proper-name",
+   "en": "Two Tone"
   },
   "auto.components.notification.sound.options.86af8d938c": {
    "group": "proper-name",
@@ -828,6 +948,10 @@
    "group": "proper-name",
    "en": "Orca"
   },
+  "auto.components.onboarding.WindowsTerminalStep.commandPrompt": {
+   "group": "proper-name",
+   "en": "Command Prompt"
+  },
   "auto.components.onboarding.WindowsTerminalStep.gitBash": {
    "group": "proper-name",
    "en": "Git Bash"
@@ -843,6 +967,10 @@
   "auto.components.pet.pet.models.2528586aa7": {
    "group": "proper-name",
    "en": "Claudino"
+  },
+  "auto.components.pet.pet.models.7433516faf": {
+   "group": "proper-name",
+   "en": "Gremlin"
   },
   "auto.components.pet.pet.models.a84d5677ff": {
    "group": "proper-name",
@@ -908,6 +1036,10 @@
    "group": "tech-term",
    "en": "Stage ({{count}})"
   },
+  "auto.components.right.sidebar.FileExplorerRow.a06551beee": {
+   "group": "code-command",
+   "en": "Enter"
+  },
   "auto.components.right.sidebar.PortsPanel.17bea6e391": {
    "group": "url-path-example",
    "en": "localhost"
@@ -932,6 +1064,14 @@
    "group": "format-only",
    "en": "{{value0}} → {{value1}}"
   },
+  "auto.components.right.sidebar.SourceControl.c56ba7fa06": {
+   "group": "tech-term",
+   "en": "Diff"
+  },
+  "auto.components.right.sidebar.SourceControl.e64a632456": {
+   "group": "code-command",
+   "en": "main"
+  },
   "auto.components.right.sidebar.SourceControl.scopeCommitCount_one": {
    "group": "tech-term",
    "en": "{{count}} commit"
@@ -939,6 +1079,10 @@
   "auto.components.right.sidebar.SourceControlAgentActionDialogForm.15c5d85706": {
    "group": "tech-term",
    "en": "Agent"
+  },
+  "auto.components.right.sidebar.SourceControlTextGenerationDialogForm.551ffd111b": {
+   "group": "code-command",
+   "en": "--model sonnet"
   },
   "auto.components.right.sidebar.SourceControlTextGenerationDialogForm.9c14186dd2": {
    "group": "tech-term",
@@ -971,6 +1115,10 @@
   "auto.components.right.sidebar.index.vault": {
    "group": "proper-name",
    "en": "AI Vault"
+  },
+  "auto.components.right.sidebar.pull.policy.notice.merge": {
+   "group": "tech-term",
+   "en": "Merge"
   },
   "auto.components.right.sidebar.pull.policy.notice.rebase": {
    "group": "tech-term",
@@ -1140,9 +1288,17 @@
    "group": "proper-name",
    "en": "WSL"
   },
+  "auto.components.settings.DevToolsPane.orcaCloud": {
+   "group": "proper-name",
+   "en": "Orca Cloud"
+  },
   "auto.components.settings.DeveloperPermissionsPane.b2210b1b4f": {
    "group": "proper-name",
    "en": "Bluetooth"
+  },
+  "auto.components.settings.ExperimentalPane.dd6f0a1d45": {
+   "group": "tech-term",
+   "en": "Pet"
   },
   "auto.components.settings.GeneralEditorSettingsSection.a5db1d3975": {
    "group": "format-only",
@@ -1196,6 +1352,10 @@
    "group": "tech-term",
    "en": "Android SDK"
   },
+  "auto.components.settings.MobileEmulatorSdkStatus.76eb88b88e": {
+   "group": "proper-name",
+   "en": "iOS Simulator (Xcode)"
+  },
   "auto.components.settings.MobilePairingConnectionOptions.anywhereTitle": {
    "group": "proper-name",
    "en": "Orca Relay"
@@ -1204,6 +1364,10 @@
    "group": "tech-term",
    "en": "LAN"
   },
+  "auto.components.settings.MobileSettingsPane.b5a2ed83ff": {
+   "group": "proper-name",
+   "en": "App Store"
+  },
   "auto.components.settings.OpenAiTranscriptionKeyDialog.c3380e4ca5": {
    "group": "url-path-example",
    "en": "sk-..."
@@ -1211,6 +1375,10 @@
   "auto.components.settings.OpenAiTranscriptionKeyDialog.c3dfb3840e": {
    "group": "tech-term",
    "en": "API key"
+  },
+  "auto.components.settings.OpenInMenuSetting.810ef39b56": {
+   "group": "code-command",
+   "en": "cursor"
   },
   "auto.components.settings.ProjectWindowsRuntimeSetting.windows": {
    "group": "proper-name",
@@ -1228,6 +1396,10 @@
    "group": "tech-term",
    "en": "Agent"
   },
+  "auto.components.settings.QuickCommandsPane.9b3e338d62": {
+   "group": "code-command",
+   "en": "Enter"
+  },
   "auto.components.settings.ReleaseChannelSection.adhocLabel": {
    "group": "proper-name",
    "en": "Ad hoc"
@@ -1244,6 +1416,14 @@
    "group": "format-only",
    "en": "{{value0}} → {{value1}}"
   },
+  "auto.components.settings.RepositoryHooksSection.9b821fa19d": {
+   "group": "code-command",
+   "en": "# e.g. echo \"Cleaning up $ORCA_WORKSPACE_NAME\""
+  },
+  "auto.components.settings.RepositoryHooksSection.a3fc966677": {
+   "group": "code-command",
+   "en": "# e.g. pnpm install cp \"$ORCA_ROOT_PATH/.env\" \"$ORCA_WORKTREE_PATH/.env\""
+  },
   "auto.components.settings.RepositoryIconPicker.03ca1a4e9b": {
    "group": "url-path-example",
    "en": "example.com"
@@ -1255,6 +1435,10 @@
   "auto.components.settings.RepositoryPane.cloneDestinationPlaceholder": {
    "group": "url-path-example",
    "en": "/destination/on/host"
+  },
+  "auto.components.settings.RepositoryPane.cloneHost": {
+   "group": "tech-term",
+   "en": "Clone"
   },
   "auto.components.settings.RepositoryPane.setupExistingFolderPathPlaceholder": {
    "group": "url-path-example",
@@ -1284,6 +1468,10 @@
    "group": "tech-term",
    "en": "Terminal"
   },
+  "auto.components.settings.ShortcutsPane.d8c988dab4": {
+   "group": "code-command",
+   "en": "~/.orca/keybindings.json"
+  },
   "auto.components.settings.SourceControlActionRepoOverrideNote.agent": {
    "group": "tech-term",
    "en": "Agent"
@@ -1303,6 +1491,14 @@
   "auto.components.settings.SshTargetForm.11bcb4507a": {
    "group": "url-path-example",
    "en": "bastion.example.com"
+  },
+  "auto.components.settings.SshTargetForm.2ee9bcd2e8": {
+   "group": "code-command",
+   "en": "server, deploy@server:2222, ssh://server"
+  },
+  "auto.components.settings.SshTargetForm.47e082bc17": {
+   "group": "code-command",
+   "en": "deploy"
   },
   "auto.components.settings.TasksPane.09ae2d7c51": {
    "group": "proper-name",
@@ -1327,6 +1523,10 @@
   "auto.components.settings.TerminalPane.0cbe5ad727": {
    "group": "proper-name",
    "en": "fish"
+  },
+  "auto.components.settings.TerminalPane.0f1b8669e6": {
+   "group": "proper-name",
+   "en": "Command Prompt"
   },
   "auto.components.settings.TerminalPane.17ad899ba4": {
    "group": "proper-name",
@@ -1411,6 +1611,10 @@
   "auto.components.settings.accounts.search.61f7d1fcbe": {
    "group": "tech-term",
    "en": "cookie"
+  },
+  "auto.components.settings.accounts.search.7e67d7d1b6": {
+   "group": "search-keyword",
+   "en": "wrk"
   },
   "auto.components.settings.accounts.search.8630464352": {
    "group": "search-keyword",
@@ -1516,9 +1720,17 @@
    "group": "search-keyword",
    "en": "http1"
   },
+  "auto.components.settings.advanced.search.f98a60af11": {
+   "group": "tech-term",
+   "en": "proxy"
+  },
   "auto.components.settings.agents.search.agent-trust-worktree": {
    "group": "search-keyword",
    "en": "worktree"
+  },
+  "auto.components.settings.agents.search.be7ea3553b": {
+   "group": "tech-term",
+   "en": "tab"
   },
   "auto.components.settings.agents.search.c64059f50d": {
    "group": "search-keyword",
@@ -1680,6 +1892,14 @@
    "group": "search-keyword",
    "en": "prompt"
   },
+  "auto.components.settings.auto.rename.branch.search.9319bd9827": {
+   "group": "tech-term",
+   "en": "branch"
+  },
+  "auto.components.settings.auto.rename.branch.search.a482f6a423": {
+   "group": "tech-term",
+   "en": "slug"
+  },
   "auto.components.settings.auto.rename.branch.search.ed677944cc": {
    "group": "search-keyword",
    "en": "worktree"
@@ -1691,6 +1911,10 @@
   "auto.components.settings.bitbucket.credentials.dialog.emailPlaceholder": {
    "group": "url-path-example",
    "en": "you@example.com"
+  },
+  "auto.components.settings.bitbucket.integration.card.accountUnknown": {
+   "group": "proper-name",
+   "en": "Bitbucket Cloud"
   },
   "auto.components.settings.browser.search.3538b3aaeb": {
    "group": "search-keyword",
@@ -1736,6 +1960,14 @@
    "group": "search-keyword",
    "en": "tab"
   },
+  "auto.components.settings.browser.search.sshWorkspaceRouting.proxy": {
+   "group": "tech-term",
+   "en": "proxy"
+  },
+  "auto.components.settings.browser.search.terminalLinkActions.menu": {
+   "group": "tech-term",
+   "en": "menu"
+  },
   "auto.components.settings.browser.search.terminalLinkActions.popover": {
    "group": "search-keyword",
    "en": "popover"
@@ -1743,6 +1975,10 @@
   "auto.components.settings.browser.search.terminalLinkActions.terminal": {
    "group": "search-keyword",
    "en": "terminal"
+  },
+  "auto.components.settings.browser.search.userAgent.userAgent": {
+   "group": "tech-term",
+   "en": "user agent"
   },
   "auto.components.settings.browser.use.search.a2d489263e": {
    "group": "tech-term",
@@ -1800,6 +2036,10 @@
    "group": "search-keyword",
    "en": "ai"
   },
+  "auto.components.settings.commit.message.ai.search.d32936bb2a": {
+   "group": "tech-term",
+   "en": "branch"
+  },
   "auto.components.settings.computer.use.search.6e88da3508": {
    "group": "tech-term",
    "en": "skill"
@@ -1856,6 +2096,14 @@
    "group": "search-keyword",
    "en": "vm"
   },
+  "auto.components.settings.experimental.search.051203d37c": {
+   "group": "tech-term",
+   "en": "pet"
+  },
+  "auto.components.settings.experimental.search.87d99e634b": {
+   "group": "tech-term",
+   "en": "Pet"
+  },
   "auto.components.settings.experimental.search.9bb3bd5098": {
    "group": "search-keyword",
    "en": "terminal"
@@ -1875,6 +2123,10 @@
   "auto.components.settings.experimental.search.appRail.rail": {
    "group": "search-keyword",
    "en": "rail"
+  },
+  "auto.components.settings.experimental.search.newWorktreeCardStyle.menu": {
+   "group": "tech-term",
+   "en": "menu"
   },
   "auto.components.settings.experimental.search.newWorktreeCardStyle.metadata": {
    "group": "search-keyword",
@@ -1903,6 +2155,14 @@
   "auto.components.settings.general.search.12ecc640a8": {
    "group": "search-keyword",
    "en": "mru"
+  },
+  "auto.components.settings.general.search.20b711ac9e": {
+   "group": "tech-term",
+   "en": "proxy"
+  },
+  "auto.components.settings.general.search.2a254b725e": {
+   "group": "tech-term",
+   "en": "tab"
   },
   "auto.components.settings.general.search.327e3fa70d": {
    "group": "search-keyword",
@@ -1935,6 +2195,10 @@
   "auto.components.settings.general.search.8f03d44672": {
    "group": "search-keyword",
    "en": "http_proxy"
+  },
+  "auto.components.settings.general.search.91a46caafc": {
+   "group": "code-command",
+   "en": "no_proxy"
   },
   "auto.components.settings.general.search.924a660a78": {
    "group": "search-keyword",
@@ -2212,6 +2476,10 @@
    "group": "search-keyword",
    "en": "DAG"
   },
+  "auto.components.settings.privacy.search.058550f6bc": {
+   "group": "code-command",
+   "en": "do_not_track"
+  },
   "auto.components.settings.privacy.search.5854a5c752": {
    "group": "search-keyword",
    "en": "ci"
@@ -2248,6 +2516,10 @@
    "group": "search-keyword",
    "en": "node_modules"
   },
+  "auto.components.settings.repository.search.9811f3d152": {
+   "group": "tech-term",
+   "en": "branch"
+  },
   "auto.components.settings.repository.search.9dc60d7f6d": {
    "group": "search-keyword",
    "en": "github"
@@ -2283,6 +2555,10 @@
   "auto.components.settings.repository.search.fa3131f223": {
    "group": "tech-term",
    "en": "model"
+  },
+  "auto.components.settings.repository.search.fastForward": {
+   "group": "tech-term",
+   "en": "fast-forward"
   },
   "auto.components.settings.repository.search.fff8834983": {
    "group": "search-keyword",
@@ -2652,6 +2928,10 @@
    "group": "plural-suffix",
    "en": "Added {{value0}} host{{value1}} to Orca."
   },
+  "auto.components.sidebar.AddRemoteHostDialog.usernamePlaceholder": {
+   "group": "code-command",
+   "en": "deploy"
+  },
   "auto.components.sidebar.AddRepoRemoteStep.6680289908": {
    "group": "url-path-example",
    "en": "/home/user/project"
@@ -2663,6 +2943,10 @@
   "auto.components.sidebar.AddRepoSteps.2ce3f6edf8": {
    "group": "url-path-example",
    "en": "/path/to/destination"
+  },
+  "auto.components.sidebar.AddRepoSteps.32a7256d85": {
+   "group": "tech-term",
+   "en": "Clone"
   },
   "auto.components.sidebar.AddRepoSteps.b698a4a29d": {
    "group": "url-path-example",
@@ -2804,6 +3088,10 @@
    "group": "tech-term",
    "en": "Model"
   },
+  "auto.components.stats.ClaudeUsagePane.21ea00bfa8": {
+   "group": "tech-term",
+   "en": "Cache"
+  },
   "auto.components.stats.ClaudeUsagePane.7765a4c3e1": {
    "group": "format-only",
    "en": "n/a"
@@ -2876,6 +3164,10 @@
    "group": "proper-name",
    "en": "Codex"
   },
+  "auto.components.stats.usage.overview.sections.0015facc1f": {
+   "group": "tech-term",
+   "en": "Cache"
+  },
   "auto.components.stats.usage.overview.sections.sessionsAndActivity": {
    "group": "format-only",
    "en": "{{sessions}} - {{activity}}"
@@ -2884,9 +3176,17 @@
    "group": "format-only",
    "en": "{{title}}, {{status}}"
   },
+  "auto.components.status.bar.PetStatusSegment.34c25dfe9c": {
+   "group": "tech-term",
+   "en": "Pet"
+  },
   "auto.components.status.bar.PetStatusSegment.c6aa805b1b": {
    "group": "format-only",
    "en": "px"
+  },
+  "auto.components.status.bar.PetStatusSegment.petFallbackLabel": {
+   "group": "tech-term",
+   "en": "Pet"
   },
   "auto.components.status.bar.ResourceUsageStatusSegment.288a4dd177": {
    "group": "proper-name",
@@ -2895,6 +3195,14 @@
   "auto.components.status.bar.ResourceUsageStatusSegment.298f4be7f2": {
    "group": "tech-term",
    "en": "CPU"
+  },
+  "auto.components.status.bar.StatusBar.54e8d6bb2d": {
+   "group": "proper-name",
+   "en": "Fable"
+  },
+  "auto.components.status.bar.StatusBar.a79c64f87e": {
+   "group": "proper-name",
+   "en": "Fable"
   },
   "auto.components.status.bar.StatusBar.resetDaySuffix": {
    "group": "format-only",
@@ -2935,6 +3243,10 @@
   "auto.components.status.bar.resourceSessionLabels.terminalNumber": {
    "group": "tech-term",
    "en": "Terminal {{number}}"
+  },
+  "auto.components.status.bar.tooltip.a79c64f87e": {
+   "group": "proper-name",
+   "en": "Fable"
   },
   "auto.components.status.bar.tooltip.zcode.mcp": {
    "group": "tech-term",
@@ -3104,6 +3416,10 @@
    "group": "proper-name",
    "en": "Gemini"
   },
+  "auto.lib.agent.catalog.1f8a19e9ad": {
+   "group": "proper-name",
+   "en": "Autohand Code"
+  },
   "auto.lib.agent.catalog.28810273af": {
    "group": "proper-name",
    "en": "Kimi"
@@ -3136,6 +3452,10 @@
    "group": "proper-name",
    "en": "Antigravity"
   },
+  "auto.lib.agent.catalog.6f8056a565": {
+   "group": "proper-name",
+   "en": "Command Code"
+  },
   "auto.lib.agent.catalog.706b0fe68b": {
    "group": "proper-name",
    "en": "GitHub Copilot"
@@ -3152,9 +3472,45 @@
    "group": "proper-name",
    "en": "Hermes"
   },
+  "auto.lib.agent.catalog.8da11d876c": {
+   "group": "proper-name",
+   "en": "Goose"
+  },
   "auto.lib.agent.catalog.918ba4ffed": {
    "group": "proper-name",
    "en": "Kilocode"
+  },
+  "auto.lib.agent.catalog.9477377a2a": {
+   "group": "proper-name",
+   "en": "Charm"
+  },
+  "auto.lib.agent.catalog.9e2a9bb87b": {
+   "group": "proper-name",
+   "en": "Continue"
+  },
+  "auto.lib.agent.catalog.a5fc0cb622": {
+   "group": "proper-name",
+   "en": "OpenClaude"
+  },
+  "auto.lib.agent.catalog.b32627f09b": {
+   "group": "proper-name",
+   "en": "Aider"
+  },
+  "auto.lib.agent.catalog.bee242fe3d": {
+   "group": "proper-name",
+   "en": "Qwen Code"
+  },
+  "auto.lib.agent.catalog.bf53f09bf8": {
+   "group": "proper-name",
+   "en": "Claude Agent Teams"
+  },
+  "auto.lib.agent.catalog.c73c573939": {
+   "group": "proper-name",
+   "en": "Amp"
+  },
+  "auto.lib.agent.catalog.ca73055bd0": {
+   "group": "proper-name",
+   "en": "Mistral Vibe"
   },
   "auto.lib.agent.catalog.cbaf0c2e0b": {
    "group": "proper-name",
@@ -3163,6 +3519,10 @@
   "auto.lib.agent.catalog.codebuddy_label": {
    "group": "proper-name",
    "en": "CodeBuddy"
+  },
+  "auto.lib.agent.catalog.d443a47995": {
+   "group": "proper-name",
+   "en": "Prime Agent"
   },
   "auto.lib.agent.catalog.da41abbdd4": {
    "group": "proper-name",
@@ -3184,9 +3544,17 @@
    "group": "proper-name",
    "en": "Devin"
   },
+  "auto.lib.agent.catalog.freebuff_label": {
+   "group": "proper-name",
+   "en": "Freebuff"
+  },
   "auto.lib.agent.catalog.jcode_label": {
    "group": "proper-name",
    "en": "Jcode"
+  },
+  "auto.lib.agent.catalog.mimo_code_label": {
+   "group": "proper-name",
+   "en": "MiMo Code"
   },
   "auto.lib.agent.catalog.minimax_code_label": {
    "group": "proper-name",
@@ -3200,6 +3568,10 @@
    "group": "proper-name",
    "en": "OpenCode 2"
   },
+  "auto.lib.agent.catalog.qoder_cn_label": {
+   "group": "proper-name",
+   "en": "Qoder CLI China"
+  },
   "auto.lib.agent.catalog.qoder_label": {
    "group": "proper-name",
    "en": "Qoder CLI"
@@ -3207,6 +3579,10 @@
   "auto.lib.agent.catalog.reasonix_label": {
    "group": "proper-name",
    "en": "Reasonix"
+  },
+  "auto.lib.agent.catalog.zcode_label": {
+   "group": "proper-name",
+   "en": "ZCode"
   },
   "auto.lib.local.file.manager.label.eb052ab0f6": {
    "group": "proper-name",
@@ -3612,6 +3988,10 @@
    "group": "tech-term",
    "en": "{{count}} workflow"
   },
+  "components.native-chat.backgroundTasks.groupShell": {
+   "group": "tech-term",
+   "en": "Shell"
+  },
   "components.native-chat.backgroundTasks.workerBadge": {
    "group": "tech-term",
    "en": "Worker"
@@ -3631,6 +4011,10 @@
   "components.native-chat.composer.modelAndEffortValue": {
    "group": "format-only",
    "en": "{{model}} · {{effort}}"
+  },
+  "components.native-chat.composer.optionValue.ultra": {
+   "group": "tech-term",
+   "en": "Ultra"
   },
   "components.native-chat.composer.optionValue.ultracode": {
    "group": "proper-name",
@@ -3851,6 +4235,14 @@
   "components.settings.nativeChat.promptSuggestionsSearchAgents": {
    "group": "search-keyword",
    "en": "ACP Antigravity OpenCode Grok"
+  },
+  "components.settings.nativeChat.shellEnvSearchPath": {
+   "group": "code-command",
+   "en": "PATH"
+  },
+  "components.settings.nativeChat.shellEnvSearchProxy": {
+   "group": "tech-term",
+   "en": "proxy"
   },
   "components.settings.terminal.claudeCodeThemeSync.claude": {
    "group": "search-keyword",
@@ -4188,13 +4580,33 @@
    "group": "search-keyword",
    "en": "monaco"
   },
+  "settings.appearance.language.chinese": {
+   "group": "proper-name",
+   "en": "中文（简体）"
+  },
   "settings.appearance.language.chineseTraditional": {
    "group": "proper-name",
    "en": "繁體中文（台灣）"
   },
+  "settings.appearance.language.english": {
+   "group": "proper-name",
+   "en": "English"
+  },
+  "settings.appearance.language.french": {
+   "group": "proper-name",
+   "en": "Français"
+  },
   "settings.appearance.language.german": {
    "group": "proper-name",
    "en": "Deutsch"
+  },
+  "settings.appearance.language.japanese": {
+   "group": "proper-name",
+   "en": "日本語"
+  },
+  "settings.appearance.language.korean": {
+   "group": "proper-name",
+   "en": "한국어"
   },
   "settings.appearance.language.portuguese": {
    "group": "proper-name",
@@ -4203,6 +4615,10 @@
   "settings.appearance.language.russian": {
    "group": "proper-name",
    "en": "Русский"
+  },
+  "settings.appearance.language.spanish": {
+   "group": "proper-name",
+   "en": "Español"
   },
   "settings.appearance.language.turkish": {
    "group": "proper-name",

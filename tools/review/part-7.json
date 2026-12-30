@@ -599,7 +599,6 @@
   "auto.components.settings.wslHostsExperimental.title": "Dùng distro WSL làm máy chủ",
   "settings.appearance.chat.terminalControlledHint": "Theo giao diện terminal.",
   "settings.appearance.chat.textSize": "Cỡ chữ",
-  "settings.appearance.language.chinese": "中文 (简体)",
   "settings.browser.clientHostedRemote.optionServer": "Máy chủ (stream)",
   "settings.browser.clientHostedRemote.rowTitle": "Workspace máy chủ từ xa",
   "settings.browser.clientHostedRemote.title": "Mở trang trình duyệt từ xa trên thiết bị này",

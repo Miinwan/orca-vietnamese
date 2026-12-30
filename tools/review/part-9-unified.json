@@ -1,5 +1,4 @@
 {
- "auto.components.status.bar.PetStatusSegment.1fbc51cc77": "Ẩn pet",
  "bots.apps.line.discord": "Kênh, luồng và tin nhắn riêng",
  "orcaProfiles.session.errors.osEncryptionUnavailable": "Không có mã hóa của hệ điều hành.",
  "components.native-chat.notes.done": "Hoàn tất",
@@ -330,7 +329,6 @@
  "auto.components.settings.BrowserProfileRow.c29648fe5b": "Đang hoạt động",
  "auto.components.mobile.slides.WorktreeListSlide.357a519567": "Đang hoạt động",
  "auto.components.automations.ExternalAutomationManagers.b3feba84c7": "Đang hoạt động",
- "auto.components.status.bar.SkillUpdateStatusSegment.runningLabel": "Cập nhật skill",
  "auto.components.settings.RemoteServerUpdateStatus.failed": "Cập nhật thất bại",
  "auto.components.settings.EphemeralVmRuntimesSection.failed": "Thất bại",
  "auto.components.sidebar.WorktreeCardPorts.5d1a5d51bb": "Đã dừng tiến trình tại {{value0}}",
@@ -341,7 +339,6 @@
  "auto.components.stats.ClaudeUsagePane.f97435845c": "Dự án hàng đầu:",
  "auto.components.stats.ClaudeUsagePane.4f8368c272": "Chỉ worktree Orca",
  "auto.components.stats.StatsPane.9dbec9e675": "Agent đã tạo",
- "auto.components.stats.share.card.utils.5d66fdd7c2": "nhập",
  "auto.components.stats.usage.overview.sections.f6df0d7d6d": "Thêm",
  "auto.components.automations.AutomationDetail.eaa02014f8": "Đã bật",
  "auto.components.skills.sourceKind.bundled": "Đi kèm",

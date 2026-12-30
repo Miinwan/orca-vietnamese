@@ -106,7 +106,6 @@
   "auto.components.tab.bar.QuickLaunchButton.startChat": "Bắt đầu cuộc trò chuyện với {{value0}}",
   "auto.components.tab.bar.nativeChatCliFork.cannotOpenInCli": "Không thể mở phiên này trong CLI.",
   "auto.components.tab.bar.tabCreateEntryPath.enterAUrlOrFilePath": "Nhập URL hoặc đường dẫn tệp.",
-  "auto.components.status.bar.PetStatusSegment.petFallbackLabel": "Thú cưng",
   "auto.components.status.bar.WorkspaceSpaceManagerPanel.selectedCount_one": "Đã chọn {{count}} mục",
   "auto.components.status.bar.WorkspaceSpaceManagerPanel.selectedCount_other": "Đã chọn {{count}} mục",
   "auto.components.status.bar.WorkspaceSpaceManagerPanel.scanning": "Đang quét",

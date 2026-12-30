@@ -497,5 +497,7 @@
  "threads.snooze.now": "bây giờ",
  "threads.snooze.section": "Đang tạm hoãn",
  "wslMove.leftOut.remove": "Xóa khỏi máy tính này",
- "wslMove.outside.more": "và {{count}} thư mục nữa"
+ "wslMove.outside.more": "và {{count}} thư mục nữa",
+ "auto.components.settings.voice.pane.search.micInput": "đầu vào",
+ "auto.components.stats.share.card.utils.5d66fdd7c2": "đầu vào"
 }
